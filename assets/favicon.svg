@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-label="ከዝምታ እስከ መገለጥ">
+  <defs>
+    <linearGradient id="favGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF6A"/>
+      <stop offset="100%" stop-color="#9A7132"/>
+    </linearGradient>
+    <linearGradient id="favTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D7A70"/>
+      <stop offset="100%" stop-color="#17453F"/>
+    </linearGradient>
+  </defs>
+  <rect width="220" height="220" rx="44" fill="#FAF8F4"/>
+  <circle cx="110" cy="110" r="98" fill="none" stroke="url(#favGold)" stroke-width="2" opacity="0.6"/>
+  <circle cx="110" cy="110" r="84" fill="none" stroke="url(#favTeal)" stroke-width="1.6" stroke-dasharray="4 5" opacity="0.7"/>
+  <g transform="translate(110,110)">
+    <rect x="-52" y="-52" width="104" height="104" rx="8" fill="none" stroke="url(#favGold)" stroke-width="3"/>
+    <rect x="-52" y="-52" width="104" height="104" rx="8" transform="rotate(45)" fill="none" stroke="url(#favTeal)" stroke-width="3"/>
+    <circle cx="0" cy="0" r="24" fill="none" stroke="url(#favGold)" stroke-width="3"/>
+    <circle cx="0" cy="0" r="8" fill="url(#favGold)"/>
+  </g>
+</svg>
