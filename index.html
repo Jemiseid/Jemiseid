@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="am" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>ከዝምታ እስከ መገለጥ — ኢብን ዓረቢ እና ኔቪል ጎዳርድ</title>
+  <meta name="description" content="ከዝምታ እስከ መገለጥ፦ በሙሒዩዲን ኢብን ዓረቢ እና በኔቪል ጎዳርድ መጽሐፍት መሠረት ስለ ፈጣሪ፣ ንቃተ ሕሊናና የሰው ልብ አራቱን የሕልውና ጥያቄዎች የሚመልስ ሙሉ የአማርኛ መጽሐፍ።">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1B5E56">
+  <meta name="color-scheme" content="light dark">
+
+  <!-- Open Graph / social sharing. For best results on social platforms,
+       replace og:image and twitter:image with absolute https:// URLs after deployment. -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="am_ET">
+  <meta property="og:site_name" content="ከዝምታ እስከ መገለጥ">
+  <meta property="og:title" content="ከዝምታ እስከ መገለጥ — ኢብን ዓረቢ እና ኔቪል ጎዳርድ">
+  <meta property="og:description" content="ፈጣሪ ማነው? ዓለም ከመፈጠሩ በፊት ፈጣሪ የት ነበር? ፍጥረት እንዴት ተጀመረ? ዓለም ከተፈጠረ በኋላ ፈጣሪ የት ነው? — የንጽጽር መንፈሳዊ ፍልስፍና በአማርኛ።">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ከዝምታ እስከ መገለጥ — የመጽሐፉ ምልክት">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ከዝምታ እስከ መገለጥ — ኢብን ዓረቢ እና ኔቪል ጎዳርድ">
+  <meta name="twitter:description" content="ፈጣሪ፣ ንቃተ ሕሊና እና የሰው ልብ፦ አራቱን የሕልውና ጥያቄዎች የሚመልስ የንጽጽር መንፈሳዊ ፍልስፍና።">
+  <meta name="twitter:image" content="assets/og-image.png">
+
+  <!-- Favicon placeholder (replace with your own icon if desired) -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/og-image.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/script.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">ወደ ዋናው ይዘት ዘልለው ይሂዱ</a>
+
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-left">
+      <button type="button" class="icon-btn" id="menuToggle" aria-label="ማውጫ ክፈት" aria-controls="sidebar" aria-expanded="false">☰ <span class="hide-sm">ማውጫ</span></button>
+      <div class="topbar-title-wrap">
+        <div class="topbar-book">ከዝምታ እስከ መገለጥ</div>
+        <div class="topbar-sub" id="activeSectionLabel">መግቢያ — አራቱ የሕልውና ጥያቄዎች</div>
+      </div>
+    </div>
+
+    <div class="topbar-controls">
+      <span class="pct-pill" id="progressPct" title="የንባብ እድገት">0%</span>
+      <div class="control-group" aria-label="የፊደል መጠን">
+        <button type="button" class="icon-btn" id="fontDec" title="ፊደል አሳንስ" aria-label="ፊደል አሳንስ">A-</button>
+        <button type="button" class="icon-btn hide-sm" id="fontReset" title="መደበኛ መጠን" aria-label="መደበኛ መጠን">A</button>
+        <button type="button" class="icon-btn" id="fontInc" title="ፊደል አሳድግ" aria-label="ፊደል አሳድግ">A+</button>
+      </div>
+      <div class="control-group" aria-label="የንባብ ቀለም ሁነታ">
+        <button type="button" class="icon-btn theme-btn active" data-theme-val="light" title="ብርሃን ሁነታ" aria-label="ብርሃን ሁነታ" aria-pressed="true">☀</button>
+        <button type="button" class="icon-btn theme-btn" data-theme-val="sepia" title="ወረቀት ሁነታ" aria-label="ወረቀት ሁነታ" aria-pressed="false">📜</button>
+        <button type="button" class="icon-btn theme-btn" data-theme-val="dark" title="ጨለማ ሁነታ" aria-label="ጨለማ ሁነታ" aria-pressed="false">🌙</button>
+      </div>
+      <button type="button" class="icon-btn hide-sm" id="printBtn" title="አትም / PDF" aria-label="አትም / PDF">🖨</button>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="የመጽሐፉ ማውጫ">
+      <div class="sidebar-brand">
+        <svg class="cover-emblem" viewBox="0 0 220 220" width="68" height="68" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF6A"/>
+      <stop offset="100%" stop-color="#9A7132"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D7A70"/>
+      <stop offset="100%" stop-color="#17453F"/>
+    </linearGradient>
+  </defs>
+  <circle cx="110" cy="110" r="98" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" opacity="0.45"/>
+  <circle cx="110" cy="110" r="84" fill="none" stroke="url(#tealGrad)" stroke-width="1.2" stroke-dasharray="4 5" opacity="0.55"/>
+  <g transform="translate(110,110)">
+    <rect x="-52" y="-52" width="104" height="104" rx="8" fill="none" stroke="url(#goldGrad)" stroke-width="2" opacity="0.85"/>
+    <rect x="-52" y="-52" width="104" height="104" rx="8" transform="rotate(45)" fill="none" stroke="url(#tealGrad)" stroke-width="2" opacity="0.85"/>
+    <circle cx="0" cy="0" r="24" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
+    <circle cx="0" cy="0" r="8" fill="url(#goldGrad)"/>
+  </g>
+  <path d="M 54 176 Q 82 168 110 176 T 166 176" fill="none" stroke="url(#tealGrad)" stroke-width="1.8" opacity="0.65"/>
+  <path d="M 68 184 Q 90 178 110 184 T 152 184" fill="none" stroke="url(#goldGrad)" stroke-width="1.4" opacity="0.55"/>
+</svg>
+        <h1>ከዝምታ እስከ መገለጥ</h1>
+        <p>ሙሒዩዲን ኢብን ዓረቢ እና ኔቪል ጎዳርድ</p>
+      </div>
+      <div class="nav-heading">የመጽሐፉ ክፍሎች</div>
+      <nav class="book-nav" aria-label="የመጽሐፉ ክፍሎች">
+      <ul class="nav-list" id="navList">
+        <li><a href="#sec-cover" class="nav-link active" data-target="sec-cover"><span class="nav-tag">ሽፋን</span><span class="nav-title">የመጽሐፉ መግለጫ</span></a></li>
+          <li><a href="#sec-intro" class="nav-link" data-target="sec-intro"><span class="nav-tag">መግቢያ</span><span class="nav-title">ሰዎች ለምን ግራ ይጋባሉ?</span></a></li>
+          <li><a href="#sec-ch1" class="nav-link" data-target="sec-ch1"><span class="nav-tag">ምዕራፍ 1</span><span class="nav-title">ፈጣሪ ማነው?</span></a></li>
+          <li><a href="#sec-ch2" class="nav-link" data-target="sec-ch2"><span class="nav-tag">ምዕራፍ 2</span><span class="nav-title">ዓለም ከመፈጠሩ በፊት ፈጣሪ የት ነበር?</span></a></li>
+          <li><a href="#sec-ch3" class="nav-link" data-target="sec-ch3"><span class="nav-tag">ምዕራፍ 3</span><span class="nav-title">ፍጥረት እንዴት ተጀመረ? (ችግርና መፍትሔ)</span></a></li>
+          <li><a href="#sec-ch4" class="nav-link" data-target="sec-ch4"><span class="nav-tag">ምዕራፍ 4</span><span class="nav-title">ዓለም ከተፈጠረ በኋላ ፈጣሪ የት ነው?</span></a></li>
+          <li><a href="#sec-conclusion" class="nav-link" data-target="sec-conclusion"><span class="nav-tag">ማጠቃለያ</span><span class="nav-title">በግልጽነት ወደፊት መጓዝ</span></a></li>
+          <li><a href="#sec-glossary" class="nav-link" data-target="sec-glossary"><span class="nav-tag">የቃላት መፍቻ</span><span class="nav-title">ቁልፍ የዓረብኛና የኔቪል ቃላት</span></a></li>
+      </ul>
+      </nav>
+    </aside>
+
+    <main class="main-stage" id="main-content">
+      <div class="reader-container">
+        <section id="sec-cover" class="cover-card book-section" data-section-title="የመጽሐፉ ሽፋን">
+          <svg class="cover-emblem" viewBox="0 0 220 220" width="160" height="160" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <linearGradient id="goldGradCover" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF6A"/>
+      <stop offset="100%" stop-color="#9A7132"/>
+    </linearGradient>
+    <linearGradient id="tealGradCover" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D7A70"/>
+      <stop offset="100%" stop-color="#17453F"/>
+    </linearGradient>
+  </defs>
+  <circle cx="110" cy="110" r="98" fill="none" stroke="url(#goldGradCover)" stroke-width="1.5" opacity="0.45"/>
+  <circle cx="110" cy="110" r="84" fill="none" stroke="url(#tealGradCover)" stroke-width="1.2" stroke-dasharray="4 5" opacity="0.55"/>
+  <g transform="translate(110,110)">
+    <rect x="-52" y="-52" width="104" height="104" rx="8" fill="none" stroke="url(#goldGradCover)" stroke-width="2" opacity="0.85"/>
+    <rect x="-52" y="-52" width="104" height="104" rx="8" transform="rotate(45)" fill="none" stroke="url(#tealGradCover)" stroke-width="2" opacity="0.85"/>
+    <circle cx="0" cy="0" r="24" fill="none" stroke="url(#goldGradCover)" stroke-width="2"/>
+    <circle cx="0" cy="0" r="8" fill="url(#goldGradCover)"/>
+  </g>
+  <path d="M 54 176 Q 82 168 110 176 T 166 176" fill="none" stroke="url(#tealGradCover)" stroke-width="1.8" opacity="0.65"/>
+  <path d="M 68 184 Q 90 178 110 184 T 152 184" fill="none" stroke="url(#goldGradCover)" stroke-width="1.4" opacity="0.55"/>
+</svg>
+          <div class="cover-badge">የንጽጽር መንፈሳዊ ፍልስፍና ሙሉ መጽሐፍ</div>
+          <h1 class="cover-title">ከዝምታ እስከ መገለጥ፦ ፈጣሪ፣ ንቃተ ሕሊና እና የሰው ልብ</h1>
+          <p class="cover-subtitle">በሙሒዩዲን ኢብን ዓረቢ (ተሰውፍ) እና በኔቪል ጎዳርድ (ኒው ቶት) መጽሐፍት መሠረት አራቱን የሕልውና ጥያቄዎች ያለምንም ግራ መጋባት የሚመልስ ሙሉ መጽሐፍ</p>
+          <div class="cover-meta-grid">
+            <div class="cover-meta-item">
+              <strong>የኢብን ዓረቢ ዋና ምንጮች</strong>
+              «አል-ፉቱሃት አል-መኪያ» (ምዕራፍ 41፣ 78፣ 96፣ 188፣ 198፣ 559) እና «ፉሱስ አል-ሒከም» (የሹዓይብና የዩሱፍ ምዕራፎች)
+            </div>
+            <div class="cover-meta-item">
+              <strong>የኔቪል ጎዳርድ ዋና ምንጮች</strong>
+              «Freedom for All» (1942፣ ምዕራፍ 1)፣ «Feeling Is the Secret» (1944) እና «The Power of Awareness» (1952፣ ምዕራፍ 1 እና 3)
+            </div>
+          </div>
+          <a href="#sec-intro" class="start-btn">ንባብ ጀምር →</a>
+        </section>
+
+<article id="sec-intro" class="book-section" data-section-title="መግቢያ">
+  <header class="section-header">
+    <span class="section-kicker">መግቢያ</span>
+    <h2>ሰዎች ለምን ግራ ይጋባሉ? ይህ መጽሐፍ ግራ መጋባትን ለዘላለም እንዴት ያስወግዳል?</h2>
+    <p class="section-lead">በሁለት የተለያዩ ዘመናትና ዓለማት የኖሩ ሁለት ታላላቅ አሳቢዎች፣ ዛሬ በዘመናዊው ዓለም ለምን በአንድ ቅርጫት ውስጥ ይቀላቀላሉ? እውነተኛውን ድምፅ ከቅይጥ ድምፅ የምንለይበት ሚዛንስ ምንድን ነው?</p>
+  </header>
+
+  <p>በሰው ልጅ የአስተሳሰብ ታሪክ ውስጥ ፈጽሞ የማያረጁ አራት ጥያቄዎች አሉ። የትኛውም ዘመን፣ ባሕል፣ ሳይንስ ወይም ሃይማኖት ቢመጣ፣ ጸጥ ባለች የሌሊት ሰዓት የሰው ልብ ውስጥ የሚነሱት ጥያቄዎች እነዚሁ ናቸው፦ <strong>ፈጣሪ ማነው? ዓለም ከመፈጠሩ በፊት ፈጣሪ የት ነበር? ፍጥረትና የሰው ልጅ ችግር እንዴት ተጀመሩ፤ መፍትሔያቸውስ ምንድን ነው? ዓለም ከተፈጠረ በኋላስ ፈጣሪ አሁን የት ነው?</strong></p>
+
+  <p>ዛሬ ኢንተርኔትንና ማኅበራዊ ሚዲያን የከፈተ አንባቢ፣ እነዚህን ጥያቄዎች ለመመለስ በሚደረጉ ንግግሮች ውስጥ አንድ እንግዳ ድብልቅልቅ ይመለከታል። አንድ ቦታ ላይ የ12ኛውና የ13ኛው ክፍለ ዘመን ታላቁ የእስልምና መንፈሳዊ ፈላስፋና የተሰውፍ (Tasawwuf) ሊቅ <strong>ሙሒዩዲን ኢብን ዓረቢ</strong> (Muhyiddin Ibn Arabi፣ 1165–1240 እ.ኤ.አ.) ስም ይጠቀሳል። ከዚያው ጎን ደግሞ የ20ኛው ክፍለ ዘመን የ«ኒው ቶት» (New Thought) አስተማሪ <strong>ኔቪል ጎዳርድ</strong> (Neville Goddard፣ 1905–1972 እ.ኤ.አ.) ይጠቀሳል። ብዙ ዘመናዊ ተናጋሪዎች ሁለቱን ሰዎች ልክ አንድ ዓይነት ትምህርት እንዳስተማሩ አድርገው ያቀርቧቸዋል።</p>
+
+  <p>በዚህ ምክንያት አንባቢው በከባድ ግራ መጋባት ውስጥ ይወድቃል። «ኢብን ዓረቢም እኮ ‹አንተ ራስህ አምላክ ነህ› ብሏል» የሚሉ አጭር ቪዲዮዎችን ሲሰማ፣ ወይም በተቃራኒው «ኔቪል ጎዳርድ እኮ የጥንት ሱፊዎችን ሃይማኖታዊ ትምህርት ነው የደገመው» የሚል ጽሑፍ ሲያነብ፣ ልቡ ይከፈላል። የሃይማኖት ሰዎች «ነፍሴን ፈጣሪ አድርጌ መቁጠር ክህደት አይደለም ወይ?» ብለው ይፈራሉ። የንቃተ ሕሊና (consciousness) ተማሪዎች ደግሞ «ንቃተ ሕሊና ብቸኛው እውነታ ከሆነ፣ እኔ ከመወለዴ በፊት የነበሩትን ፀሐይ፣ ከዋክብትና የሰው ልጅ ታሪክ ማን ፈጠራቸው?» ብለው ይጨነቃሉ።</p>
+
+  <h3>ሁለቱ ሊቃውንት እነማን ናቸው? ለምንስ ይቀላቀላሉ?</h3>
+  <p><strong>ሙሒዩዲን ኢብን ዓረቢ</strong> በአንዳሉሲያ (ዛሬ ስፔን) ተወልደው በመካ፣ በካይሮ፣ በአናቶሊያና በደማስቆ የኖሩ፣ በእስልምና መንፈሳዊ ፍልስፍና ውስጥ <em>«አል-ሸይኽ አል-አክበር»</em> (ታላቁ መምህር) በመባል የሚታወቁ ሊቅ ናቸው። በተለይም <em>«አል-ፉቱሃት አል-መኪያ»</em> (Al-Futuhat al-Makkiyya) እና <em>«ፉሱስ አል-ሒከም»</em> (Fusus al-Hikam) በተሰኙት ግዙፍ መጽሐፎቻቸው ውስጥ፣ የእግዚአብሔርን ፍጹም ልዕልና ከፍጥረት ቅርበት ጋር እንዴት እንደሚታረቅ በጥልቀት አብራርተዋል።</p>
+
+  <p><strong>ኔቪል ጎዳርድ</strong> ደግሞ በባርቤዶስ ተወልደው በኒውዮርክና በሎስ አንጀለስ ያስተማሩ፣ የ«ኒው ቶት» (New Thought) ንቅናቄ ቁልፍ መምህር ናቸው። <em>«Freedom for All»</em> (1942)፣ <em>«Feeling Is the Secret»</em> (1944) እና <em>«The Power of Awareness»</em> (1952) በተባሉት መጽሐፎቻቸው፣ የሰውን ውስጣዊ ንቃተ ሕሊና፣ ምናብና ስሜት የውጫዊው ዓለም ቀራጭ አድርገው ያስተምራሉ።</p>
+
+  <p>ታዲያ ዘመናዊ ሰዎች ለምን ያቀላቅሏቸዋል? ምክንያቱ በውጫዊ ቃላት ላይ የሚታይ ሦስት ዓይነት መመሳሰል ነው፦</p>
+  <ul>
+    <li><strong>ውስጣዊ ዝምታና የሌሊት ሰዓት፦</strong> ኢብን ዓረቢ ስለ <em>ኸልዋ</em> (መንፈሳዊ ብቸኝነት)፣ <em>ሰምት</em> (ዝምታ) እና ስለ <em>ሌሊት</em> (al-Layl) ይናገራሉ፤ ኔቪልም ስለ ውስጣዊ ዝምታ እና ስለ <em>እንቅልፍ ዋዜማ</em> (State Akin to Sleep) ያስተምራሉ።</li>
+    <li><strong>ምናብና ልብ፦</strong> ኢብን ዓረቢ <em>ዓለም አል-ኸያል</em> (የምናብ ዓለም) እና <em>ቀልብ</em> (ልብ) ለመንፈሳዊ ግንዛቤ ዋና ድልድይ እንደሆኑ ያስረዳሉ፤ ኔቪልም ምናብን (Imagination) እና ስሜትን (Feeling) የፈጠራ መሣሪያ አድርገው ይገልጻሉ።</li>
+    <li><strong>አንድነትን የሚመስሉ ሐረጎች፦</strong> ኢብን ዓረቢ ከፍጡር ጀርባ ያለውን ብቸኛ እውነተኛ መኖር (<em>al-Wujud al-Haqq</em>) ሲያነሱ፣ ኔቪል «ንቃተ ሕሊና ብቸኛው እውነታ ነው» ይላሉ።</li>
+  </ul>
+
+  <div class="callout contrast">
+    <div class="callout-title">የዚህ መጽሐፍ ወርቃማ ቃል ኪዳን</div>
+    <p>መመሳሰል ማለት አንድ መሆን ማለት አይደለም። በዚህ መጽሐፍ ውስጥ ሁለቱን ሊቃውንት አንድ አድርገን አናቀላቅላቸውም፤ በሐቅም አናፋታቸውም። ጎን ለጎን የሚሄዱበትን መንገድ በግልጽ እናሳያለን፤ መንገዳቸው የሚለያይበትን መሠረታዊ ድንበርም—በተለይ የኢብን ዓረቢ «ምንም የሚመስለው የሌለው ፈጣሪ» (<em>ليس كمثله شيء</em>) እና የኔቪል «የሰው ምናብ/I AM ራሱ አምላክ ነው» የሚሉትን አቋሞች—በታማኝነት እናስቀምጣለን።</p>
+  </div>
+
+  <h3>የአራቱ ምዕራፎች የጉዞ ካርታ</h3>
+  <p>ይህ መጽሐፍ እንደ ረዥም የፍልስፍና ክርክር ሳይሆን፣ የጭጋግ መጋረጃን ቀስ በቀስ እንደሚገልጥ መስታወት ተዋቅሯል፦</p>
+  <ol>
+    <li><strong>ምዕራፍ 1 — ፈጣሪ ማነው?</strong> ኢብን ዓረቢ በ«በራሱ የቆመው እውነተኛ መኖር» እና በ«ጥገኛው መኖር» መካከል ያለውን ልዩነት እንዴት እንደሚያዩት፣ ኔቪል ደግሞ «I AM»ን ለምን መጀመሪያው ምክንያት እንደሚሉት እንመለከታለን።</li>
+    <li><strong>ምዕራፍ 2 — ዓለም ከመፈጠሩ በፊት ፈጣሪ የት ነበር?</strong> «የት» እና «በፊት» የሚሉት ቃላት ለምን ወጥመድ እንደሆኑ፣ <em>ስውሩ ሀብት</em>፣ <em>አል-ዓማ</em> (የመጀመሪያው ደመና) እና ያልተገደበው ንቃተ ሕሊና ምን እንደሆኑ እንረዳለን።</li>
+    <li><strong>ምዕራፍ 3 — ፍጥረት እንዴት ተጀመረ? የችግራችን ምንጭና መፍትሔውስ?</strong> ስለ <em>ተጀሊ</em> (መገለጥ)፣ የልብ ዝግጁነት (<em>ኢስቲዕዳድ</em>)፣ ዝንጋቴ፣ ዚክር፣ ብቸኝነት፣ የሰው ሌሊት፣ ምናብና የእንቅልፍ ዋዜማ በጥልቀት እንጓዛለን።</li>
+    <li><strong>ምዕራፍ 4 — ዓለም ከተፈጠረ በኋላ ፈጣሪ የት ነው?</strong> በኢብን ዓረቢ የመስታወት ምሳሌ ልዕልናና ቅርበት እንዴት እንደሚታረቁ፣ የኔቪልን አመለካከት የፍልስፍና ውስንነት (solipsism) እንዴት እንደሚፈታው፣ እና «ፀሐይና ከዋክብት ከመወለዴ በፊት» የሚለው ትልቅ ጥያቄ ሙሉ መልስ እንዴት እንደሚያገኝ እናያለን።</li>
+  </ol>
+
+  <p>በመጨረሻም በማጠቃለያው አንባቢው ራሱን እንደ አምላክ ሳያይ፣ ነገር ግን ውስጣዊ ጸጥታን፣ ራስን ማወቅንና ትሕትናን ይዞ በዕለት ተዕለት ሕይወቱ በሰላም እንዴት መኖር እንደሚችል እንጨብጣለን። አሁን ወደ መጀመሪያው ጥያቄ እንግባ።</p>
+</article>
+
+<article id="sec-ch1" class="book-section" data-section-title="ምዕራፍ 1፦ ፈጣሪ ማነው?">
+  <header class="section-header">
+    <span class="section-kicker">ምዕራፍ አንድ</span>
+    <h2>ፈጣሪ ማነው?</h2>
+    <p class="section-lead">«በራሱ የሚኖር እውነት» ከ«በሌላ ድጋፍ የሚኖር ጥላ» እንዴት ይለያል? «እኔ ነኝ» (I AM) የሚለውስ የኔቪል ቃል እስከ የት ድረስ ይሄዳል፣ የት ጋርስ ይቆማል?</p>
+  </header>
+
+  <p>የማንኛውም መንፈሳዊ ጉዞ መነሻ የ«ፈጣሪ» ትርጉም ነው። ስለ መነሻው ትንሽ ከተሳሳትን፣ ቀሪዎቹ ሦስቱ ጥያቄዎች በሙሉ ይጠመዝዛሉ። ስለዚህ የሁለቱንም አሳቢዎች መሠረታዊ አቋም ያለምንም ማድበስበስ፣ እያንዳንዱን ቃል በትክክለኛው ቦታ እያስቀመጥን እንመርምር።</p>
+
+  <h3>1. በኢብን ዓረቢ እይታ፦ እውነተኛው መኖር (al-Wujud al-Haqq) እና ጥገኛው መኖር</h3>
+  <p>ሙሒዩዲን ኢብን ዓረቢ በ<em>«አል-ፉቱሃት አል-መኪያ»</em> (በተለይ በመግቢያውና በመጀመሪያዎቹ የመለኮታዊ እውቀት ምዕራፎች) እና በ<em>«ፉሱስ አል-ሒከም»</em> ውስጥ ነገሮችን ሁሉ በሁለት ታላላቅ መደቦች ይከፍላሉ፦</p>
+
+  <ul>
+    <li><strong>በራሱ የቆመው እውነተኛ መኖር (Wajib al-Wujud / al-Wujud al-Haqq)፦</strong> ይህ መኖሩ ከማንም ያልተበደረ፣ መጀመሪያና መጨረሻ የሌለው፣ መኖር ራሱ ባሕርይው የሆነው አንዱ ፈጣሪ—<em>አል-ሐቅ</em> (እውነተኛው) ነው። እርሱ ባይኖር ምንም ነገር ሊኖር አይችልም፤ ነገር ግን ምንም ነገር ባይፈጠርም እርሱ በራሱ ሙሉ ነው።</li>
+    <li><strong>ጥገኛው / ሊሆን የሚችለው መኖር (al-Wujud al-Mumkin)፦</strong> ከፈጣሪ ውጪ ያለው ነገር ሁሉ—ፀሐይ፣ መሬት፣ መላእክት፣ ሰው፣ ሐሳብ፣ ሕይወት—በዚህ ክፍል ውስጥ ይወድቃል። «ሙምኪን» ማለት በራሱ የመኖር መብት ወይም ኃይል የሌለው፣ መኖሩን ከእውነተኛው መኖር የሚዋስ ማለት ነው። ራሱን ችሎ ቢቆም ባዶ (<em>ʿadam</em>) ነው።</li>
+  </ul>
+
+  <div class="callout analogy">
+    <div class="callout-title">ምሳሌ፦ ፀሐይ እና የጨረቃ ብርሃን</div>
+    <p>በጨለማ ሌሊት ጨረቃን ስታይ የራሷ ብርሃን ያላት ትመስላለች። ነገር ግን የጨረቃ ብርሃን ከፀሐይ የተበደረ ነጸብራቅ ነው። ፀሐይ ከራሷ ታበራለች (<em>Wajib al-Wujud</em>)፤ ጨረቃ ግን የፀሐይ ጨረር ካልነካት ጨለማ ናት (<em>al-Wujud al-Mumkin</em>)። ጨረቃ «ብርሃኔ የፀሐይ ስጦታ ነው» ብትል እውነት ነው፤ «እኔ ራሴ ፀሐይ ነኝ» ብትል ግን ታላቅ ስህተት ነው።</p>
+  </div>
+
+  <p>ኢብን ዓረቢ በፈጣሪ ውስጥም ሆነ ስለ ፈጣሪ ስንናገር ሁለት ደረጃዎችን በጥብቅ ይለያሉ፦</p>
+  <p><strong>የመጀመሪያው የፈጣሪ ማንነት (al-Dhat) ነው፦</strong> የእግዚአብሔር ውስጣዊ ማንነት ከማንኛውም የሰው አእምሮ፣ ምናብ፣ ቃልና ምስል በላይ ነው። ሊመረመርም ሆነ በሐሳብ ሊሳል አይችልም። በዚህ ደረጃ ላይ የሚገዛው መሠረታዊ ሕግ <strong>«ተንዚህ» (Tanzih)</strong> ይባላል—ይህም ማለት <em>ከፍጡራን ጋር ፍጹም አለመመሳሰል</em> ነው። የቁርኣን መሠረታዊ ቃል «لَيْسَ كَمِثْلِهِ شَيْءٌ» (ከእርሱ ጋር የሚመሳሰል አንዳችም ነገር የለም — 42:11) የኢብን ዓረቢ የፍልስፍና ምሰሶ ነው።</p>
+
+  <p><strong>ሁለተኛው ደረጃ ስሞቹና ባሕርያቱ (al-Asma' wa al-Sifat) ናቸው፦</strong> እግዚአብሔር በማንነቱ (<em>al-Dhat</em>) የማይደረስበት ቢሆንም፣ ፍጥረትን የሚያነጋግረውና የሚገለጥበት ግን በስሞቹ በኩል ነው—መሐሪ፣ ፈጣሪ፣ ዐዋቂ፣ ርኅሩኅ፣ ጠባቂ። የፍጥረት ዓለም በሙሉ የነዚህ መለኮታዊ ስሞች መስታወት እንጂ፣ የእግዚአብሔር ማንነት ክፍል ወይም ቅርጽ አይደለም።</p>
+
+  <p>በ<em>«ፉሱስ አል-ሒከም»</em> (የነቢዩ ሹዓይብ ምዕራፍ / <em>Fass Shu'ayb</em>) ኢብን ዓረቢ የሰውን ልብ (<em>qalb</em>) እና ንቃተ ሕሊናን <strong>ተቀባይ ዕቃ ወይም መስታወት (al-Qabil)</strong> ይሉታል። ፈጣሪ ሰጪው (<em>al-Fa'il</em>) ነው፤ ሰው ግን ተቀባዩ (<em>al-Qabil</em>) ነው። የሸክላ ዕቃ ውኃ ስለያዘ ብቻ «እኔ ምንጭ ነኝ» አይልም፤ ውኃን ለመያዝ የተዘጋጀ ዕቃ ብቻ ነው።</p>
+
+  <h3>2. በኔቪል ጎዳርድ እይታ፦ «እኔ ነኝ» (I AM) እንደ መጀመሪያው ምክንያት</h3>
+  <p>አሁን መነጽሩን ቀይረን ወደ 20ኛው ክፍለ ዘመን የኒውዮርክ መድረክ እንምጣ። ኔቪል ጎዳርድ መንፈሳዊውን ጥያቄ ከጥንታዊ የሃይማኖት ፍልስፍና (theology) ቋንቋ ወጥተው በውስጣዊ የሥነ-ልቦና ተሞክሮ ቋንቋ ይተረጉሙታል።</p>
+
+  <p>ኔቪል በ<em>«The Power of Awareness»</em> (1952፣ ምዕራፍ 1፦ «I AM») ላይ መጽሐፉን የሚጀምረው የመጀመሪያውን መሠረታዊ ነገር በመግለጽ ነው። ለኔቪል የሁሉ ነገር መነሻ ከሰው ልጅ የመኖር ስሜት ውጪ የተቀመጠ ባዕድ አካል አይደለም፤ ይልቁንም <strong>«እኔ ነኝ» (I AM)</strong> የሚለው ያልተገደበ ንቃተ ሕሊና (Unconditioned Consciousness) ራሱ ነው። በዚሁ ምዕራፍ ላይ እንዲህ ሲል በግልጽ ይጽፋል፦</p>
+
+  <blockquote class="quote">
+    <p>«‹እኔ ነኝ› (I AM) የማያቋርጥ የንቃተ ሕሊና ስሜት ነው። የንቃተ ሕሊና ትክክለኛው መሃል ‹እኔ ነኝ› የሚለው ስሜት ነው። ማን እንደሆንኩ፣ የት እንዳለሁ፣ ምን እንደሆንኩ ልረሳ እችላለሁ፤ ግን ‹እኔ መኖሬን› (I AM) መርሳት አልችልም።»</p>
+    <cite>— ኔቪል ጎዳርድ፣ «The Power of Awareness» (1952)፣ ምዕራፍ 1: "I AM"</cite>
+  </blockquote>
+
+  <p>ለምንድን ነው ኔቪል ይህን «አዌርነስ» (Awareness) ወይም ንቃተ ሕሊናን «አምላክ» ብሎ የሚጠራው? መልሱ ቀላልና ግልጽ ነው። በ<em>«Freedom for All»</em> (1942፣ ምዕራፍ 1፦ «The Oneness of God») እና በ<em>«Feeling Is the Secret»</em> (1944፣ ምዕራፍ 1፦ «Law and Its Operation») ውስጥ ኔቪል ሁለት መሠረታዊ እምነቶችን ያስቀምጣል፦</p>
+  <ol>
+    <li><strong>ቅዱሳት መጽሐፍትን እንደ ውስጣዊ ሥነ-ልቦና ማንበብ፦</strong> ኔቪል በ<em>«Freedom for All»</em> ምዕራፍ 1 ላይ «ሙሴ ‹እኔ ነኝ› (I AM) ወደ እናንተ ላከኝ ሲል አምላክን የሰው ልጅ የመኖር ንቃተ ሕሊና (man's awareness of being) መሆኑን አገኘ» ይላል። የመዝሙርንም «ዝም በሉ፣ እኔም አምላክ እንደ ሆንሁ እወቁ» የሚለውን ጥቅስ ከሰው ውስጣዊ «እኔ ነኝ» ጋር ያያይዘዋል።</li>
+    <li><strong>ንቃተ ሕሊና ብቸኛው መንስኤና ንጥረ ነገር መሆኑ፦</strong> በ<em>«Feeling Is the Secret»</em> ምዕራፍ 1 ላይ ኔቪል እንዲህ ይላል፦ <em>«ዓለምና በውስጧ ያለው ሁሉ በቅርጽ የታየ የሰው የተገደበ ንቃተ ሕሊና ነው። ንቃተ ሕሊና የመላው ዓለም መንስኤም ንጥረ ነገርም ነው።»</em></li>
+  </ol>
+
+  <div class="callout analogy">
+    <div class="callout-title">ምሳሌ፦ ቅርጽ የሌለው ውኃ እና ብርጭቆው</div>
+    <p>ውኃ ራሱን ችሎ ክብ ወይም አራት ማዕዘን ቅርጽ የለውም። ነገር ግን በክብ ብርጭቆ ውስጥ ሲገባ ክብ ይመስላል፤ በረዥም ጠርሙስ ውስጥ ሲገባ ረዥም ይመስላል። በኔቪል ቋንቋ፣ <strong>«I AM»</strong> (Unconditioned Consciousness) ቅርጽ ያልያዘው ውኃ ነው። «እኔ ድሃ ነኝ»፣ «እኔ ጠንካራ ነኝ»፣ «እኔ አበበ ነኝ» የሚሉት ማንነቶች ደግሞ ውኃው የገባባቸው የተለያዩ ብርጭቆዎች (Conditioned States) ናቸው።</p>
+  </div>
+
+  <h3>3. ግልጽ ንጽጽር፦ መስታወቱ ከብርሃኑ ጋር አይምታታ!</h3>
+  <p>እዚህ ጋር ነው ታላቁ መለያየት የሚፈጠረው—እና ይህን ልዩነት አለማየት የዘመናዊው አንባቢ ዋናው የግራ መጋባት ምንጭ ነው።</p>
+  <ul>
+    <li><strong>የሚገናኙበት ነጥብ፦</strong> ሁለቱም «እውነታ ከሰው ውስጣዊ ንቃት ውጪ በሆነ ጭፍን ቁስ አካል አይጀምርም» በሚለው ሐሳብ ይስማማሉ። ሁለቱም «ዝም ብለህ ወደ ውስጥህ ስትመለስ ከሁሉም ማኅበራዊ ጭንብሎች በፊት ያለውን የመኖር ጸጥታ ታገኛለህ» ይላሉ።</li>
+    <li><strong>የሚለያዩበት መሠረታዊ ገደል፦</strong> ኢብን ዓረቢ ወደ ልብህ ጥልቀት ስትወርድ የምታገኘውን ብርሃን <em>«የፈጣሪ ነጸብራቅ በተፈጠረው መስታወት (al-Qabil) ውስጥ»</em> ይሉታል። መስታወቱ ራሱ ፍጡር ነው፤ ፈጣሪ አይደለም። <em>«ተንዚህ»</em> (ከፍጡር ጋር አለመመሳሰል) ምንጊዜም ይጠበቃል። ኔቪል ጎዳርድ ግን ከልብህ በስተጀርባ ያለውን ንቃተ ሕሊና ከፈጣሪ አይለዩትም፤ <em>«የሰው ልጅ ምናብና ‹I AM› ራሱ ብቸኛው አምላክ ነው»</em> ይላሉ።</li>
+  </ul>
+
+  <div class="callout contrast">
+    <div class="callout-title">የአንባቢው ትልቁ ጥያቄ (መጀመሪያ መልስ)፦ ፀሐይ፣ ከዋክብትና ታሪክ ከመወለዴ በፊት እንዴት ነበሩ?</div>
+    <p>አንባቢው «ንቃተ ሕሊና ብቸኛው እውነታ ከሆነ፣ እኔ በ1990 ወይም በ2000 ዓ.ም. ከመወለዴ በፊት የነበሩትን ፀሐይ፣ ከዋክብትና ጥንታዊ ታሪክ ማን ፈጠራቸው?» ብሎ ሲጠይቅ፣ በሁለቱ መምህራን መካከል ያለው ልዩነት ወዲያውኑ ይገለጣል፦</p>
+    <p><strong>በኢብን ዓረቢ መልስ</strong> ይህ ጥያቄ ፈጽሞ ችግር አይፈጥርም። ምክንያቱም ፀሐይንና ከዋክብትን የፈጠረው <em>የእኔ የግል ንቃተ ሕሊና</em> ሳይሆን፣ ከዘመናት በፊት የነበረው <strong>Wajib al-Wujud (እውነተኛው ፈጣሪ)</strong> ነው። እኔ ስወለድ የራሴ <em>al-Qabil</em> (ተቀባይ ልብ) ወደ ዚህ ቀድሞ በፈጣሪ መገለጥ (<em>Tajalli</em>) ወደ ተዘረጋው ዓለም ነቅቶ ገባ እንጂ፣ ፀሐይን የፈጠረው የእኔ የግል አእምሮ አይደለም።</p>
+    <p><strong>በኔቪል ጎዳርድ መልስ</strong> ግን ኔቪል «እኔ ስል የምለው የሰውነት ስምህን ወይም የልደት ወረቀትህን አይደለም፤ ጊዜ የማይወስነውን አንዱን I AM ነው» ይላሉ። ሆኖም ይህ መልስ «ታዲያ አንዱ I AM የኔ ግል አእምሮ ነው ወይስ ከግል አእምሮዬ በላይ የሆነ የጋራ አምላካዊ ሕሊና?» የሚል ከባድ የፍልስፍና ውጥረት (solipsism) ይተዋል—ይህንንም በምዕራፍ 2 እና በምዕራፍ 4 ውስጥ ሙሉ በሙሉ እንፈታዋለን።</p>
+  </div>
+
+  <section class="chapter-takeaways">
+    <div class="takeaway-box key">
+      <h4>1. የምዕራፉ ዋና ቁልፍ በአንድ ዓረፍተ ነገር</h4>
+      <p>ለኢብን ዓረቢ ፈጣሪ በራሱ የቆመ ከፍጡር ጋር የማይመሳሰል <em>al-Haqq</em> ሲሆን የሰው ንቃተ ሕሊና የተፈጠረ መስታወት (<em>al-Qabil</em>) ነው፤ ለኔቪል ግን «I AM» የተባለው ንቃተ ሕሊና ራሱ ብቸኛው ፈጣሪና ምንጭ ነው።</p>
+    </div>
+    <div class="takeaway-box confusion">
+      <h4>2. የተፈታው ትልቁ ግራ መጋባት</h4>
+      <p>«ኢብን ዓረቢ እና ኔቪል ሁለቱም ስለ ውስጣዊ መኖር ስለተናገሩ፣ ሁለቱም ‹ሰው አምላክ ነው› ብለዋል» የሚለው የተሳሳተ ግምት ተፈቷል። ኢብን ዓረቢ የፍጡርን ጥገኝነትና የፈጣሪን ፍጹም ልዕልና (<em>Tanzih</em>) መቼም አላፈረሱም።</p>
+    </div>
+    <div class="takeaway-box practice">
+      <h4>3. ተግባራዊ ማሰላሰያ / የዕለት ተዕለት ልምምድ</h4>
+      <p>ዛሬ ለአምስት ደቂቃ በጸጥታ ተቀመጥ። በአእምሮህ ያሉትን ማንነቶች—«ሥራዬ፣ ጭንቀቴ፣ ዕድሜዬ»—ለጊዜው አስቀምጣቸውና ዝም ብለህ «አሁን በሕይወት አለሁ» የሚለውን ስሜት አድምጥ። ከዚያም በትሕትና እንዲህ በል፦ «ይህ የመኖር ብርሃን የራሴ ሥራ ሳይሆን፣ ከምንም ፍጡር በላይ የሆነው የእውነተኛው ፈጣሪ ስጦታ ነው።»</p>
+    </div>
+  </section>
+</article>
+
+<article id="sec-ch2" class="book-section" data-section-title="ምዕራፍ 2፦ ዓለም ከመፈጠሩ በፊት ፈጣሪ የት ነበር?">
+  <header class="section-header">
+    <span class="section-kicker">ምዕራፍ ሁለት</span>
+    <h2>ዓለም ከመፈጠሩ በፊት ፈጣሪ የት ነበር?</h2>
+    <p class="section-lead">«የት» እና «በፊት» የሚሉት ጥያቄዎች ራሳቸው ለምን ወጥመድ ይሆናሉ? ከሰማይና ከምድር በፊት የነበረውስ <em>ስውሩ ሀብት</em>፣ <em>አል-ዓማ</em> እና <em>ያልተገደበው አዌርነስ</em> ምንድን ናቸው?</p>
+  </header>
+
+  <p>ብዙ ሰው በልጅነቱም ሆነ በአዋቂነቱ ጭንቅላቱን የሚፈትን አንድ ጥያቄ ይጠይቃል፦ «እሺ፣ እግዚአብሔር ዓለምን ፈጠረ፤ ታዲያ ዓለምን ከመፍጠሩ በፊት እግዚአብሔር የት ተቀምጦ ነበር? ሰማይ ከሌለ፣ ምድር ከሌለች፣ ቦታ ከሌለ የት ነበር?»</p>
+
+  <p>ይህ ጥያቄ ብልህ ይመስላል፤ ግን በውስጡ አንድ ስውር ወጥመድ አለበት። ጥያቄው «ከመፈጠሩ <strong>በፊት</strong>» (ጊዜ) እና «<strong>የት</strong>» (ቦታ) የሚሉ ሁለት መለኪያዎችን ይጠቀማል። ነገር ግን <strong>ጊዜና ቦታ ራሳቸው የተፈጠሩ ፍጡራን ናቸው!</strong> ዓለም ሳይፈጠር በፊት «ትላንትና» የሚባል ጊዜም ሆነ «እዚያ» የሚባል ቦታ አልነበረም።</p>
+
+  <div class="callout analogy">
+    <div class="callout-title">ምሳሌ፦ ሕልም ከመጀመሩ በፊት ሕልም አላሚው የት ነበር?</div>
+    <p>አንድ ሰው በሕልሙ ውስጥ አዲስ አበባን፣ መኪናን፣ ሰፊ ጎዳናን ቢያይ፣ በሕልሙ ውስጥ «ከመኪናው ስንት ሜትር ርቀት ላይ ነህ?» ብሎ መጠየቅ ይቻላል። ነገር ግን «ሕልሙ ከመጀመሩ በፊት የሕልሙ መንገድ በስተምሥራቅ ነበር ወይስ በስተምዕራብ?» ብትጠይቅ ጥያቄው ትርጉም የለውም። ምክንያቱም ምሥራቅና ምዕራብ የተፈጠሩት ሕልሙ ሲጀምር ብቻ ነው። ከሕልሙ በፊት ግን ሁሉም ቦታና ጊዜ በሕልም አላሚው ውስጥ ያልተዘረጉ አቅሞች ነበሩ።</p>
+  </div>
+
+  <h3>1. በኢብን ዓረቢ እይታ፦ «ከእርሱ ጋር ምንም አልነበረም»፣ ስውሩ ሀብት እና አል-ዓማ</h3>
+  <p>ኢብን ዓረቢ ይህንን ጥያቄ በ<em>«አል-ፉቱሃት አል-መኪያ»</em> (በመግቢያው፣ በምዕራፍ 34 እና በምዕራፍ 198 ዙሪያ) በሦስት ቁልፍ የነቢዩ ንግግሮችና መለኮታዊ ምሥጢሮች መሠረት ይመልሳሉ፦</p>
+
+  <h4>ሀ) «كان الله ولا شيء معه» — «አላህ ነበር፤ ከእርሱ ጋርም ምንም አልነበረም»</h4>
+  <p>ይህ ጥንታዊ የነቢዩ (ሰ.ዐ.ወ) ሐዲስ የኢብን ዓረቢ መነሻ ነው። «ከእርሱ ጋር ምንም አልነበረም» ሲባል ቦታም፣ አቅጣጫም፣ ሰዓትም፣ ባዶ አየርም አልነበረም ማለት ነው። ስለዚህ «የት ነበር?» የሚለው ጥያቄ ቦታ ላልተፈጠረለት ፈጣሪ አይሠራም። በዚህ የፍጹም አንድነት (<em>Ahadiyya</em>) ደረጃ ላይ ፈጣሪ ከራሱ ባሻገር የትኛውም «ቦታ» ውስጥ የሚኖር አካል አይደለም። በጥንት የሱፊ ሊቃውንት አነጋገር፣ «አሁንም እንደነበረው ነው»—ቦታን ከፈጠረ በኋላም በቦታ ውስጥ አልተከለለም።</p>
+
+  <h4>ለ) ስውሩ ሀብት (al-Kanz al-Makhfi)</h4>
+  <p>ታዲያ ዓለም ሳይፈጠር በፊት የነበረው «ሁኔታ» ምን ነበር? ኢብን ዓረቢ በሱፊያ ትውፊት ውስጥ በስፋት የሚጠቀሰውን <em>ሐዲስ ቁድሲ</em> ያነሳሉ፦ <em>«ስውር ሀብት ነበርኩ (Kuntu kanzan makhfiyyan)፤ መታወቅንም ወደድኩ፤ ስለዚህም እታወቅ ዘንድ ፍጥረትን ፈጠርኩ።»</em></p>
+  <p>ከፍጥረት በፊት የዓለም ነገሮች ሁሉ በውጫዊ ቁስ ሳይወጡ በፈጣሪ ዘላለማዊ እውቀት (<em>al-A'yan al-Thabita</em> — የማይለዋወጡ መሠረታዊ ዕቅዶች) ውስጥ እንደ ዘር በእህል ውስጥ ወይም እንደ ቀለም በሠዓሊው ልብ ውስጥ ተሰውረው ነበር። ፈጣሪ ከማንም ድጋፍ ሳይፈልግ በራሱ ሀብት ውስጥ ነበር፤ ነገር ግን ፍቅርና ርኅራኄው «ሌላውም መስታወት ይሁነኝና ውበቴን ይመልከት» አለ።</p>
+
+  <h4>ሐ) የመጀመሪያው ደመና (al-'Ama — العماء)</h4>
+  <p>አንድ ባላገር ሰው ነቢዩን (ሰ.ዐ.ወ) «ጌታችን ፍጥረትን ከመፍጠሩ በፊት የት ነበር?» ብሎ ጠየቃቸው (በቲርሚዚ፣ ኢብን ማጃህና አሕመድ የተዘገበ ሐዲስ)። ነቢዩም «ከበላዩም አየር የሌለበት፣ ከበታቹም አየር የሌለበት ደመና (<em>al-'Ama</em>) ውስጥ ነበር» ብለው መለሱ።</p>
+  <p>ኢብን ዓረቢ ይህን <em>«አል-ዓማ»</em> (Al-'Ama) በጥልቀት ይተነትኑታል። «ከበላዩም ከበታቹም አየር የለም» መባሉ ይህ ደመና የምናየው የሰማይ ጉም ወይም ቦታ የሚይዝ አካል አለመሆኑን ያረጋግጣል። እርሱ በፈጣሪ ፍጹም ስውር ማንነትና (<em>al-Dhat</em>) በፍጥረት መታየት መካከል ያለው የመጀመሪያው ረቂቅ መጋረጃ—<strong>«የመሐሪው እስትንፋስ» (Nafas al-Rahman)</strong> የመጀመሪያ መነሻ ነው። በቀላል አማርኛ፣ ሠዓሊው ብሩሹን ወደ ሸራው ከማንቀሳቀሱ በፊት በልቡ ውስጥ የሚሰማው የመጀመሪያው የመፍጠር ትንፋሽ ነው።</p>
+
+  <h3>2. በኔቪል ጎዳርድ እይታ፦ ከስም፣ ከቦታና ከትዝታ በፊት ያለው «I AM»</h3>
+  <p>ኔቪል ጎዳርድ ግን «ዓለም ከመፈጠሩ በፊት» የሚለውን ጥያቄ ወደ ታሪካዊ ጊዜ ከመላክ ይልቅ፣ በዚህ ቅጽበት ወደ ሰው ልጅ የንቃተ ሕሊና ጥልቀት ይመልሰዋል።</p>
+  <p>በ<em>«The Power of Awareness»</em> (1952፣ ምዕራፍ 1፦ «I AM») ላይ ኔቪል «ከስም፣ ከማንነትና ከቦታ በፊት» የሚለውን ሁኔታ እንዲህ ይገልጻል፦</p>
+
+  <blockquote class="quote">
+    <p>«ማን እንደሆንኩ፣ የት እንዳለሁ፣ ምን እንደሆንኩ ልረሳ እችላለሁ፤ ግን እኔ መኖሬን (that I AM) መርሳት አልችልም። ማን እንደሆንኩ፣ የት እንዳለሁና ምን እንደሆንኩ በምንም ያህል ደረጃ ብረሳም፣ የመኖር ንቃተ ሕሊና ይቀጥላል። ቁጥር ስፍር በሌላቸው ቅርጾች መካከል ምንጊዜም አንድ ዓይነት ሆኖ የሚኖረው እርሱ ‹I AM› ነው።»</p>
+    <cite>— ኔቪል ጎዳርድ፣ «The Power of Awareness» (1952)፣ ምዕራፍ 1: "I AM"</cite>
+  </blockquote>
+
+  <p>በኔቪል ትምህርት፣ ማንኛውም ቅርጽ—ስምህ፣ የምትኖርበት ከተማ፣ ታሪክህ፣ የትላንት ትዝታህ—ሁሉም «የተገደቡ ሁኔታዎች» (Conditioned States) ናቸው። ከነዚህ ሁሉ «በፊት» ያለው ግን ንጹሕ፣ ምንም ስም ያልተጻፈበት <strong>ያልተገደበ ንቃተ ሕሊና (Unconditioned Consciousness)</strong> ነው። «ከመፈጠሩ በፊት የት ነበር?» ለሚለውም ጥያቄ፣ ኔቪል «ቦታ የሚባለው ራሱ በንቃተ ሕሊና ውስጥ የሚታይ ሐሳብ እንጂ ንቃተ ሕሊናን የሚሸከም ሳጥን አይደለም» ብሎ ይመልሳል።</p>
+
+  <h3>3. ግራ መጋባትን ማስወገድ፦ ቀላልና ተጨባጭ ምሳሌዎች</h3>
+  <div class="callout analogy">
+    <div class="callout-title">ምሳሌ 1፦ ጸጥ ያለው ሐይቅ</div>
+    <p>ነፋስ ገና ሳይነፍስ ጸጥ ያለውን ሐይቅ አስበው። በላዩ ላይ አንድም ማዕበል የለም። «ማዕበሉ ከመነሳቱ በፊት የት ነበር?» ብትል፣ መልሱ «ከሐይቁ ውጪ የሆነ መጋዘን ውስጥ ተቀምጦ አልነበረም፤ ሐይቁ ውስጥ በዝምታ ነበር» የሚል ነው። ነገር ግን ሐይቁ ከማዕበሉ በላይና ቀድሞ ያለ ነው።</p>
+  </div>
+
+  <div class="callout analogy">
+    <div class="callout-title">ምሳሌ 2፦ ያልተቀረጸ የሸክላ ጭቃ</div>
+    <p>ሸክላ ሠሪው ጀበናንና ድስትን ከመሥራቱ በፊት፣ የጀበናው ቅርጽ የት ነበር? ጭቃው ገና ቅርጽ አልያዘም ነበር። ቅርጾቹ ከመምጣታቸው «በፊት» የነበረው ሁኔታ ያልተከፋፈለ አንድነት ነበር። በኢብን ዓረቢ እይታ፣ ጭቃው ሳይቀረጽ በፊት የጀበናው ንድፍ በሠሪው ዕውቀት ውስጥ (<em>al-A'yan al-Thabita</em>) ነበር፤ ሠሪው ራሱ ግን ከሸክላው ሙሉ በሙሉ የተለየና የላቀ ነው።</p>
+  </div>
+
+  <h4>ታዲያ «ፀሐይ፣ ከዋክብትና ታሪክ ከመወለዴ በፊት» እንዴት ነበሩ?</h4>
+  <p>እዚህ ጋር ሁለቱን መልሶች በንጽጽር ማስቀመጥ የአንባቢውን አእምሮ ያርፋል፦</p>
+  <ul>
+    <li><strong>በኢብን ዓረቢ መንገድ፦</strong> «እኔ» የሚባለው ግለሰባዊ ሕልውና ከመወለዱ በፊት፣ ዘላለማዊው <em>Wajib al-Wujud</em> በጥንታዊ እቅዱ (<em>al-A'yan al-Thabita</em>) መሠረት ፀሐይን፣ ከዋክብትንና የሰው ልጅ ታሪክን በመለኮታዊ መገለጥ (<em>Tajalli</em>) አስቀድሞ አቁሟቸው ነበር። የእኔ የግል ንቃተ ሕሊና በ1990 ወይም በ2000 ዓ.ም. ሲነቃ፣ ቀድሞ የበራውን የፈጣሪ ዓለም ገብቶ አየው እንጂ ፀሐይን የፈጠረው የእኔ ሕፃን አእምሮ አይደለም።</li>
+    <li><strong>በኔቪል ጎዳርድ መንገድ፦</strong> ኔቪል «ከመወለድህ በፊት» የምትለው ዘመን የሚለካው በሰውነት ልደት ነው፤ ነገር ግን እውነተኛው «I AM» ከጊዜና ከልደት በፊት የነበረ አንድ የዘላለም አዌርነስ ነው ይላሉ። ሆኖም ኔቪል ይህን አንድ የጋራ ንቃተ ሕሊና (Universal I AM) ከግለሰቡ ምናብ ጋር ስለሚያጋጥሙት፣ «የእኔ ምናብ ከመጀመሩ በፊት ፀሐይ እንዴት ነበረች?» የሚለው ጥያቄ በኔቪል ፍልስፍና ውስጥ <em>የግለሰብና የዓለም ድንበር</em> (Solipsism) ላይ ጥያቄ ያስነሳል። በምዕራፍ 4 ይህን ውስንነት በሚገባ እንመረምረዋለን።</li>
+  </ul>
+
+  <section class="chapter-takeaways">
+    <div class="takeaway-box key">
+      <h4>1. የምዕራፉ ዋና ቁልፍ በአንድ ዓረፍተ ነገር</h4>
+      <p>ጊዜና ቦታ ራሳቸው ፍጡራን ስለሆኑ፣ ከፍጥረት በፊት ፈጣሪ «በቦታ» ውስጥ አልነበረም—ኢብን ዓረቢ በ<em>ስውሩ ሀብት</em>ና በ<em>አል-ዓማ</em> ውስጥ የነበረ የፍጹም አንድነት ሚስጥር ይሉታል፤ ኔቪል ደግሞ ከስምና ከትዝታ በፊት ያለ ያልተገደበ «I AM» ይለዋል።</p>
+    </div>
+    <div class="takeaway-box confusion">
+      <h4>2. የተፈታው ትልቁ ግራ መጋባት</h4>
+      <p>«አላህ በደመና (<em>al-'Ama</em>) ውስጥ ነበር» የሚለው ሐዲስ ፈጣሪን እንደ ሰማይ ጉም በቦታ ውስጥ የታሰረ አካል አያደርገውም፤ «ከበላዩም ከበታቹም አየር የሌለው» መባሉ ራሱ ከቦታና ከአቅጣጫ መጽዳቱን (<em>Tanzih</em>) ያረጋግጣል።</p>
+    </div>
+    <div class="takeaway-box practice">
+      <h4>3. ተግባራዊ ማሰላሰያ / የዕለት ተዕለት ልምምድ</h4>
+      <p>ዛሬ ማታ ከመተኛትህ በፊት ዓይንህን ጨፍንና የክፍልህን ግድግዳ፣ የነገውን ቀጠሮ፣ የትላንቱን ጸጸት ከአእምሮህ ገለል አድርግ። «ቦታ» እና «ሰዓት» የሚባሉት ነገሮች ለጊዜው ሲጠፉ የቀረውን ጸጥታ ተመልከት። ከሁሉም ጫጫታ በፊት ያለችው የልብ ጸጥታ ይህችው ናት።</p>
+    </div>
+  </section>
+</article>
+
+<article id="sec-ch3" class="book-section" data-section-title="ምዕራፍ 3፦ ፍጥረት እንዴት ተጀመረ? የችግራችን ምንጭና መፍትሔውስ?">
+  <header class="section-header">
+    <span class="section-kicker">ምዕራፍ ሦስት</span>
+    <h2>ፍጥረት እንዴት ተጀመረ? የችግራችን ምንጭና መፍትሔውስ?</h2>
+    <p class="section-lead">ዓለም እንዴት ከስውርነት ወደ መታየት ወጣ? የሰው ልጅ የስቃይና የጭንቀት ሥር ምንድን ነው? የኢብን ዓረቢ «የሰው ሌሊትና ዚክር» ከኔቪል «የእንቅልፍ ዋዜማና የስሜት ሕግ» ጋር የት ይገናኛሉ፣ የትስ ይለያያሉ?</p>
+  </header>
+
+  <p>ዓለም ከመፈጠሩ በፊት ፈጣሪ በቦታና በጊዜ ያልተከለለ ከሆነ፣ ታዲያ ይህ የምናየው የሚዳሰስ ዓለም እንዴት ተጀመረ? ደግሞስ የሰው ልጅ ዛሬ የሚታገልበት ጭንቀት፣ ፍርሃትና መባዘን ከየት መጣ? ይህ ምዕራፍ የሁለቱንም አሳቢዎች የፍጥረት አጀማመር፣ የችግር ምንጭ እና ተግባራዊ መፍትሔ ጎን ለጎን ይዘረጋል።</p>
+
+  <h3>1. በኢብን ዓረቢ እይታ፦ መገለጥ፣ የመሐሪው እስትንፋስ እና የልብ ዝግጁነት</h3>
+
+  <h4>ሀ) ዓለም እንዴት ተጀመረ? — ተጀሊ (Tajalli) እና ነፈስ አል-ረሕማን (Nafas al-Rahman)</h4>
+  <p>ለኢብን ዓረቢ ፍጥረት ማለት አንዴ ብቻ በድሮ ዘመን ተሠርቶ እንደ ተተወ የድንጋይ ቤት አይደለም። ይልቁንም ፍጥረት በየቅጽበቱ የሚታደስ <strong>መለኮታዊ መገለጥ (Tajalli)</strong> ነው። በ<em>«አል-ፉቱሃት አል-መኪያ»</em> (በተለይ በምዕራፍ 198) ኢብን ዓረቢ ይህንን በ<strong>«የመሐሪው እስትንፋስ» (Nafas al-Rahman)</strong> ምሳሌ ያብራራሉ።</p>
+  <p>ሰው በልቡ ውስጥ የተሰበሰበ ሐሳብ ሲኖረውና ሊናገረው ሲፈልግ ትንፋሹን አውጥቶ ቃላትን ይናገራል፤ ትንፋሹ ባዶ ነበር፣ ግን በጉሮሮና በከንፈር ቅርጽ ውስጥ ሲያልፍ ፊደላትና ዓረፍተ ነገሮች ይሆናሉ። በተመሳሳይ መልኩ፣ የእግዚአብሔር ስሞች (ፈጣሪ፣ ሰጪ፣ መሐሪ፣ ጠበብት) ፍጥረት ሳይኖር ተደብቀው ነበር። የእግዚአብሔር ምሕረት «ትንፋሹን» ሲያወጣ (<em>Nafas al-Rahman</em>)፣ በዘላለማዊ እውቀቱ የነበሩት ዕቅዶች የመኖርን ብርሃን ተቀብለው እንደ ሕያው ቃላት ተገለጡ።</p>
+
+  <div class="callout analogy">
+    <div class="callout-title">ምሳሌ፦ የሸክላ ዕቃዎችና የዝናብ መጠን — ኢስቲዕዳድ (al-Isti'dad)</div>
+    <p>ዝናብ ከሰማይ ሲወርድ ለሁሉም በእኩል ልግስና ይዘንባል። ነገር ግን ከቤት ውጪ ትንሽ ስኒ፣ መካከለኛ ኩባያ እና ሰፊ የሸክላ ጋን ብታስቀምጥ፣ ስኒው የሚይዘው የስኒ ያህል ብቻ ነው፤ ጋኑ ግን የጋን ያህል ይቀበላል። በ<em>«ፉሱስ አል-ሒከም»</em> (የነቢዩ ሹዓይብ ምዕራፍ / <em>Fass Shu'ayb</em>) ኢብን ዓረቢ የልብን <strong>መቀበያ ዝግጁነት (al-Isti'dad)</strong> እንዲህ ያስረዳሉ። እግዚአብሔር ብርሃኑን ያለ ስስት ይለግሳል፤ ነገር ግን እያንዳንዱ ልብ የሚቀበለው እንደ ራሱ ዝግጁነትና ስፋት መጠን ነው።</p>
+  </div>
+
+  <p>በዚሁ <em>የነቢዩ ሹዓይብ ምዕራፍ</em> ውስጥ ኢብን ዓረቢ ስለ <strong>ልብ (Qalb)</strong> ተለዋዋጭነት (<em>taqallub</em>) ይናገራሉ። «ቀልብ» የሚለው የዓረብኛ ቃል ራሱ «መገለባበጥ / መለዋወጥ» ከሚል ሥር የመጣ ነው። የሰው አእምሮ (<em>'aql</em>) ፈጣሪን በአንድ ጠባብ አስተሳሰብ ውስጥ ለማሰር ሲሞክር፣ የጠራውና የተዘረጋው ልብ ግን በየቅጽበቱ የሚታደሰውን መለኮታዊ መገለጥ (<em>Tajalli</em>) መቀበል ይችላል።</p>
+
+  <h4>ለ) የችግራችን ምንጭ፦ ዝንጋቴ (al-Ghafalah)፣ የነፍስ ፍላጎት (al-Hawa) እና የልብ መጥበብ</h4>
+  <p>ታዲያ የሰው ልጅ ለምን ይሰቃያል? ኢብን ዓረቢ ችግራችን ከውጪው ዓለም መጥፎነት ብቻ ሳይሆን ከውስጣዊው የልብ ሁኔታ እንደሚመነጭ ያስተምራሉ፦</p>
+  <ul>
+    <li><strong>ዝንጋቴ (al-Ghafalah)፦</strong> ጨረቃ ከፀሐይ ተበድራ እያበራች «እኔ ራሴ ነኝ» እንደምትለው ሁሉ፣ ሰውም ፈጣሪውን ረስቶ ራሱን ወይም ቁሳዊ ምክንያቶችን ብቻ ማመን ሲጀምር በዝንጋቴ ውስጥ ይወድቃል።</li>
+    <li><strong>የነፍስ ፍላጎትና ስሜት (al-Hawa)፦</strong> ነፍስ በፍርሃት፣ በስግብግብነትና በቅጽበታዊ ምኞት ስትመራ፣ ልብ ከእውነተኛው ብርሃን ተጋርዶ የራሷ ስሜት እስረኛ ይሆናል።</li>
+    <li><strong>የልብ መጥበብ (Narrowness of the Heart)፦</strong> ልብ በጥላቻ፣ በጥርጣሬና በጠባብ አመለካከት ሲዝግ፣ የመለኮታዊው ስጦታ ዝናብ ቢዘንብም የሚቀበለው አፍ ይዘጋል።</li>
+  </ul>
+
+  <h4>ሐ) የኢብን ዓረቢ መፍትሔዎች፦ ዚክር፣ ዝምታ፣ ብቸኝነት፣ የሰው ሌሊትና ምናብ</h4>
+  <p>የዛገውን የልብ መስታወት ለማጽዳትና የመቀበያ አቅሙን (<em>Isti'dad</em>) ለማስፋት ኢብን ዓረቢ ተግባራዊ የመንፈስ ሕክምና ያቀርባሉ፦</p>
+  <ol>
+    <li><strong>ዚክር (Dhikr — የምላስና የልብ ማስታወስ)፦</strong> ዝንጋቴን የሚፈውሰው ማስታወስ ነው። መጀመሪያ ምላስ የፈጣሪን ስም ያነሳል፤ ቀስ በቀስም ልብ ከጫጫታው ወጥቶ በፈጣሪ ፊት መሆኑን በጥልቀት ማስታወስ ይጀምራል።</li>
+    <li><strong>ብቸኝነትና ዝምታ (al-Khalwa &amp; al-Samt)፦</strong> በ<em>«አል-ፉቱሃት አል-መኪያ»</em> <strong>ምዕራፍ 78</strong> (<em>Bab fi al-Khalwa</em>) ላይ ኢብን ዓረቢ ስለ መንፈሳዊ ብቸኝነት ያስተምራሉ—ይህም ከሰው መሸሽ ሳይሆን፣ የልብን ቤት ከአላስፈላጊ ጫጫታ ማጽዳት ነው። ከዚሁ ጋር ተያይዞ በልምምድ ውስጥ የሚኖረው <strong>ዝምታ (al-Samt)</strong>—በተለይ በምዕራፍ 96 በዝርዝር የተነሳው የምላስና የሐሳብ ዝምታ—የውስጡን ዓይን ይከፍታል።</li>
+    <li><strong>የሌሊት መቆምና «የሰው ሌሊት» (Qiyam al-Layl &amp; al-Layl al-Insani)፦</strong> የውጪው ሌሊት (<em>Qiyam al-Layl</em> / <em>Ahl al-Layl</em> — በፉቱሃት ምዕራፍ 41 የተብራራው) ስሜቶች ጸጥ የሚሉበት ሰዓት ነው። ከዚህም በላይ ኢብን ዓረቢ በ<em>ፉቱሃት</em> ምዕራፍ 559 ላይ <strong>«የሰው ሌሊት» (al-Layl al-Insani)</strong> የሚል ድንቅ ትርጉም ይሰጣሉ፦ ሰው ራሱ እንደ ሌሊት በሦስት ክፍሎች ይከፈላል—የመጀመሪያው ሲሶ ምድራዊ አካሉ (<em>al-haykal al-turabi</em>)፣ ሁለተኛው ሲሶ እንስሳዊ ነፍሱ (<em>al-ruh al-hayawani</em>)፣ የመጨረሻው ሲሶ ደግሞ እግዚአብሔር የነፋበት መለኮታዊ እስትንፋስ (<em>al-ruh al-manfukh</em>) ነው። ልክ በሌሊቱ የመጨረሻ ሲሶ መለኮታዊ ርኅራኄ እንደሚወርድ፣ ሰው ወደ ውስጣዊው የመጨረሻ ሲሶ (ወደ ንጹሑ መንፈሱ) ሲወርድ የጸጋና የግንዛቤ ዝናብ ይቀበላል። <em>(የምንጭ ታማኝነት ማስታወሻ፦ ብዙ ዘመናዊ ጽሑፎች «የሰው ሌሊትን» ከምዕራፍ 95፣ «ዝምታንም» ከምዕራፍ 78 ጋር በአንድነት ይጠቅሳሉ፤ በዋናው የዓረብኛ ቅጂ ግን ምዕራፍ 78 ስለ ኸልዋ፣ ምዕራፍ 96 ስለ ዝምታ፣ ምዕራፍ 95 ስለ ልግስና፣ ምዕራፍ 41 ስለ ሌሊት ሰዎች፣ ምዕራፍ 559 ደግሞ ስለ አል-ለይል አል-ኢንሳኒ በቀጥታ ይናገራሉ።)</em></li>
+    <li><strong>እውነተኛ ራእይና የምናብ ዓለም (al-Ru'ya &amp; 'Alam al-Khayal)፦</strong> በ<em>ፉቱሃት</em> <strong>ምዕራፍ 188</strong> (<em>Fi ma'rifat maqam al-ru'ya wa-hiya al-mubashshirat</em>) እና በ<em>«ፉሱስ አል-ሒከም»</em> (የነቢዩ ዩሱፍ ምዕራፍ / <em>Fass Yusuf</em>) ውስጥ ኢብን ዓረቢ የምናብ ዓለምን (<em>'Alam al-Khayal</em>) እንደ <strong>«በሁለት ዳርቻዎች መካከል ያለ ድልድይ» (Barzakh)</strong> ይገልጹታል። በነቢዩ ዩሱፍ ሕልም ውስጥ፣ ቅርጽ የሌላቸው መንፈሳዊ እውነታዎች በዚህ ድልድይ በኩል ወደ ፀሐይ፣ ጨረቃና ከዋክብት ምስል ተቀየሩ። ስለዚህ ለኢብን ዓረቢ ምናብ (<em>Khayal</em>) ከንቱ ቅዠት ሳይሆን፣ የማይታየው መንፈሳዊ ትርጉም የሚታይ ቅርጽ የሚለብስበት መለኮታዊ ድልድይ ነው።</li>
+  </ol>
+
+  <h3>2. በኔቪል ጎዳርድ እይታ፦ ንዑስ አእምሮ፣ ስሜት እና የእንቅልፍ ዋዜማ</h3>
+  <p>አሁን የኔቪል ጎዳርድን ማብራሪያ በጥንቃቄ እንመልከት። በ<em>«Feeling Is the Secret»</em> (1944) ውስጥ ኔቪል «ዓለም እንዴት ይቀረጻል?» የሚለውን ጥያቄ በሁለት የአእምሮ ክፍሎች መካከል በሚካሄድ ግንኙነት ይገልጻሉ፦</p>
+  <ul>
+    <li><strong>ንቁ አእምሮ (Conscious Mind)፦</strong> ሐሳቦችን የሚመርጥ፣ የሚመረምርና የሚጠይቅ «ወንድ / ዘር ዘሪ» ተብሎ ይገለጻል።</li>
+    <li><strong>ንዑስ አእምሮ (Subconscious Mind)፦</strong> የሚመርጠውን ሐሳብ ተቀብሎ ያለ ጥያቄ ወደ ውጫዊ ክስተት የሚቀይር «ሴት / ማኅፀን» ወይም መሬት ተብሎ ይገለጻል።</li>
+  </ul>
+
+  <blockquote class="quote">
+    <p>«ንዑስ አእምሮ ሐሳቦችን በራሱ አይፈጥርም፤ ይልቁንም ንቁው አእምሮ እውነት መሆናቸውን <em>በስሜት የተቀበላቸውን</em> እንደ እውነት ይወስዳል፤ ለራሱ በሚያውቀው መንገድም የተቀበላቸውን ሐሳቦች በውጪው ዓለም ላይ ቅርጽ እንዲይዙ ያደርጋል።»</p>
+    <cite>— ኔቪል ጎዳርድ፣ «Feeling Is the Secret» (1944)፣ ምዕራፍ 1: "Law and Its Operation"</cite>
+  </blockquote>
+
+  <p><strong>ታዲያ በኔቪል እይታ የሰው ችግር ምንጭ ምንድን ነው?</strong> ችግሩ <strong>ፍርሃት፣ ጥርጣሬ እና ያልተጠበቀ ዕለታዊ የስሜት ሁኔታ (Dominant Mood)</strong> ነው። ሰው በቃሉ «ስኬትን እፈልጋለሁ» ቢልም፣ ቀኑን ሙሉ በልቡ የሚያድረው ስሜት ግን «አይሳካልኝም፣ ደሃ ነኝ፣ ሰው ይጠላኛል» የሚል ከሆነ፣ ንዑስ አእምሮ የሚታተመው በቃሉ ሳይሆን <em>በስሜቱ</em> ነው። ኔቪል «ስሜትህንና የልብህን ሁኔታ ጠብቅ፤ በስሜትህና በሚታየው ዓለምህ መካከል የማይበጠስ ትስስር አለ» ሲሉ ያስጠነቅቃሉ።</p>
+
+  <p><strong>የኔቪል መፍትሔ ምንድን ነው?</strong> መፍትሔው በሁለት እርምጃዎች ይቀመጣል፦</p>
+  <ol>
+    <li><strong>የእንቅልፍ ዋዜማ (State Akin to Sleep — SATS)፦</strong> በ<em>«Feeling Is the Secret»</em> ምዕራፍ 2 («Sleep») እና ምዕራፍ 3 («Prayer») ውስጥ ኔቪል እንዲህ ይላሉ፦ <em>«ሰው ወደ ንዑስ አእምሮው ገብቶ አሻራውን የሚያትምበትና መመሪያ የሚቀበልበት ጊዜ በእንቅልፍና እንደ እንቅልፍ ባለው የጸሎት ጸጥታ (State Akin to Sleep) ውስጥ ነው።»</em> ምክንያቱም በንቁው ሰዓት አመክንዮአዊው አእምሮ «ይህ እንዴት ሊሆን ይችላል?» እያለ ይከራከራል። በእንቅልፍ ዋዜማ ግን ጡንቻዎች ሲዝናኑና ጫጫታው ሲጠፋ፣ የተከራካሪው በር ይከፈታል።</li>
+    <li><strong>የግምት/የእምነት ሕግ (Law of Assumption)፦</strong> በ<em>«The Power of Awareness»</em> (1952፣ ምዕራፍ 3) መሠረት፣ በዚህ የጸጥታና የእንቅልፍ ዋዜማ ሁኔታ ውስጥ፣ የምትፈልገው ነገር «ገና ወደፊት ይመጣል» ብለህ ሳይሆን <em>«አሁን ተፈጽሟል»</em> ብለህ በስሜት መኖርና በዚያ ስሜት ውስጥ መተኛት ነው።</li>
+  </ol>
+
+  <h3>3. ጥልቅ ንጽጽር፦ የጸጥታ ድልድይ ወይስ የጸሎት ደጅ?</h3>
+  <p>እዚህ ላይ የሁለቱን አሳቢዎች ዘዴዎች ስናነጻጽር፣ አንድ አንባቢን የሚያስደንቅ መገናኛ እና አንድ ግልጽ መለያያ እንመለከታለን፦</p>
+
+  <div class="callout analogy">
+    <div class="callout-title">ምሳሌ፦ በሁለት ዳርቻዎች መካከል ያለው ድልድይ</div>
+    <p>በአንድ ወንዝ አንድ ዳርቻ ላይ «የተጨነቀው የቀን አእምሮ» አለ፤ በሌላኛው ዳርቻ ላይ ደግሞ «ጥልቅ የውስጥ ሕይወት» አለ። ሁለቱም መምህራን <strong>የውጪውን ጫጫታ በዝምታ ማቆም</strong>፣ <strong>ከእንቅልፍ ጋር የተያያዘውን የሌሊት ጸጥታ መጠቀም</strong>፣ እና <strong>ምናብን (Imagination/Khayal) እንደ ድልድይ መሻገር</strong> ያስተምራሉ! ከሥነ-ልቦና አንጻር፣ ሁለቱም «ንቁው ትንታኔያዊ አእምሮ ጸጥ ሲል ልብ ይከፈታል» በሚለው ተፈጥሯዊ ሕግ ላይ ይገናኛሉ።</p>
+  </div>
+
+  <ul>
+    <li><strong>«ዝንጋቴና ጠባብ ልብ» vs. «አሉታዊ ስሜት»፦</strong> ኔቪል «አሉታዊ ስሜትና ጥርጣሬ ንዑስ አእምሮህን ይመርዛሉ» ሲሉ፣ ኢብን ዓረቢ ደግሞ «ዝንጋቴና የነፍስ ፍላጎት (<em>al-Hawa</em>) የልብን መስታወት ያዝጋሉ» ይላሉ። ሁለቱም ችግሩን ከውጪ ወደ ውስጥ—ወደ ሰው ልብና ስሜት—ይመልሳሉ።</li>
+    <li><strong>«ዚክርና መለኮታዊ ስጦታ» vs. «የግምት ሕግ (Law of Assumption)»፦</strong> ልዩነቱ እዚህ ጋር ገዝፎ ይወጣል! ኢብን ዓረቢ የሌሊቱን ጸጥታና ብቸኝነት (<em>Khalwa</em>) የሚገቡት <em>«ፈጣሪን ለማዘዝ»</em> ወይም <em>«የግል ምኞቴን በንዑስ አእምሮዬ ላይ ላትም»</em> ብለው አይደለም፤ ይልቁንም የልብን ዕቃ አጽድተው ፈጣሪ የወደደውን መለኮታዊ ስጦታና ምሕረት (<em>al-Minah wa al-Altaf</em>) በትሕትና ለመቀበል ነው። ኔቪል ጎዳርድ ግን የራስህ ምናብና ስሜት ሕጉ ራሱ እንደሆነና «የመረጥከውን ግምት በእምነት ከተቀበልክ የግድ ይፈጸማል» በማለት፣ ፈጣሪውን ከግል ፈቃድና ምናብ ጋር አንድ ያደርጉታል።</li>
+  </ul>
+
+  <section class="chapter-takeaways">
+    <div class="takeaway-box key">
+      <h4>1. የምዕራፉ ዋና ቁልፍ በአንድ ዓረፍተ ነገር</h4>
+      <p>ለኢብን ዓረቢ ፍጥረት በመሐሪው እስትንፋስ የሚገለጥ መለኮታዊ ስጦታ ሲሆን መፍትሔውም ልብን በዚክርና በጸጥታ አጽድቶ መለኮታዊ ጸጋን መቀበል ነው፤ ለኔቪል ግን ዓለም የስሜት ነጸብራቅ ስለሆነ መፍትሔው በእንቅልፍ ዋዜማ በግምት ሕግ አዲስ ስሜትን ማተም ነው።</p>
+    </div>
+    <div class="takeaway-box confusion">
+      <h4>2. የተፈታው ትልቁ ግራ መጋባት</h4>
+      <p>የኢብን ዓረቢ «ምናብ» (<em>'Alam al-Khayal</em>) እና «የሌሊት ጸጥታ» የሰውን ልብ ከፈጣሪ መልእክት ጋር ለማገናኘት የሚያገለግሉ መንፈሳዊ ድልድዮች እንጂ፣ «አንተ ራስህ ዩኒቨርሱን የምትፈጥር አምላክ ነህ» የሚል የኔቪል ትምህርት አይደሉም።</p>
+    </div>
+    <div class="takeaway-box practice">
+      <h4>3. ተግባራዊ ማሰላሰያ / የዕለት ተዕለት ልምምድ</h4>
+      <p>ዛሬ ማታ ከመተኛትህ 10 ደቂቃ በፊት ስልክህን አስቀምጥ። የቀኑን ጭንቀትና ፍርሃት በዝምታ (<em>al-Samt</em>) አቁም። ከዚያም በእንቅልፍ ዋዜማ ላይ (<em>SATS</em>) ልብህን በምስጋናና በሰላም ስሜት ሙላ—ሆኖም በልብህ ውስጥ «ሁሉን ነገር የማስተካክለው በራሴ ኃይል ነው» በሚል ትዕቢት ሳይሆን፣ «በሰጠኸኝ ሰላምና ተስፋ አመሰግንሃለሁ» በሚል የእምነት ትሕትና ተኛ።</p>
+    </div>
+  </section>
+</article>
+
+<article id="sec-ch4" class="book-section" data-section-title="ምዕራፍ 4፦ ዓለም ከተፈጠረ በኋላ ፈጣሪ የት ነው?">
+  <header class="section-header">
+    <span class="section-kicker">ምዕራፍ አራት</span>
+    <h2>ዓለም ከተፈጠረ በኋላ ፈጣሪ የት ነው? (ያለምንም ግራ መጋባት)</h2>
+    <p class="section-lead">ፈጣሪ «ከፍጥረት ሁሉ የላቀና የተለየ» ከሆነ፣ እንዴት «ከደም ሥራችን በላይ ቅርብ» ሊሆን ይችላል? የመስታወቱ ምሳሌ፣ የኔቪል የፍልስፍና ውስንነት (Solipsism) እና የፀሐይና የከዋክብት ጥያቄ የመጨረሻው እልባት!</p>
+  </header>
+
+  <p>ዓለም ተፈጠረ። ፀሐይ ወጣች፣ ተራሮች ቆሙ፣ እኛም በዚች ምድር ላይ እንመላለሳለን። አሁን የመጨረሻውና እጅግ ፈታኙ ጥያቄ ይመጣል፦ <strong>ፈጣሪ አሁን የት ነው?</strong> በሰማይ ከዋክብት ጀርባ ተቀምጦ በቴሌስኮፕ ይመለከተናል? ወይስ ከዚህ ወንበር፣ ከዚህ ተራራና ከዚህ ሰውነት ጋር ተቀላቅሎ አንድ ሆኗል? ወይስ ደግሞ በውስጣችን ብቻ ተቀምጧል?</p>
+
+  <p>ሰዎች በዚህ ጥያቄ ላይ ከሁለት አንዱ ጽንፍ ውስጥ ይወድቃሉ፦ አንደኛው ጽንፍ ፈጣሪን ሩቅ ሰማይ ውስጥ ቆልፎ «እዚህ ከእኛ ጋር የለም» ይላል፤ ሁለተኛው ጽንፍ ደግሞ «ሁሉም ነገር እግዚአብሔር ነው፤ ተራራውም እግዚአብሔር፣ እኔም እግዚአብሔር ነኝ» ብሎ ፈጣሪንና ፍጡርን ይቀላቅላል። ኢብን ዓረቢ ሁለቱንም ስህተቶች በአንድ ድንቅ ውህደት ያድናቸዋል።</p>
+
+  <h3>1. የኢብን ዓረቢ ታላቅ ውህደት፦ ተንዚህ (Tanzih) እና ተሽቢህ (Tashbih) በአንድነት</h3>
+  <p>በ<em>«ፉሱስ አል-ሒከም»</em> እና በ<em>«አል-ፉቱሃት አል-መኪያ»</em> ውስጥ ኢብን ዓረቢ ሰው እውነትን በትክክል ለማየት <strong>ሁለት ዓይኖች</strong> እንደሚያስፈልጉት ያስተምራሉ። በአንድ ዓይን ብቻ የሚያይ ሰው ጥልቀትን አይለይም፦</p>
+  <ul>
+    <li><strong>የመጀመሪያው ዓይን — ተንዚህ (Tanzih / ፍጹም ልዕልና)፦</strong> ፈጣሪ ከፍጥረት ሙሉ በሙሉ የራቀ፣ በቁስ፣ በቅርጽ፣ በቦታና በጊዜ የማይገደብ መሆኑን ማወቅ ነው። «لَيْسَ كَمِثْلِهِ شَيْءٌ» (ከእርሱ ጋር የሚመሳሰል አንዳችም የለም — ቁርኣን 42:11)። እግዚአብሔር ቤት ውስጥ አይገባም፣ በድንጋይ አይታሰርም፣ በሰው አካል አይጠቀለልም።</li>
+    <li><strong>ሁለተኛው ዓይን — ተሽቢህ (Tashbih / ቅርበትና መገለጥ)፦</strong> የዚሁ የላቀ ፈጣሪ መገኘትና እውቀት ከፍጥረቱ አንድም ቅጽበት አለመራቁን ማወቅ ነው። «وَنَحْنُ أَقْرَبُ إِلَيْهِ مِنْ حَبْلِ الْوَرِيدِ» (እኛም ከደም ሥሩ በላይ ወደ እርሱ የቀረብን ነን — ቁርኣን 50:16)፣ እንዲሁም «وَهُوَ مَعَكُمْ أَيْنَ مَا كُنتُمْ» (በየትም ብትሆኑ እርሱ ከእናንተ ጋር ነው — ቁርኣን 57:4)።</li>
+  </ul>
+
+  <p>ለአብዛኛው ሰው አእምሮ «ሩቅ» እና «ቅርብ» የሚጋጩ ቃላት ይመስላሉ። እንዴት አንድ አካል ከፍጥረት ሁሉ ውጪና የላቀ ሆኖ፣ በተመሳሳይ ጊዜ ከደም ሥር በላይ ቅርብ ይሆናል? ኢብን ዓረቢ ይህንን ግራ መጋባት በማይረሳ የመስታወት ምሳሌ ይፈታዋል፦</p>
+
+  <div class="callout analogy">
+    <div class="callout-title">ታላቁ የመስታወት ምሳሌ (Mirror Analogy)</div>
+    <p>በመስታወት ፊት ቁምና ፊትህን ተመልከት። አሁን ራስህን ሦስት ጥያቄዎች ጠይቅ፦</p>
+    <ol>
+      <li><strong>ፊትህ በመስታወቱ ብርጭቆ «ውስጥ» ገብቶ ተቀምጧል?</strong> አይደለም! ብርጭቆውን ብትሰብረው ፊትህ አይቆረጥም፤ ሥጋህና ደምህ በብርጭቆው ውስጥ የሉም። ይህ <strong>ተንዚህ (Tanzih)</strong> ነው—አንተ ከመስታወቱ ሙሉ በሙሉ የተለየህና የላቅህ ነህ።</li>
+      <li><strong>ታዲያ በመስታወቱ ውስጥ የሚታየው ምስል ከአንተ የራቀ ነው?</strong> በፍጹም! ፊትህ ባይኖር ምስሉ በቅጽበት ይጠፋል፤ ምስሉ መላውን መስታወት ሞልቶታል። ይህ <strong>ተሽቢህ (Tashbih)</strong> ነው—ያንተ መገኘት መስታወቱን በቅርበት ሞልቶታል።</li>
+      <li><strong>መስታወቱ «እኔ ራሴ ሰውዬው ነኝ» ቢል እውነት ነው?</strong> በፍጹም! መስታወቱ ፊትህን ያንጸባርቃል እንጂ ባለቤቱ አይደለም።</li>
+    </ol>
+    <p>በኢብን ዓረቢ <em>«ፉሱስ አል-ሒከም»</em> (በነቢዩ ዩሱፍ ምዕራፍም የተነሳው የ<em>ጥላ / Zill</em> ምሳሌ ጋር ተጣምሮ)፣ መላው ዓለም የፈጣሪ መስታወትና ጥላ ነው። እግዚአብሔር በዓለም ውስጥ እንደ ቁስ አልታሰረም (<em>Tanzih</em>)፤ ነገር ግን የዓለም ሕልውና ሁሉ በየቅጽበቱ የሚቆመው በእርሱ መገለጥና ቅርበት ነው (<em>Tashbih</em>)።</p>
+  </div>
+
+  <h3>2. የኔቪል ጎዳርድ እይታ እና የፍልስፍና ውስንነቱ (Solipsism)</h3>
+  <p>ኔቪል ጎዳርድ «ዓለም ከተፈጠረ በኋላ ፈጣሪ የት ነው?» ለሚለው ጥያቄ የሚሰጡት መልስ ከላይ ከኢብን ዓረቢ «ተንዚህ» ጋር በአንድ ቁልፍ ነጥብ ይለያል።</p>
+  <p>በ<em>«The Power of Awareness»</em> (1952፣ ምዕራፍ 1፦ «I AM») ላይ ኔቪል እንዲህ ይላሉ፦</p>
+
+  <blockquote class="quote">
+    <p>«በመገለጥ (manifestation) መሃል ላይ እልፍ አእላፍ ቅርጾችን ወይም ስለ ራሱ ያሉ ግምቶችን ሆኖ የሚገለጥ አንድ ‹I AM› ብቻ አለ፤ ‹እኔ ነኝ› የሚለው የፍጹሙ መገለጫና የሁሉ ነገር መሠረት ነው።»</p>
+    <cite>— ኔቪል ጎዳርድ፣ «The Power of Awareness» (1952)፣ ምዕራፍ 1: "I AM"</cite>
+  </blockquote>
+
+  <p>እንደ ኔቪል ከሆነ፣ ፈጣሪ ከፍጥረት «ውጪ» ያለ ሳይሆን፣ በእያንዳንዱ ሰው ውስጥ «እኔ ነኝ» ብሎ የሚናገረው አንዱ ያልተከፈለ ንቃተ ሕሊና (Unconditioned I AM) ራሱ ነው—ልክ አንዱ ውኃ በሺህ ብርጭቆዎች ውስጥ የተለያዩ ቅርጾችን እንደሚይዝ።</p>
+
+  <h4>የኔቪል አመለካከት የሚያስነሳው ከባድ የፍልስፍና ውስንነት (Solipsism)</h4>
+  <p>እዚህ ጋር ታማኝ ምሁር መሸፈን የሌለበት አንድ ትልቅ የፍልስፍና ትችት አለ። የኔቪልን ትምህርት እስከ ጫፉ ስንወስደው <strong>«ሶሊፕሲዝም» (Solipsism — በዓለም ላይ ያለው ብቸኛ እውነተኛ አእምሮ የኔ ብቻ ነው)</strong> ወደሚል አጣብቂኝ ሊገፋ ይችላል፦</p>
+  <ul>
+    <li>«የውጪው ዓለም በሙሉ የራሴ ንቃተ ሕሊና ውጤት ነው» ካልኩ፣ ታዲያ ሌሎች ሰዎች የራሳቸው ሕመም፣ ደስታና ነፃ ፈቃድ ያላቸው እውነተኛ ነፍሳት ናቸው ወይስ የእኔ ሕልም ገጸ-ባሕርያት?</li>
+    <li>ከሁሉም በላይ ደግሞ የአንባቢው ትልቁ ጥያቄ እንደገና በሙሉ ኃይሉ ይቆማል፦</li>
+  </ul>
+
+  <div class="callout contrast">
+    <div class="callout-title">የአንባቢው ትልቁ የፍልስፍና ጥያቄ — ሙሉውና የመጨረሻው መልስ</div>
+    <p><strong>ጥያቄ፦ «አዌርነስ/ንቃተ ሕሊና ብቸኛው እውነታ ከሆነ፣ እኔ ከመወለዴ በፊት የነበሩትን ፀሐይ፣ ከዋክብትና ታሪክ ማን ፈጠራቸው?»</strong></p>
+    <p><strong>1. የኔቪል ጎዳርድ ሙከራና ውስንነቱ፦</strong> ኔቪል ይህን ጥያቄ የሚመልሱት «I AM» ን በሁለት በመክፈል ነው—የግለሰብ ታሪክህ (የተገደበው ሁኔታ) እና ጊዜ-አልባው አዌርነስ (Unconditioned I AM)። ፀሐይና ከዋክብት ከግል ልደትህ በፊት የነበሩት ባልተገደበው አዌርነስ ውስጥ ነው ይላሉ። ነገር ግን «ታዲያ ያ ጊዜ-አልባ አዌርነስ ከእኔ ከግለሰቡ የተለየ ሉዓላዊ ፈጣሪ ነው ወይስ የኔው የግል ምናብ ነው?» ሲባል፣ ኔቪል የግል ምናብን «አምላክ» በማለታቸው መካከሉ ግልጽ ሳይሆን ይቀራል፤ የግለሰቡንም ኃላፊነት ከጋራ ተጨባጭ ዓለም ጋር ለማስታረቅ ይቸገራል።</p>
+    <p><strong>2. የኢብን ዓረቢ ፍጹም ግልጽና ያልተዛባ መልስ፦</strong> በኢብን ዓረቢ ትምህርት ግን የግለሰብ አእምሮ ከጋራው እውነታ ጋር በፍጹም አይጋጭም። <strong>የፀሐይ፣ የከዋክብትና የታሪክ ፈጣሪ የእኔ ወይም ያንተ ግለሰባዊ ንቃተ ሕሊና አይደለም፤ እውነተኛው መኖር (al-Wujud al-Haqq) ራሱ ነው!</strong></p>
+    <p>እግዚአብሔር ዓለምን ከዘመናት በፊት በራሱ ዘላለማዊ ዕውቀትና በ<em>ነፈስ አል-ረሕማን</em> ፈጠረው። የእኔ የግል ልብና ንቃተ ሕሊና (<em>al-Qabil</em>) የተወለደውና የነቃው ቀድሞ በተሠራው የፈጣሪ ቤት ውስጥ ነው። ስለዚህ ፀሐይ ከመወለዴ በፊት የነበረችው በእውነተኛው ፈጣሪ መገለጥ (<em>Tajalli</em>) ነው፤ እኔ የማደርገው ነገር በውስጣዊው ልቤና ምርጫዬ ያንን ቀድሞ የነበረውን ዓለም በተሰጠኝ አቅም (<em>Isti'dad</em>) መቀበልና መኖር ነው። ሌሎች ሰዎችም የኔ ቅዠት ሳይሆኑ፣ ልክ እንደኔው የራሳቸው ኃላፊነትና ልብ ያላቸው የፈጣሪ መስታወቶች ናቸው!</p>
+  </div>
+
+  <h3>3. አጠቃላይ የንጽጽር ሰንጠረዥ፦ አራቱ ጥያቄዎችና የዕለት ተዕለት ትርጉማቸው</h3>
+  <p>እስካሁን የተጓዝንበትን አጠቃላይ ካርታ ያለምንም ግራ መጋባት በአንድ ሰንጠረዥ እንመልከተው፦</p>
+
+  <div class="table-wrap" tabindex="0" role="region" aria-label="የንጽጽር ሰንጠረዥ">
+    <table class="comparison-table">
+      <thead>
+        <tr>
+          <th>መሠረታዊ ጥያቄ</th>
+          <th>በሙሒዩዲን ኢብን ዓረቢ እይታ (ተሰውፍ)</th>
+          <th>በኔቪል ጎዳርድ እይታ (ኒው ቶት)</th>
+          <th>የጋራ መገናኛ እና የዕለት ተዕለት ተግባራዊ ትርጉም</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1. ፈጣሪ ማነው?</strong></td>
+          <td>በራሱ የቆመው እውነተኛ መኖር (<em>Wajib al-Wujud / al-Haqq</em>)። ከፍጡራን ጋር ፍጹም አይመሳሰልም (<em>Tanzih: ليس كمثله شيء</em>)። የሰው ልብ/ንቃተ ሕሊና የተፈጠረ መስታወት (<em>al-Qabil</em>) ነው።</td>
+          <td>«እኔ ነኝ» (<em>I AM</em> / Unconditioned Consciousness)። የሰው ልጅ ውስጣዊ ንቃተ ሕሊናና ምናብ ራሱ ብቸኛው ፈጣሪና መንስኤ ነው።</td>
+          <td><strong>መገናኛ፦</strong> እውነታ በጭፍን ቁስ አይጀምርም።<br><strong>በዕለት ተዕለት ሕይወት፦</strong> ውስጣዊ ሕሊናህን አክብር፤ ነገር ግን መስታወት እንጂ ፀሐይ እንዳልሆንክ በትሕትና እወቅ።</td>
+        </tr>
+        <tr>
+          <td><strong>2. ዓለም ከመፈጠሩ በፊት ፈጣሪ የት ነበር?</strong></td>
+          <td>ጊዜና ቦታ ገና አልተፈጠሩም ነበር። <em>«አላህ ነበር፣ ከእርሱ ጋርም ምንም አልነበረም»</em>፤ በ<em>ስውሩ ሀብት</em> (al-Kanz al-Makhfi) እና አየር በሌለው <em>አል-ዓማ</em> ውስጥ።</td>
+          <td>ስም፣ ቦታ፣ ታሪክና ትዝታ (Conditioned States) ከመፈጠራቸው በፊት ያለ ንጹሕ ያልተገደበ አዌርነስ።</td>
+          <td><strong>መገናኛ፦</strong> ቦታና ጊዜ የተፈጠሩ ቅርጾች ናቸው።<br><strong>በዕለት ተዕለት ሕይወት፦</strong> ራስህን ባለፈው ታሪክህና በአሁኑ ቦታህ ብቻ አትገድብ፤ ከጭንብል በፊት ያለውን የልብ ጸጥታ እወቅ።</td>
+        </tr>
+        <tr>
+          <td><strong>3. ፍጥረት እንዴት ተጀመረ? (ችግርና መፍትሔ)</strong></td>
+          <td>በ<em>ነፈስ አል-ረሕማን</em>ና በ<em>ተጀሊ</em> (መገለጥ)፣ እንደ ልብ ዝግጁነት (<em>Isti'dad</em>)።<br><strong>ችግር፦</strong> ዝንጋቴ (<em>al-Ghafalah</em>)፣ <em>al-Hawa</em> እና የልብ መጥበብ።<br><strong>መፍትሔ፦</strong> ዚክር፣ ዝምታ (<em>al-Samt</em>)፣ ብቸኝነት (<em>Khalwa</em>)፣ የሰው ሌሊትና እውነተኛ ምናብ (<em>al-Khayal</em>)።</td>
+          <td>የተገደበ ንቃተ ሕሊና በውጪው ዓለም ቅርጽ በመያዙ።<br><strong>ችግር፦</strong> ፍርሃት፣ ጥርጣሬና አሉታዊ ዕለታዊ ስሜት።<br><strong>መፍትሔ፦</strong> በእንቅልፍ ዋዜማ (<em>SATS</em>) ምኞትህ እንደተፈጸመ በስሜት መኖር (<em>Law of Assumption</em>)።</td>
+          <td><strong>መገናኛ፦</strong> ዝምታ፣ የሌሊት ጸጥታ፣ ምናብና የልብ ስሜት ለውጥ ያመጣሉ።<br><strong>በዕለት ተዕለት ሕይወት፦</strong> ማታ ከመተኛትህ በፊት አእምሮህን ከፍርሃት አጽዳ፤ ልብህን በምስጋና፣ በተስፋና በጸሎት አርጋጋ።</td>
+        </tr>
+        <tr>
+          <td><strong>4. ዓለም ከተፈጠረ በኋላ ፈጣሪ የት ነው?</strong></td>
+          <td><strong>ተንዚህ + ተሽቢህ</strong> በአንድነት፦ በቦታ ውስጥ አልታሰረም፣ ከፍጥረት የላቀ ነው፤ ግን እንደ ፊት በመስታወት ውስጥ ከደም ሥር በላይ ቅርብ ነው። ፀሐይና ታሪክ በእርሱ የቆሙ ናቸው።</td>
+          <td>አንዱ ያልተከፈለ <em>I AM</em> በተለያዩ ቅርጾች ራሱን ይገልጻል (ነገር ግን የግልና የጋራ ዓለም ልዩነት / Solipsism ውስንነት አለበት)።</td>
+          <td><strong>መገናኛ፦</strong> ቅርበት ከውስጥ ይለማመዳል።<br><strong>በዕለት ተዕለት ሕይወት፦</strong> በመስታወቱ ውበት ውስጥ ፈጣሪን አድንቅ፤ ከመስታወቱ ባሻገር ላለው ጌታም ስገድ፤ ሌሎችንም አክብር።</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <section class="chapter-takeaways">
+    <div class="takeaway-box key">
+      <h4>1. የምዕራፉ ዋና ቁልፍ በአንድ ዓረፍተ ነገር</h4>
+      <p>ፈጣሪ ከዓለም ጋር ተቀላቅሎ ፍጡር ሳይሆን (<em>Tanzih</em>)፣ እንደ ፊት በመስታወት ውስጥ መላውን ፍጥረት በሕልውናና በቅርበት ደግፎ የያዘ (<em>Tashbih</em>) እውነተኛ መኖር ነው።</p>
+    </div>
+    <div class="takeaway-box confusion">
+      <h4>2. የተፈታው ትልቁ ግራ መጋባት</h4>
+      <p>«አምላክ ከደም ሥሬ በላይ ቅርብ ከሆነ እኔ ራሴ አምላክ ነኝ ማለት ነው» ወይም «ንቃተ ሕሊና ብቸኛው እውነታ ከሆነ ፀሐይንና ታሪክን የፈጠርኩት እኔ ነኝ» የሚለው የሶሊፕሲዝም ወጥመድ ተፈቷል። ቅርበት ማለት አንድነት በማንነት ማለት አይደለም።</p>
+    </div>
+    <div class="takeaway-box practice">
+      <h4>3. ተግባራዊ ማሰላሰያ / የዕለት ተዕለት ልምምድ</h4>
+      <p>ዛሬ በመስታወት ፊት ስትቆም ወይም ፀሐይ ስትጠልቅ ስታይ፣ በአንድ ጊዜ ሁለት እውነቶችን በልብህ አስብ፦ (1) «ይህ ሁሉ ውበትና ሕይወት ያለ ፈጣሪ ቅርበት ለአፍታ እንኳን መቆም አይችልም (<em>Tashbih</em>)»፣ (2) «ይህንን ሁሉ ያቆመው ፈጣሪ ግን ከዚህ መስታወትና ከኔ አእምሮ በላይ ፍጹም የላቀ ነው (<em>Tanzih</em>)»።</p>
+    </div>
+  </section>
+</article>
+
+<article id="sec-conclusion" class="book-section" data-section-title="ማጠቃለያ፦ በግልጽነት ወደፊት መጓዝ">
+  <header class="section-header">
+    <span class="section-kicker">ማጠቃለያ</span>
+    <h2>በግልጽነት ወደፊት መጓዝ</h2>
+    <p class="section-lead">ከሁለቱ ታላላቅ መምህራን ጉዞ በኋላ፣ አንድ ተራ ሰው በዕለት ተዕለት ሕይወቱ ውስጥ ትሕትናንና ውስጣዊ ኃይልን ሳያጋጭ እንዴት በሰላም ይኖራል?</p>
+  </header>
+
+  <p>በዚህ መጽሐፍ ውስጥ ከ12ኛው ክፍለ ዘመን የአንዳሉሲያና የመካ መንፈሳዊ ጥልቀት እስከ 20ኛው ክፍለ ዘመን የኒውዮርክ የንቃተ ሕሊና ትምህርት ድረስ ረዥም ጉዞ አድርገናል። አሁን ግን ጥያቄው «መረጃ ሰበሰብኩ» የሚለው ሳይሆን፣ <strong>«ከዛሬ ጀምሮ ልቤንና ሕይወቴን እንዴት ልኑር?»</strong> የሚለው ነው።</p>
+
+  <p>ብዙ ሰዎች መንፈሳዊ መጽሐፍ ሲያነቡ ከሁለት አንዱን ስህተት ይሠራሉ፦ ወይ «ሁሉም ነገር በፈጣሪ እጅ ነውና የኔ ልብና ስሜት ምንም ዋጋ የለውም» ብለው በጭፍን ፍርሃትና በዝንጋቴ እጃቸውን አጣጥፈው ይቀመጣሉ፤ አሊያም ደግሞ «እኔ ራሴ ፈጣሪ ነኝ» ብለው ትዕቢት ውስጥ ይገባሉ—በኋላም ባልተጠበቀ ሕመም፣ ኪሳራ ወይም የሕይወት ማዕበል ሲመታ ውስጣቸው ይሰበራል።</p>
+
+  <p>ይህ መጽሐፍ ከሁለቱም ወጥመዶች ነፃ የሆነ ሦስተኛ፣ ሰላማዊና ግልጽ መንገድ ያሳየናል፦</p>
+
+  <h3>1. ባለቤት ሳይሆን ታማኝ መስታወት ሁን</h3>
+  <p>የጨረቃ ብርሃን የራሷ ባይሆንም፣ ጨለማን የማብራት ኃይሏ ግን እውነተኛ ነው። አንተም ፈጣሪ ባትሆንም፣ የፈጣሪን ሰላም፣ ጥበብ፣ ርኅራኄና ውበት የሚያንጸባርቅ ክቡር <strong>መስታወት (al-Qabil)</strong> ነህ። ራስህን እንደ አምላክ ማየት ትዕቢትና ሸክም ነው—ዓለምን ሁሉ በትከሻህ ላይ መሸከም አትችልምና! በተቃራኒው ግን ውስጣዊ ንቃተ ሕሊናህንና የልብህን መስታወት ንፁሕ ማድረግ ያንተ ታላቅ ኃላፊነት ነው።</p>
+
+  <h3>2. የውስጡን ዝምታና የስሜት ንጽሕና ጠብቅ</h3>
+  <p>ኢብን ዓረቢ «የልብህን መቀበያ አቅም (<em>Isti'dad</em>) በዝምታና በዚክር አስፋ» ሲሉ፣ ኔቪልም «ስሜትህንና የእንቅልፍ ዋዜማ ሐሳብህን ጠብቅ» ሲሉ፣ በዕለት ተዕለት ልምምድ ላይ ሁለቱም አንድ ወርቃማ ምክር ይሰጡናል፦ <strong>የልብህን አየር በፍርሃትና በቅሬታ አትበክል።</strong></p>
+  <p>በቀን ውስጥ ለአፍታ ቆም ብለህ (<em>Khalwa</em> እና <em>Samt</em>) ውስጣዊ ጫጫታህን አቁም። ማታም ወደ መኝታ ስትሄድ (<em>State Akin to Sleep</em> እና <em>Qiyam / al-Layl al-Insani</em>) በምሬትና በበቀል አትተኛ። ልብህን በምስጋና፣ በሰላም፣ በበጎ ተስፋና በትሕትና ሙላው።</p>
+
+  <h3>3. ትሕትና እና ግልጽነት አብረው ይሄዳሉ</h3>
+  <p>እውነተኛ ራስን ማወቅ ሰውን አያኮራም፤ ይልቁንም ያረጋጋል። «ከመወለዴ በፊት የነበሩት ፀሐይና ከዋክብት በእውነተኛው ፈጣሪ የቆሙ ናቸው» ስትል ዓለምን መፍጠር የራስህ ጭንቀት እንዳልሆነ ታርፋለህ። በሌላ በኩል ደግሞ «የልቤ ዝግጁነትና ዕለታዊ ስሜቴ ከፈጣሪ የምቀበለውን ብርሃን ይቀርጻሉ» ስትል፣ የሕይወትህ ተመልካች ሳይሆን ንቁ ተሳታፊ ትሆናለህ።</p>
+
+  <div class="callout analogy">
+    <div class="callout-title">የመጨረሻው የሰላም መርሕ</div>
+    <p>መስታወትህን በጸጥታ፣ በምስጋናና በበጎ ግምት አጽዳ (የሰው ድርሻ)፤ ብርሃኑንና መገለጡን ግን ምንም ለማይመስለው ለዘላለማዊው ፈጣሪ በትሕትና ስጥ (የፈጣሪ ሉዓላዊነት)። ያኔ ግራ መጋባት ይጠፋል፤ ውስጣዊ ጸጥታና ጽኑ እምነትም በልብህ ውስጥ ይነግሣሉ።</p>
+  </div>
+</article>
+
+<article id="sec-glossary" class="book-section" data-section-title="የቃላት መፍቻ (Glossary)">
+  <header class="section-header">
+    <span class="section-kicker">የቃላት መፍቻ</span>
+    <h2>የቃላት መፍቻ (Glossary)</h2>
+    <p class="section-lead">በዚህ መጽሐፍ ውስጥ የተጠቀሱት የሙሒዩዲን ኢብን ዓረቢ ቁልፍ የዓረብኛ ጽንሰ ሐሳቦችና የኔቪል ጎዳርድ መሠረታዊ ቃላት ግልጽ የአማርኛ ትርጉም።</p>
+  </header>
+
+  <div class="glossary-filter-wrap no-print">
+    <input type="search" id="glossarySearch" class="glossary-search" placeholder="ቃል ፈልግ... (ለምሳሌ፦ Tanzih, I AM, ዝምታ, Isti'dad)" aria-label="የቃላት መፍቻ መፈለጊያ">
+    <div class="glossary-tabs" role="group" aria-label="የቃላት ምድብ">
+      <button type="button" class="tab-btn active" data-filter="all" aria-pressed="true">ሁሉም</button>
+      <button type="button" class="tab-btn" data-filter="arabi" aria-pressed="false">የኢብን ዓረቢ ቃላት</button>
+      <button type="button" class="tab-btn" data-filter="neville" aria-pressed="false">የኔቪል ጎዳርድ ቃላት</button>
+    </div>
+  </div>
+  <div id="glossaryStatus" class="visually-hidden" role="status" aria-live="polite"></div>
+
+  <h3>ክፍል 1፦ የሙሒዩዲን ኢብን ዓረቢ ዋና ዋና የዓረብኛ ቃላት</h3>
+  <div class="glossary-grid" data-group="arabi">
+    <div class="glossary-card" data-category="arabi">
+      <div class="term-head">
+        <span class="term-name">አል-ውጁድ አል-ሐቅ (al-Wujud al-Haqq / الوجود الحق)</span>
+        <span class="term-badge arabi">ኢብን ዓረቢ</span>
+      </div>
+      <p><strong>ትርጉም፦</strong> እውነተኛውና በራሱ የቆመው መኖር (Wajib al-Wujud)። መኖሩ ከማንም ያልተበደረ፣ ዘላለማዊ የሆነው ብቸኛው ፈጣሪ (አላህ)።</p>
+    </div>
+
+    <div class="glossary-card" data-category="arabi">
+      <div class="term-head">
+        <span class="term-name">አል-ውጁድ አል-ሙምኪን እና አል-ቃቢል (al-Wujud al-Mumkin &amp; al-Qabil)</span>
+        <span class="term-badge arabi">ኢብን ዓረቢ</span>
+      </div>
+      <p><strong>ትርጉም፦</strong> ጥገኛው መኖርና «ተቀባዩ ዕቃ/መስታወት»። በራሳቸው የመኖር ኃይል የሌላቸው፣ ነገር ግን የፈጣሪን መገለጥ የሚቀበሉ ፍጥረታት ሁሉ።</p>
+    </div>
+
+    <div class="glossary-card" data-category="arabi">
+      <div class="term-head">
+        <span class="term-name">ተንዚህ (Tanzih / تنزيه)</span>
+        <span class="term-badge arabi">ኢብን ዓረቢ</span>
+      </div>
+      <p><strong>ትርጉም፦</strong> ፈጣሪን ከፍጡራን ጉድለት፣ ቅርጽ፣ ቦታ፣ ጊዜና ተመሳሳይነት ፍጹም የጸዳና የላቀ አድርጎ ማወቅ («لَيْسَ كَمِثْلِهِ شَيْءٌ» — ከእርሱ ጋር የሚመሳሰል የለም)።</p>
+    </div>
+
+    <div class="glossary-card" data-category="arabi">
+      <div class="term-head">
+        <span class="term-name">ተሽቢህ (Tashbih / تشبيه)</span>
+        <span class="term-badge arabi">ኢብን ዓረቢ</span>
+      </div>
+      <p><strong>ትርጉም፦</strong> ፈጣሪ በስሞቹ፣ በምሕረቱና በእውቀቱ በፍጥረት መስታወት ውስጥ በቅርበት መገለጡን ማወቅ («ከደም ሥር በላይ ቅርብ» መሆኑን መገንዘብ)።</p>
+    </div>
+
+    <div class="glossary-card" data-category="arabi">
+      <div class="term-head">
+        <span class="term-name">አል-ዓማ (al-'Ama / العماء) እና አል-ከንዝ አል-መኽፊ (al-Kanz al-Makhfi)</span>
+        <span class="term-badge arabi">ኢብን ዓረቢ</span>
+      </div>
+      <p><strong>ትርጉም፦</strong> <em>አል-ከንዝ አል-መኽፊ</em> ፍጥረት ከመገለጡ በፊት የነበረው «ስውሩ ሀብት» ሲሆን፣ <em>አል-ዓማ</em> ደግሞ ከበላዩም ከበታቹም አየር የሌለበት የመጀመሪያው ረቂቅ መለኮታዊ ደመና (የፍጥረት መነሻ) ነው።</p>
+    </div>
+
+    <div class="glossary-card" data-category="arabi">
+      <div class="term-head">
+        <span class="term-name">ተጀሊ (Tajalli / تجلّي) እና ነፈስ አል-ረሕማን (Nafas al-Rahman)</span>
+        <span class="term-badge arabi">ኢብን ዓረቢ</span>
+      </div>
+      <p><strong>ትርጉም፦</strong> <em>ተጀሊ</em> የማያቋርጥ መለኮታዊ መገለጥ ነው፤ <em>ነፈስ አል-ረሕማን</em> ደግሞ («የመሐሪው እስትንፋስ») በ<em>ፉቱሃት</em> ምዕራፍ 198 እንደተገለጸው የፍጥረትን ቃላት ወደ መኖር የሚያወጣው መለኮታዊ ትንፋሽ ነው።</p>
+    </div>
+
+    <div class="glossary-card" data-category="arabi">
+      <div class="term-head">
+        <span class="term-name">ኢስቲዕዳድ (Isti'dad / استعداد)</span>
+        <span class="term-badge arabi">ኢብን ዓረቢ</span>
+      </div>
+      <p><strong>ትርጉም፦</strong> የልብ ወይም የፍጡር መቀበያ ዝግጁነትና አቅም (በ<em>ፉሱስ አል-ሒከም — ሹዓይብ</em>)። ዝናብ ለሁሉ እኩል ቢዘንብም፣ እያንዳንዱ ዕቃ የሚቀበለው እንደ ስፋቱና ንጽሕናው መጠን ነው።</p>
+    </div>
+
+    <div class="glossary-card" data-category="arabi">
+      <div class="term-head">
+        <span class="term-name">አል-ለይል አል-ኢንሳኒ (al-Layl al-Insani / الليل الإنساني)</span>
+        <span class="term-badge arabi">ኢብን ዓረቢ</span>
+      </div>
+      <p><strong>ትርጉም፦</strong> «የሰው ሌሊት»። ኢብን ዓረቢ ሰውን በሦስት ክፍሎች (ምድራዊ አካል፣ እንስሳዊ ነፍስ፣ እና መለኮታዊ እስትንፋስ <em>al-ruh al-manfukh</em>) ከፍለው፣ በመጨረሻው ሲሶ ላይ መለኮታዊ ጸጋ እንደሚወርድ ያስረዳሉ።</p>
+    </div>
+
+    <div class="glossary-card" data-category="arabi">
+      <div class="term-head">
+        <span class="term-name">ኸልዋ (Khalwa / خلوة)</span>
+        <span class="term-badge arabi">ኢብን ዓረቢ</span>
+      </div>
+      <p><strong>ትርጉም፦</strong> መንፈሳዊ ብቸኝነት (<em>ፉቱሃት</em> ምዕራፍ 78)። ልብን ከዓለማዊ ትርምስና ከንቱ ወሬ አግልሎ ከፈጣሪ ጋር በጸጥታ መቆየት።</p>
+    </div>
+
+    <div class="glossary-card" data-category="arabi">
+      <div class="term-head">
+        <span class="term-name">አል-ሰምት (al-Samt / الصمت)</span>
+        <span class="term-badge arabi">ኢብን ዓረቢ</span>
+      </div>
+      <p><strong>ትርጉም፦</strong> ዝምታ (ከኸልዋ ጋር የሚተገበርና በ<em>ፉቱሃት</em> ምዕራፍ 96 የተተነተነ)። ምላስን ከአላስፈላጊ ንግግር፣ አእምሮንም ከጫጫታ በማቆም ውስጣዊ መስሚያን መክፈት።</p>
+    </div>
+
+    <div class="glossary-card" data-category="arabi">
+      <div class="term-head">
+        <span class="term-name">ዚክር (Dhikr / ذكر)</span>
+        <span class="term-badge arabi">ኢብን ዓረቢ</span>
+      </div>
+      <p><strong>ትርጉም፦</strong> ዝንጋቴን የሚሽር የምላስና የልብ ማስታወስ። በልብ ውስጥ የፈጣሪን መገኘትና ስም በንቃት መያዝ።</p>
+    </div>
+
+    <div class="glossary-card" data-category="arabi">
+      <div class="term-head">
+        <span class="term-name">አል-ኸያል (al-Khayal / الخيال) እና በርዘኽ (Barzakh)</span>
+        <span class="term-badge arabi">ኢብን ዓረቢ</span>
+      </div>
+      <p><strong>ትርጉም፦</strong> የምናብ ዓለምና «ድልድይ» (<em>ፉቱሃት</em> ምዕራፍ 188፣ <em>ፉሱስ — ዩሱፍ</em>)። የማይታዩ መንፈሳዊ ትርጉሞች በምስልና በእውነተኛ ራእይ (<em>al-Ru'ya</em>) የሚገለጡበት መካከለኛ ድልድይ።</p>
+    </div>
+
+    <div class="glossary-card" data-category="arabi">
+      <div class="term-head">
+        <span class="term-name">አል-ገፍላህ (al-Ghafalah / الغفلة)</span>
+        <span class="term-badge arabi">ኢብን ዓረቢ</span>
+      </div>
+      <p><strong>ትርጉም፦</strong> ዝንጋቴ / መዘንጋት። የሰው ልጅ የሁሉ ነገር ምንጭ የሆነውን ፈጣሪውን ረስቶ በውጫዊ ነገሮች ብቻ መታለል (የችግር ሥር)።</p>
+    </div>
+
+    <div class="glossary-card" data-category="arabi">
+      <div class="term-head">
+        <span class="term-name">አል-ሀዋ (al-Hawa / الهوى)</span>
+        <span class="term-badge arabi">ኢብን ዓረቢ</span>
+      </div>
+      <p><strong>ትርጉም፦</strong> በስሜታዊነትና በራስ ወዳድነት የሚነዳ የነፍስ ፍላጎት። ልብን የሚያጠብና የመንፈስን መስታወት የሚጋርድ የውስጥ ነፋስ።</p>
+    </div>
+  </div>
+
+  <h3>ክፍል 2፦ የኔቪል ጎዳርድ ቁልፍ ቃላት</h3>
+  <div class="glossary-grid" data-group="neville">
+    <div class="glossary-card" data-category="neville">
+      <div class="term-head">
+        <span class="term-name">I AM («እኔ ነኝ»)</span>
+        <span class="term-badge neville">ኔቪል ጎዳርድ</span>
+      </div>
+      <p><strong>ትርጉም፦</strong> (<em>The Power of Awareness</em>፣ ምዕራፍ 1) ማንኛውም ስም፣ ሥራ ወይም ቅርጽ ከመጨመሩ በፊት ያለው ዘላለማዊ የመኖር ስሜትና ንቃተ ሕሊና። ኔቪል ይህንኑ መጀመሪያው ምክንያትና «አምላክ» ይሉታል።</p>
+    </div>
+
+    <div class="glossary-card" data-category="neville">
+      <div class="term-head">
+        <span class="term-name">Unconditioned Consciousness (ያልተገደበ ንቃተ ሕሊና)</span>
+        <span class="term-badge neville">ኔቪል ጎዳርድ</span>
+      </div>
+      <p><strong>ትርጉም፦</strong> ገና በድህነት፣ በሀብት፣ በፍርሃት ወይም በቦታ ያልተገደበ ንጹሕ የመኖር ንቃት—ልክ ቅርጽ ባልያዘ ብርጭቆ ውስጥ ካልገባ ውኃ ጋር የሚመሳሰል ንጹሕ መሠረት።</p>
+    </div>
+
+    <div class="glossary-card" data-category="neville">
+      <div class="term-head">
+        <span class="term-name">Conditioned State (የተገደበ ሁኔታ)</span>
+        <span class="term-badge neville">ኔቪል ጎዳርድ</span>
+      </div>
+      <p><strong>ትርጉም፦</strong> አንድ ሰው ስለ ራሱ «እኔ ታማሚ ነኝ» ወይም «እኔ የተሳካልኝ ነኝ» ብሎ የሚይዘው ማንኛውም የተለየ ማንነት፣ እምነትና የሕይወት ቅርጽ።</p>
+    </div>
+
+    <div class="glossary-card" data-category="neville">
+      <div class="term-head">
+        <span class="term-name">Law of Assumption (የግምት / የእምነት ሕግ)</span>
+        <span class="term-badge neville">ኔቪል ጎዳርድ</span>
+      </div>
+      <p><strong>ትርጉም፦</strong> (<em>The Power of Awareness</em>፣ ምዕራፍ 3) አንድን ምኞት ገና ወደፊት እንደሚሆን ሳይሆን አሁን እንደ ተፈጸመ አድርገህ በእምነትና በስሜት ስትቀበለው፣ ውጫዊው ዓለም ያንን ስሜት ይመስላል የሚለው የኔቪል መርሕ።</p>
+    </div>
+
+    <div class="glossary-card" data-category="neville">
+      <div class="term-head">
+        <span class="term-name">State Akin to Sleep — SATS (የእንቅልፍ ዋዜማ ሁኔታ)</span>
+        <span class="term-badge neville">ኔቪል ጎዳርድ</span>
+      </div>
+      <p><strong>ትርጉም፦</strong> (<em>Feeling Is the Secret</em>፣ ምዕራፍ 2 እና 3) በመኝታ ሰዓት ሰውነት ሙሉ በሙሉ ሲዝናና እና ተከራካሪው ንቁ አእምሮ ጸጥ ሲል፣ በቀጥታ ወደ ንዑስ አእምሮ ለመግባትና አዲስ ስሜትን ለማተም የሚመች ሰላማዊ በር።</p>
+    </div>
+
+    <div class="glossary-card" data-category="neville">
+      <div class="term-head">
+        <span class="term-name">Dominant Mood (ዕለታዊ የስሜት ሁኔታ)</span>
+        <span class="term-badge neville">ኔቪል ጎዳርድ</span>
+      </div>
+      <p><strong>ትርጉም፦</strong> (<em>Feeling Is the Secret</em>) ለአንድ ደቂቃ የምንለው ቃል ሳይሆን፣ ቀኑን ሙሉ በውስጣችን አድሮ የሚውለው ቋሚ የስሜት ድምፅ (ፍርሃት ወይስ ሰላም/ምስጋና)።</p>
+    </div>
+  </div>
+</article>
+      </div>
+    </main>
+  </div>
+
+  <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="ወደ ላይ ተመለስ">↑</button>
+</body>
+</html>
