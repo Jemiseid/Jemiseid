@@ -749,22 +749,6 @@ a { color: var(--accent); }
 }
 
 /* 7b. Book 1 (Ibn Arabi only) components ---------------------------------- */
-.book1-banner {
-  display: block;
-  margin-bottom: 0.9rem;
-  padding: 0.65rem 0.8rem;
-  border-radius: 10px;
-  background: var(--accent-soft);
-  border: 1px solid rgba(27, 94, 86, 0.35);
-  color: var(--accent);
-  font-size: 0.82rem;
-  font-weight: 700;
-  text-decoration: none;
-  text-align: center;
-}
-.book1-banner:hover { text-decoration: underline; }
-[data-theme="dark"] .book1-banner { border-color: rgba(95, 194, 180, 0.4); }
-
 .nav-sub { padding-inline-start: 0.85rem; }
 .nav-sub .nav-link { padding: 0.42rem 0.6rem; }
 .nav-sub .nav-title { font-size: 0.8rem; font-weight: 500; }
@@ -958,6 +942,96 @@ a { color: var(--accent); }
 @media (min-width: 700px) {
   .five-directions, .day-grid { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
   .self-check-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* 7c. Book 1 — expanded study components ---------------------------------- */
+.series-list {
+  list-style: none;
+  margin: 0.75rem 0 0.9rem;
+  padding: 0;
+  display: grid;
+  gap: 0.35rem;
+}
+.series-item {
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 0.5rem 0.65rem;
+  background: var(--surface-soft);
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+.series-item.current {
+  background: var(--accent-soft);
+  border-color: rgba(27, 94, 86, 0.4);
+}
+.series-item.planned { color: var(--text-muted); opacity: 0.85; }
+.series-item a { color: var(--accent); font-weight: 700; text-decoration: none; }
+.series-item a:hover { text-decoration: underline; }
+.series-tag {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 0.08rem 0.45rem;
+  border-radius: 999px;
+  background: var(--surface-alt);
+  color: var(--text-muted);
+  margin-inline-end: 0.35rem;
+}
+.series-item.current .series-tag { background: var(--accent); color: #FFFFFF; }
+[data-theme="dark"] .series-item.current .series-tag { color: #10151B; }
+
+.angle-label {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--gold);
+  margin-bottom: 0.25rem;
+}
+.mechanism-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.55rem;
+  margin: 0.75rem 0 0.9rem;
+}
+.mechanism-item {
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.65rem 0.85rem;
+  font-size: 0.92rem;
+}
+.mechanism-item strong { color: var(--accent); }
+.mechanism-item p { margin: 0; }
+
+.check-tags { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-bottom: 0.55rem; }
+.check-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+}
+
+.protocol-list { counter-reset: protocol; padding-inline-start: 1.6rem; }
+.protocol-list > li { margin-bottom: 0.6rem; }
+.protocol-list > li::marker { color: var(--accent); font-weight: 700; }
+
+.review-card {
+  border: 1px solid var(--border);
+  border-inline-start: 4px solid var(--gold);
+  border-radius: var(--radius-md);
+  padding: 0.9rem 1.05rem;
+  margin: 0.9rem 0;
+  background: var(--surface-soft);
+  break-inside: avoid;
+}
+.review-card h4 { margin: 0 0 0.45rem 0; color: var(--gold); font-size: 0.96rem; }
+.review-card ul { margin: 0; }
+.review-card li:last-child { margin-bottom: 0; }
+
+@media (min-width: 700px) {
+  .mechanism-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 /* 8. Accessibility & print ------------------------------------------------ */
