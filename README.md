@@ -1,13 +1,14 @@
 # ከዝምታ እስከ መገለጥ — ኢብን ዓረቢ እና ኔቪል ጎዳርድ
 
-A production-ready, responsive, accessible static website for the Amharic comparative-spirituality book. All original content, section structure, and anchor links (including `#sec-intro`) are preserved verbatim.
+A production-ready, responsive, accessible static website for the Amharic comparative-spirituality book, plus a standalone second book devoted exclusively to Ibn Arabi. All original content, section structure, and anchor links (including `#sec-intro` and `#sec-ch3`) are preserved verbatim.
 
 ## Files
 
 ```
 index.html            Semantic HTML5, meta/OG tags, full original book content
+ibn-arabi-book.html   Book 1 — ሙሒዩዲን ኢብን ዓረቢ ብቻ (standalone page, linked from main nav)
 assets/styles.css     Mobile-first CSS, light/sepia/dark themes, print styles
-assets/script.js      Theme, font size, drawer, progress, active nav, pager, glossary
+assets/script.js      Theme, font size, drawer, progress, active nav, pager, glossary, self-check
 assets/favicon.svg    Favicon placeholder (derived from the book emblem)
 assets/og-image.png   Social preview image (1200×630)
 vercel.json           Vercel static-site config

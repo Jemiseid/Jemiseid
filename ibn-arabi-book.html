@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="am" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>መጽሐፍ 1 — ሙሒዩዲን ኢብን ዓረቢ ብቻ | ከዝምታ እስከ መገለጥ</title>
+  <meta name="description" content="የልብ ሕክምና በሙሒዩዲን ኢብን ዓረቢ ብቻ፦ በአል-ፉቱሃት አል-መኪያ፣ ፉሱስ አል-ሒከም፣ ሒልየቱል አብዳልና ሪሳለቱል አንዋር መሠረት የችግር ሥር፣ ሰባት ሙሉ መፍትሔዎች፣ የ24 ሰዓትና የ30 ቀን ካርታ በአማርኛ።">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1B5E56">
+  <meta name="color-scheme" content="light dark">
+
+  <!-- Open Graph / social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="am_ET">
+  <meta property="og:site_name" content="ከዝምታ እስከ መገለጥ">
+  <meta property="og:title" content="መጽሐፍ 1 — ሙሒዩዲን ኢብን ዓረቢ ብቻ">
+  <meta property="og:description" content="የሰው ልጅ የጭንቀት፣ የፍርሃትና የመባዘን ሥር በአምስት አቅጣጫ፣ ሰባት ሙሉ የኢብን ዓረቢ መፍትሔዎችና ተግባራዊ የሕይወት ካርታ።">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ከዝምታ እስከ መገለጥ — የመጽሐፉ ምልክት">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="መጽሐፍ 1 — ሙሒዩዲን ኢብን ዓረቢ ብቻ">
+  <meta name="twitter:description" content="የችግር ሥር፣ የመውጫው ድልድይና ሰባት ሙሉ መፍትሔዎች በኢብን ዓረቢ መጽሐፍት መሠረት።">
+  <meta name="twitter:image" content="assets/og-image.png">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/og-image.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">ወደ ዋናው ይዘት ዘልለው ይሂዱ</a>
+
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-left">
+      <button type="button" class="icon-btn" id="menuToggle" aria-label="ማውጫ ክፈት" aria-controls="sidebar" aria-expanded="false">☰ <span class="hide-sm">ማውጫ</span></button>
+      <div class="topbar-title-wrap">
+        <div class="topbar-book">መጽሐፍ 1 — ኢብን ዓረቢ ብቻ</div>
+        <div class="topbar-sub" id="activeSectionLabel">የልብ ሕክምና</div>
+      </div>
+    </div>
+
+    <div class="topbar-controls">
+      <span class="pct-pill" id="progressPct" title="የንባብ እድገት">0%</span>
+      <div class="control-group" aria-label="የፊደል መጠን">
+        <button type="button" class="icon-btn" id="fontDec" title="ፊደል አሳንስ" aria-label="ፊደል አሳንስ">A-</button>
+        <button type="button" class="icon-btn hide-sm" id="fontReset" title="መደበኛ መጠን" aria-label="መደበኛ መጠን">A</button>
+        <button type="button" class="icon-btn" id="fontInc" title="ፊደል አሳድግ" aria-label="ፊደል አሳድግ">A+</button>
+      </div>
+      <div class="control-group" aria-label="የንባብ ቀለም ሁነታ">
+        <button type="button" class="icon-btn theme-btn active" data-theme-val="light" title="ብርሃን ሁነታ" aria-label="ብርሃን ሁነታ" aria-pressed="true">☀</button>
+        <button type="button" class="icon-btn theme-btn" data-theme-val="sepia" title="ወረቀት ሁነታ" aria-label="ወረቀት ሁነታ" aria-pressed="false">📜</button>
+        <button type="button" class="icon-btn theme-btn" data-theme-val="dark" title="ጨለማ ሁነታ" aria-label="ጨለማ ሁነታ" aria-pressed="false">🌙</button>
+      </div>
+      <button type="button" class="icon-btn hide-sm" id="printBtn" title="አትም / PDF" aria-label="አትም / PDF">🖨</button>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="የመጽሐፍ 1 ማውጫ">
+      <div class="sidebar-brand">
+        <svg class="cover-emblem" viewBox="0 0 220 220" width="68" height="68" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="b1SideGold" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#D4AF6A"/>
+              <stop offset="100%" stop-color="#9A7132"/>
+            </linearGradient>
+            <linearGradient id="b1SideTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#2D7A70"/>
+              <stop offset="100%" stop-color="#17453F"/>
+            </linearGradient>
+          </defs>
+          <circle cx="110" cy="110" r="98" fill="none" stroke="url(#b1SideGold)" stroke-width="1.5" opacity="0.45"/>
+          <circle cx="110" cy="110" r="84" fill="none" stroke="url(#b1SideTeal)" stroke-width="1.2" stroke-dasharray="4 5" opacity="0.55"/>
+          <g transform="translate(110,110)">
+            <rect x="-52" y="-52" width="104" height="104" rx="8" fill="none" stroke="url(#b1SideGold)" stroke-width="2" opacity="0.85"/>
+            <rect x="-52" y="-52" width="104" height="104" rx="8" transform="rotate(45)" fill="none" stroke="url(#b1SideTeal)" stroke-width="2" opacity="0.85"/>
+            <circle cx="0" cy="0" r="24" fill="none" stroke="url(#b1SideGold)" stroke-width="2"/>
+            <circle cx="0" cy="0" r="8" fill="url(#b1SideGold)"/>
+          </g>
+          <path d="M 54 176 Q 82 168 110 176 T 166 176" fill="none" stroke="url(#b1SideTeal)" stroke-width="1.8" opacity="0.65"/>
+          <path d="M 68 184 Q 90 178 110 184 T 152 184" fill="none" stroke="url(#b1SideGold)" stroke-width="1.4" opacity="0.55"/>
+        </svg>
+        <h1>መጽሐፍ 1</h1>
+        <p>ሙሒዩዲን ኢብን ዓረቢ ብቻ፦ የልብ ሕክምና</p>
+      </div>
+      <nav class="book-nav" aria-label="የመጽሐፍ 1 ክፍሎች">
+        <div class="nav-heading">የመጽሐፉ ክፍሎች</div>
+        <ul class="nav-list" id="navList">
+          <li><a href="#b1-cover" class="nav-link active" data-target="b1-cover"><span class="nav-tag">ሽፋን</span><span class="nav-title">የመጽሐፉ መገለጫ</span></a></li>
+          <li><a href="#b1-ch1" class="nav-link" data-target="b1-ch1"><span class="nav-tag">ክፍል 1</span><span class="nav-title">እውነተኛው ችግር ምንድን ነው?</span></a></li>
+          <li><a href="#b1-ch2" class="nav-link" data-target="b1-ch2"><span class="nav-tag">ክፍል 2</span><span class="nav-title">ከችግሩ እንዴት እንራቅ?</span></a></li>
+          <li><a href="#b1-ch3" class="nav-link" data-target="b1-ch3"><span class="nav-tag">ክፍል 3</span><span class="nav-title">ሙሉ መፍትሔዎቹ (በ5-አቅጣጫው ሕግ)</span></a></li>
+          <li class="nav-sub"><a href="#b1-r1" class="nav-link" data-target="b1-r1"><span class="nav-title">3.1 ዚክር</span></a></li>
+          <li class="nav-sub"><a href="#b1-r2" class="nav-link" data-target="b1-r2"><span class="nav-title">3.2 ዝምታ</span></a></li>
+          <li class="nav-sub"><a href="#b1-r3" class="nav-link" data-target="b1-r3"><span class="nav-title">3.3 ብቸኝነት / ኸልዋ</span></a></li>
+          <li class="nav-sub"><a href="#b1-r4" class="nav-link" data-target="b1-r4"><span class="nav-title">3.4 ምግብና እንቅልፍ</span></a></li>
+          <li class="nav-sub"><a href="#b1-r5" class="nav-link" data-target="b1-r5"><span class="nav-title">3.5 የሌሊት መቆምና የሰው ሌሊት</span></a></li>
+          <li class="nav-sub"><a href="#b1-r6" class="nav-link" data-target="b1-r6"><span class="nav-title">3.6 የልብን መቀበያ አቅም ማስፋት</span></a></li>
+          <li class="nav-sub"><a href="#b1-r7" class="nav-link" data-target="b1-r7"><span class="nav-title">3.7 ምናብና እውነተኛ ራእይ</span></a></li>
+          <li><a href="#b1-ch4" class="nav-link" data-target="b1-ch4"><span class="nav-tag">ክፍል 4</span><span class="nav-title">24 ሰዓት፣ 30 ቀንና የቃላት መፍቻ</span></a></li>
+        </ul>
+      </nav>
+      <a class="nav-back" href="index.html#sec-intro">← ወደ ዋናው መጽሐፍ ተመለስ</a>
+    </aside>
+
+    <main class="main-stage" id="main-content">
+      <div class="reader-container">
+
+        <section id="b1-cover" class="cover-card book-section" data-section-title="የመጽሐፍ 1 ሽፋን">
+          <svg class="cover-emblem" viewBox="0 0 220 220" width="160" height="160" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="b1CovGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#D4AF6A"/>
+                <stop offset="100%" stop-color="#9A7132"/>
+              </linearGradient>
+              <linearGradient id="b1CovTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#2D7A70"/>
+                <stop offset="100%" stop-color="#17453F"/>
+              </linearGradient>
+            </defs>
+            <circle cx="110" cy="110" r="98" fill="none" stroke="url(#b1CovGold)" stroke-width="1.5" opacity="0.45"/>
+            <circle cx="110" cy="110" r="84" fill="none" stroke="url(#b1CovTeal)" stroke-width="1.2" stroke-dasharray="4 5" opacity="0.55"/>
+            <g transform="translate(110,110)">
+              <rect x="-52" y="-52" width="104" height="104" rx="8" fill="none" stroke="url(#b1CovGold)" stroke-width="2" opacity="0.85"/>
+              <rect x="-52" y="-52" width="104" height="104" rx="8" transform="rotate(45)" fill="none" stroke="url(#b1CovTeal)" stroke-width="2" opacity="0.85"/>
+              <circle cx="0" cy="0" r="24" fill="none" stroke="url(#b1CovGold)" stroke-width="2"/>
+              <circle cx="0" cy="0" r="8" fill="url(#b1CovGold)"/>
+            </g>
+            <path d="M 54 176 Q 82 168 110 176 T 166 176" fill="none" stroke="url(#b1CovTeal)" stroke-width="1.8" opacity="0.65"/>
+            <path d="M 68 184 Q 90 178 110 184 T 152 184" fill="none" stroke="url(#b1CovGold)" stroke-width="1.4" opacity="0.55"/>
+          </svg>
+          <div class="cover-badge">መጽሐፍ 1 · ሙሒዩዲን ኢብን ዓረቢ ብቻ</div>
+          <h1 class="cover-title">ከዝምታ እስከ መገለጥ፦ የልብ ሕክምና በኢብን ዓረቢ</h1>
+          <p class="cover-subtitle">የሰው ልጅ በጭንቀት፣ በፍርሃትና በመባዘን ውስጥ ለምን ይገባል? ሥሩን ከአምስት አቅጣጫ በመመርመር፣ ከችግሩ ለመውጣት የሚያስችሉ ሰባት ሙሉ መፍትሔዎችንና የዕለት ተዕለት የሕይወት ካርታን በሙሒዩዲን ኢብን ዓረቢ መጽሐፍት ብቻ የሚያብራራ ራሱን የቻለ መጽሐፍ</p>
+          <div class="cover-meta-grid">
+            <div class="cover-meta-item">
+              <strong>መሠረት የሚሆኑ ምንጮች</strong>
+              «አል-ፉቱሃት አል-መኪያ»፣ «ፉሱስ አል-ሒከም»፣ «ሒልየቱል አብዳል» እና «ሪሳለቱል አንዋር»
+            </div>
+            <div class="cover-meta-item">
+              <strong>የመጽሐፉ ዘዴ</strong>
+              ሥርን መመርመር → ወደ እውነተኛ ተውባ መመለስ → ሰባት መፍትሔዎች በ5-አቅጣጫው ሕግ → 24 ሰዓትና 30 ቀን ተግባራዊ ካርታ
+            </div>
+          </div>
+          <a href="#b1-ch1" class="start-btn">ንባብ ጀምር →</a>
+        </section>
+
+        <!-- ====================== ክፍል 1 ====================== -->
+        <article id="b1-ch1" class="book-section" data-section-title="ክፍል 1፦ እውነተኛው ችግር ምንድን ነው?">
+          <header class="section-header">
+            <span class="section-kicker">ክፍል አንድ · In All Angles</span>
+            <h2>እውነተኛው ችግር ምንድን ነው?</h2>
+            <p class="section-lead">ጭንቀት፣ ፍርሃትና መባዘን ከየትኛውም ቦታ «ድንገት» አይመጡም። ለኢብን ዓረቢ እነሱ የልብ ውስጥ ሁኔታዎች ውጫዊ መገለጫዎች ናቸው፤ ስለዚህ ችግሩን ከአምስት የተለያዩ አቅጣጫዎች ሳንመረምር መፍትሔውን ማግኘት አንችልም።</p>
+          </header>
+
+          <p>ብዙ ሰው የሚታገለውን ችግር «የውጪው ዓለም መጥፎ ነው»፣ «ሰዎች ይጠሉኛል» ወይም «በቂ ገንዘብ የለኝም» ብሎ በመሰየም ይደርሳል። ነገር ግን ሁኔታዎች ተመሳሳይ ሲሆኑ አንድ ሰው ሰላም ሲያገኝ ሌላው በፍርሃት ሲናድ፣ ልዩነቱ በሁኔታው ሳይሆን በ<strong>ልብ መቀበያ ዝግጁነት</strong> (<span class="arabic-term" lang="ar" dir="rtl">الاستعداد</span>) ላይ መሆኑን ያሳያል። በ<em>«ፉሱስ አል-ሒከም»</em> የነቢዩ ሹዓይብ ምዕራፍ (<em>Fass Shu'ayb</em>) ኢብን ዓረቢ ይህንን በዝናብና በሸክላ ዕቃዎች ምሳሌ ያብራራሉ፦ ዝናብ ለሁሉም እኩል ይወርዳል፤ ነገር ግን ስኒ፣ ኩባያና ጋን እያንዳንዱ እንደ ስፋቱ ይቀበላል። መጠየቂያው፦ «ለምን የእኔ ልብ ዛሬ ጠባብ ሆነ?» የሚለው ነው።</p>
+
+          <p>ስለዚህ በዚህ ክፍል ችግሩን አምስት ጎኖች አስቀምጠን እንመለከታለን። እነሱ እርስ በርሳቸው የሚመገቡ እንጂ እርስ በርሳቸው የሚገለሉ አይደሉም፦ ዝንጋቴ ሃዋን ያጠናክራል፣ ሃዋ ልብን ያጠብታል፣ መጥበብ መጋረጃን ያስከብራል፣ የዕለት ጫጫታም ይህን ሁሉ ያፋጥነዋል።</p>
+
+          <div class="angle-card">
+            <h3><span class="angle-num">1</span> ዝንጋቴ — <span class="arabic-term" lang="ar" dir="rtl">الغفلة</span> (al-Ghafalah)</h3>
+            <p><strong>ምንድን ነው?</strong> ፈጣሪን መርሳት ብቻ ሳይሆን፣ መኖር ራሱ የተበደረ መኖር (<span class="arabic-term" lang="ar" dir="rtl">الوجود الممكن</span>) መሆኑን ረስቶ ራስን «በራሱ የቆመ» አድርጎ ማየት ነው። ጨረቃ ከፀሐይ ብርሃን ተበድራ እያበራች «እኔ ራሴ ፀሐይ ነኝ» እንደምትለው፣ ሰውም የተሰጠውን ኃይል፣ ጤናና ዕድል የራሱ ብቻ አድርጎ ሲይዝ በዝንጋቴ ይወድቃል።</p>
+            <p><strong>ጭንቀትን እንዴት ያስገባል?</strong> «ሁሉንም እኔ እያስተካከልኩ መሆን አለብኝ» የሚለው ሸክም ከዚህ ይወለዳል። ነገሮች ከፈቃዱ ውጪ ሲሄዱ ፍርሃትና ውጥረት ይነሳል፤ ምክንያቱም የተበደረውን ነገር «የራሴ» ብሎ ይዞ ስለነበር ነው። በ<em>«አል-ፉቱሃት አል-መኪያ»</em> ውስጥ ኢብን ዓረቢ ዝንጋቴን የልብ በሽታዎች ሥር አድርገው ይጠቅሳሉ፤ መድኃኒቱም ማስታወስ (<span class="arabic-term" lang="ar" dir="rtl">الذكر</span>) ነው።</p>
+          </div>
+
+          <div class="angle-card">
+            <h3><span class="angle-num">2</span> የነፍስ ፍላጎት — <span class="arabic-term" lang="ar" dir="rtl">الهوى</span> (al-Hawa)</h3>
+            <p><strong>ምንድን ነው?</strong> እንስሳዊው ነፍስ (<span class="arabic-term" lang="ar" dir="rtl">الروح الحيواني</span>) በፍርሃት፣ በስግብግብነት፣ በቅጽበታዊ ምኞትና በራስ ወዳድነት ስትመራ የሚፈጠር የልብ ዝንባሌ ነው። «ሒልየቱል አብዳል» (<em>Hilyat al-Abdal</em>) የአብዳልን መልክ የሚገልጸው በዚህ ነፍስ ላይ በተገኘው ጽናትና ሥነ-ምግባር (<span class="arabic-term" lang="ar" dir="rtl">الأدب</span>) ነው፤ ማለትም ችግሩ ነፍስ መኖሯ ሳይሆን እሷ መሪ ስትሆን ነው።</p>
+            <p><strong>ጭንቀትን እንዴት ያስገባል?</strong> ሃዋ ሰውን ከ«ያለው» ይልቅ «ለማግኘት የሚሻው» ላይ ያስቀምጣል። ማግኘት ሲያመጣ ደስታ፣ ማጣት ግን መባዘንና ቁጣ ይሆናል፤ ሁለቱም ጊዜያዊ ናቸው። ስለዚህ ሰው በቋሚ የልብ አለመረጋጋት ውስጥ ይኖራል። «የነፍስ ፍላጎት የሚመራበት መንገድ ጠባብ ነው፤ የፈጣሪ መንገድ ግን ሰፊ ነው» የሚለው የሱፊ መርሕ ይህንኑ ያመለክታል።</p>
+          </div>
+
+          <div class="angle-card">
+            <h3><span class="angle-num">3</span> የልብ መጥበብ — <span class="arabic-term" lang="ar" dir="rtl">ضيق الاستعداد</span> (Ḍīq al-Isti'dād)</h3>
+            <p><strong>ምንድን ነው?</strong> የልብ መቀበያ አቅም በጥላቻ፣ በጥርጣሬ፣ በትዕቢትና በጠባብ አመለካከት መዘጋት ነው። <em>ፉሱስ አል-ሒከም — ፋስ ሹዓይብ</em> እንደሚያስረዳው፣ «ቀልብ» (<span class="arabic-term" lang="ar" dir="rtl">قلب</span>) የሚለው ቃል «መገለባበጥ» (<span class="arabic-term" lang="ar" dir="rtl">تقلّب</span>) ከሚል ሥር የመጣ ነው፤ ልብ በየቅጽበቱ በአንድ ሁኔታ ከሌላ ሁኔታ ይለዋወጣል። አእምሮ ፈጣሪን በአንድ ጠባብ ሐሳብ ለማሰር ሲሞክር ልብ ይጠብባል፤ የጸዳ ልብ ግን ለእያንዳንዱ መገለጥ በር ይከፍታል።</p>
+            <p><strong>ጭንቀትን እንዴት ያስገባል?</strong> የተዘጋ ዕቃ ዝናብ ቢዘንብበትም ውኃ አይይዝም። ሰው መልእክተኛ ምሕረት፣ ምክርና ሰላም ቢመጣለትም «ማስታወሻ፣ ማረጋገጫ፣ ማስፈራሪያ» ብሎ የሚቀበለው በጥላቻና በፍርሃት መስታወት ነው። ውጪው ዓለም ጠባብ ሳይሆን የውስጡ መስታወት ጠባብ ስለሆነ ነው የሚሰቃየው።</p>
+          </div>
+
+          <div class="angle-card">
+            <h3><span class="angle-num">4</span> ማኅበራዊና የስልክ ጫጫታ — የዝምታ መጥፋት</h3>
+            <p><strong>ምንድን ነው?</strong> ይህ የዛሬው መልክ የ<strong>ዝምታ</strong> (<span class="arabic-term" lang="ar" dir="rtl">الصمت</span>) ተቃራኒ ነው። በ<em>«አል-ፉቱሃት አል-መኪያ»</em> ምዕራፍ 96 ኢብን ዓረቢ ስለ ምላስና ስለ ሐሳብ ዝምታ ይናገራሉ፤ ምዕራፍ 78 ደግሞ ልብን ከአላስፈላጊ ጫጫታ ስለማጽዳት (<span class="arabic-term" lang="ar" dir="rtl">الخلوة</span>) ያስተምራል። ዘመናዊው ስልክ ሁለቱንም ድንበር ያጠፋል፦ ምላስን ያለማቋረጥ ይናገራል፣ አእምሮንም በማሳወቂያዎች ይከፋፍላል።</p>
+            <p><strong>ጭንቀትን እንዴት ያስገባል?</strong> ሦስት መንገዶች፦ <em>ንጽጽር</em> (ሌሎችን በማያዩት የተስተካከለ ሕይወታቸው ጋር መወዳደር → መባዘን)፣ <em>ተቀራረብ</em> (የሌላው ጭንቀትና አስተያየት ወደ ውስጥ መግባት → ፍርሃት)፣ እና <em>መበታተን</em> (ልብ ለአንድ ነገር ሙሉ በሙሉ መሰብሰብ አለመቻል → ውስጣዊ ባዶነት)። ቴክኖሎጂው ራሱ ጠላት አይደለም፤ ግን ለሃዋና ለዝንጋቴ ኃይለኛ ነዳጅ ሲሆን የኢብን ዓረቢ የስሜትና የትኩረት አድብ ይጣሳል።</p>
+          </div>
+
+          <div class="angle-card">
+            <h3><span class="angle-num">5</span> መጋረጃ — <span class="arabic-term" lang="ar" dir="rtl">الحجاب</span> (al-Ḥijāb)</h3>
+            <p><strong>ምንድን ነው?</strong> መጋረጃ ማለት ፈጣሪ ከሰው «ርቀት» ውስጥ እንዳለ ማሰብ አይደለም፤ <strong>እግዚአብሔር በተንዚህ (<span class="arabic-term" lang="ar" dir="rtl">تنزيه</span>) ከፍጡር ፍጹም የላቀ ነው</strong>፤ መጋረጃው የልብን ዓይን የሚሸፍን የራስ-ማዕከልነት፣ የልማድና የመተማመን ጥግግት ነው። በ<em>«ሪሳለቱል አንዋር»</em> (<em>Risalat al-Anwar</em>) የብርሃኖች ተዋረድና እያንዳንዱ ደረጃ ብርሃንን እንደ ዝግጁነቱ እንደሚቀበል ይብራራል፤ ጥግግት ያለበት መስታወት ብርሃኑን አያንጸባርቅም።</p>
+            <p><strong>ጭንቀትን እንዴት ያስገባል?</strong> መጋረጃ ሲከብድ ሰው የሚያየው ብቻውን የሆነውን «እኔና ችግሬ» ነው፤ ከዚያ ውጪ ያለውን ምሕረት፣ የሚደግፍ እጅና የመመለሻ መንገድ ማየት ያቅተዋል። ውጤቱ «ብቻዬ ነኝ፣ ማንም የለም» የሚል ጥልቅ ፍርሃት ነው። መጋረጃው የሚከፈተው በእምነት ጥረት ሳይሆን በትሕትና፣ በዚክርና በመገኘት (ሁዱር) ነው።</p>
+          </div>
+
+          <div class="table-wrap" tabindex="0" role="region" aria-label="የአምስቱ የችግር አቅጣጫዎች ማጠቃለያ">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>አቅጣጫ</th>
+                  <th>የልብ ሁኔታ</th>
+                  <th>የሚወለድ ስሜት</th>
+                  <th>የመፍትሔው መጀመሪያ</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>ዝንጋቴ</strong> (<span class="arabic-term" lang="ar" dir="rtl">الغفلة</span>)</td>
+                  <td>የመኖር ምንጭ መርሳት፣ «እኔ በራሴ ነኝ» ማለት</td>
+                  <td>የቁጥጥር ውጥረት፣ ፍርሃት</td>
+                  <td>ዚክርና ማስታወስ</td>
+                </tr>
+                <tr>
+                  <td><strong>የነፍስ ፍላጎት</strong> (<span class="arabic-term" lang="ar" dir="rtl">الهوى</span>)</td>
+                  <td>ፍርሃትና ምኞት ለነፍስ መሪነት መስጠት</td>
+                  <td>መባዘን፣ ቁጣ፣ አለመርካት</td>
+                  <td>ተውባና አድብ</td>
+                </tr>
+                <tr>
+                  <td><strong>የልብ መጥበብ</strong> (<span class="arabic-term" lang="ar" dir="rtl">ضيق الاستعداد</span>)</td>
+                  <td>ጥላቻ፣ ጥርጣሬና ጠባብ እምነት</td>
+                  <td>መገለል፣ ጭንቀት፣ ተስፋ ማጣት</td>
+                  <td>የልብን አቅም ማስፋት</td>
+                </tr>
+                <tr>
+                  <td><strong>ማኅበራዊ / የስልክ ጫጫታ</strong></td>
+                  <td>ንጽጽር፣ ማሳወቂያ፣ መበታተን</td>
+                  <td>መባዘን፣ ትኩረት ማጣት</td>
+                  <td>ዝምታና ብቸኝነት</td>
+                </tr>
+                <tr>
+                  <td><strong>መጋረጃ</strong> (<span class="arabic-term" lang="ar" dir="rtl">الحجاب</span>)</td>
+                  <td>ልብን የሚሸፍን ጥግግት</td>
+                  <td>«ብቻዬ ነኝ» የሚል ፍርሃት</td>
+                  <td>ምግብ/እንቅልፍ ማስተካከል፣ ሌሊትና ራእይ</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>10 ግልጽ የራስ-ፍተሻ ጥያቄዎች</h3>
+          <p>እነዚህ ጥያቄዎች ለፍርድ ሳይሆን ለ<strong>ማየት</strong> ናቸው። እያንዳንዳቸውን በቅንነት «አዎ»፣ «አንዳንዴ» ወይም «አይ» ብለህ ምልክት አድርግ፤ ከዚያ ለሚነሱህ ነጥቦች በክፍል 3 ውስጥ ያለውን ተዛማጅ መፍትሔ ምረጥ።</p>
+
+          <ol class="self-check-list" data-selfcheck>
+            <li class="self-check-item">
+              <p>ሰላም ሲሰጠኝ «ማመስገን» ይቻለኛል፣ ወይስ «ይህም ሆነ ያም እኔ ያመጣሁት ነው» እልማለሁ?</p>
+              <div class="check-options" role="group" aria-label="ራስ-ፍተሻ 1">
+                <button type="button" class="check-btn" data-choice="አዎ" aria-pressed="false">አዎ</button>
+                <button type="button" class="check-btn" data-choice="አንዳንዴ" aria-pressed="false">አንዳንዴ</button>
+                <button type="button" class="check-btn" data-choice="አይ" aria-pressed="false">አይ</button>
+              </div>
+            </li>
+            <li class="self-check-item">
+              <p>ሌላ ሰው ሲያመሰግነኝ ወይም ሲተቸኝ፣ ዋጋዬ ከምስጋናና ከትችት ጋር ይወዛወዛል?</p>
+              <div class="check-options" role="group" aria-label="ራስ-ፍተሻ 2">
+                <button type="button" class="check-btn" data-choice="አዎ" aria-pressed="false">አዎ</button>
+                <button type="button" class="check-btn" data-choice="አንዳንዴ" aria-pressed="false">አንዳንዴ</button>
+                <button type="button" class="check-btn" data-choice="አይ" aria-pressed="false">አይ</button>
+              </div>
+            </li>
+            <li class="self-check-item">
+              <p>በቀን ውስጥ ስልኬን በማየት ጊዜዬን፣ ትኩረቴንና የመተንፈስ ልምዴን አባክናለሁ?</p>
+              <div class="check-options" role="group" aria-label="ራስ-ፍተሻ 3">
+                <button type="button" class="check-btn" data-choice="አዎ" aria-pressed="false">አዎ</button>
+                <button type="button" class="check-btn" data-choice="አንዳንዴ" aria-pressed="false">አንዳንዴ</button>
+                <button type="button" class="check-btn" data-choice="አይ" aria-pressed="false">አይ</button>
+              </div>
+            </li>
+            <li class="self-check-item">
+              <p>የሌላውን ስኬት ሳይ ልቤ ይጠብባል ወይም «እኔም እንዲህ እሆን ነበር» ብሎ ይረጋጋል?</p>
+              <div class="check-options" role="group" aria-label="ራስ-ፍተሻ 4">
+                <button type="button" class="check-btn" data-choice="አዎ" aria-pressed="false">አዎ</button>
+                <button type="button" class="check-btn" data-choice="አንዳንዴ" aria-pressed="false">አንዳንዴ</button>
+                <button type="button" class="check-btn" data-choice="አይ" aria-pressed="false">አይ</button>
+              </div>
+            </li>
+            <li class="self-check-item">
+              <p>ስህተት ሠርቼ ሲገነዘብ፣ ራሴን ማሰቃየትና መደበቅ ሳይሆን በቅንነት መመለስ እችላለሁ?</p>
+              <div class="check-options" role="group" aria-label="ራስ-ፍተሻ 5">
+                <button type="button" class="check-btn" data-choice="አዎ" aria-pressed="false">አዎ</button>
+                <button type="button" class="check-btn" data-choice="አንዳንዴ" aria-pressed="false">አንዳንዴ</button>
+                <button type="button" class="check-btn" data-choice="አይ" aria-pressed="false">አይ</button>
+              </div>
+            </li>
+            <li class="self-check-item">
+              <p>ለአምስት ደቂቃ ምንም ሳላናገርና ስልክ ሳልይዝ ብቻዬን መቀመጥ ይከብደኛል?</p>
+              <div class="check-options" role="group" aria-label="ራስ-ፍተሻ 6">
+                <button type="button" class="check-btn" data-choice="አዎ" aria-pressed="false">አዎ</button>
+                <button type="button" class="check-btn" data-choice="አንዳንዴ" aria-pressed="false">አንዳንዴ</button>
+                <button type="button" class="check-btn" data-choice="አይ" aria-pressed="false">አይ</button>
+              </div>
+            </li>
+            <li class="self-check-item">
+              <p>የማይስማማኝን አስተያየት ሳሰማ፣ ማዳመጥና ማስተዋል ሳይሆን ወዲያውኑ መከራከር እመርጣለሁ?</p>
+              <div class="check-options" role="group" aria-label="ራስ-ፍተሻ 7">
+                <button type="button" class="check-btn" data-choice="አዎ" aria-pressed="false">አዎ</button>
+                <button type="button" class="check-btn" data-choice="አንዳንዴ" aria-pressed="false">አንዳንዴ</button>
+                <button type="button" class="check-btn" data-choice="አይ" aria-pressed="false">አይ</button>
+              </div>
+            </li>
+            <li class="self-check-item">
+              <p>ምግብ፣ እንቅልፍና የመኝታ ሰዓቴ ሲዛባ ቀኑን ሙሉ ቁጣዬና ጭንቀቴ ይጨምራል?</p>
+              <div class="check-options" role="group" aria-label="ራስ-ፍተሻ 8">
+                <button type="button" class="check-btn" data-choice="አዎ" aria-pressed="false">አዎ</button>
+                <button type="button" class="check-btn" data-choice="አንዳንዴ" aria-pressed="false">አንዳንዴ</button>
+                <button type="button" class="check-btn" data-choice="አይ" aria-pressed="false">አይ</button>
+              </div>
+            </li>
+            <li class="self-check-item">
+              <p>ንጹሕ ሰላም የሚሰማኝ ሰዓት በቀን ውስጥ አለኝ፣ ወይስ ሁሌም «ቀጣዩን ነገር» እየጠበቅኩ ነኝ?</p>
+              <div class="check-options" role="group" aria-label="ራስ-ፍተሻ 9">
+                <button type="button" class="check-btn" data-choice="አዎ" aria-pressed="false">አዎ</button>
+                <button type="button" class="check-btn" data-choice="አንዳንዴ" aria-pressed="false">አንዳንዴ</button>
+                <button type="button" class="check-btn" data-choice="አይ" aria-pressed="false">አይ</button>
+              </div>
+            </li>
+            <li class="self-check-item">
+              <p>«እኔ ነኝ» በምልበት ጊዜ የመኖርን ስጦታ አመሰግናለሁ፣ ወይም ፍርሃትና ጥርጣሬ ይቀድማሉ?</p>
+              <div class="check-options" role="group" aria-label="ራስ-ፍተሻ 10">
+                <button type="button" class="check-btn" data-choice="አዎ" aria-pressed="false">አዎ</button>
+                <button type="button" class="check-btn" data-choice="አንዳንዴ" aria-pressed="false">አንዳንዴ</button>
+                <button type="button" class="check-btn" data-choice="አይ" aria-pressed="false">አይ</button>
+              </div>
+            </li>
+          </ol>
+          <p class="self-check-result" id="selfCheckStatus" role="status" aria-live="polite">ምልክት እስካደረጉ ድረስ ውጤት አይታይም።</p>
+          <div class="callout analogy">
+            <div class="callout-title">ራስ-ፍተሻን እንዴት ማንበብ ይቻላል?</div>
+            <p>«አዎ» የሚሉት መልሶች የትኛውን አቅጣጫ እንደሚመለከቱ ይመልከቱ፣ ነገር ግን ራስዎን አይፍረዱ። ጥያቄዎቹ መስታወት ናቸው፤ መስታወትም ለማንቀፍ ሳይሆን ለማጽዳት ያገለግላል። «አንዳንዴ» የሚለው ብዙ ጊዜ « ልምምድ ይፈልጋል» ማለት ነው።</p>
+          </div>
+        </article>
+
+        <!-- ====================== ክፍል 2 ====================== -->
+        <article id="b1-ch2" class="book-section" data-section-title="ክፍል 2፦ ከችግሩ እንዴት እንራቅ?">
+          <header class="section-header">
+            <span class="section-kicker">ክፍል ሁለት · የመውጫው ድልድይ</span>
+            <h2>ከችግሩ እንዴት እንራቅ?</h2>
+            <p class="section-lead">መፍትሔዎችን ከመጀመር በፊት ሦስት የመውጫ ደረጃዎች አሉ፦ ዝንጋቴን ማየት፣ እውነተኛ ተውባ መመለስ፣ እና የቁጥጥር ፍርሃትን መልቀቅ። ይህ ድልድይ ሳይተላለፍ ሰባቱ መፍትሔዎችም ቢሆኑ የውጪ ልምምድ ብቻ ይሆናሉ።</p>
+          </header>
+
+          <h3>1. ዝንጋቴን ማየት፦ መጀመሪያው መድኃኒት «ማስታወስ» ነው</h3>
+          <p>ዝንጋቴን ማስታወስ ማለት «አሁንም ስህተት እሠራለሁ» የሚል የጥፋተኝነት ስሜት ማሳደድ አይደለም። ይልቁንም <strong>«አሁን የት ነበርኩ? ልቤ ለምን ወደ ፍርሃት ዘነበለ?»</strong> የሚል ጸጥ ያለ ግንዛቤ (<span class="arabic-term" lang="ar" dir="rtl">بصيرة</span>, <em>basīra</em>) ነው። ኢብን ዓረቢ በ<em>«አል-ፉቱሃት አል-መኪያ»</em> ውስጥ የሚያስተምሩት መሠረታዊ ነጥብ ይህ ነው፦ ሰው የራሱን ሁኔታ ሲያውቅ ያንን ሁኔታ ማስተካከል ይጀምራል፤ የማያውቀውን ግን መፈወስ አይችልም። «መታወቅ» የመጀመሪያው የፈጣሪ ስም እንደሆነ በ<em>«ፉሱስ አል-ሒከም»</em> (የነቢዩ ዩሱፍና የሹዓይብ ምዕራፎች) የሚታወስ ሲሆን፣ ሰውም ራሱን በእውነት ሲያውቅ የራሱን መጋረጃ መመልከት ይጀምራል።</p>
+          <p>ተግባራዊው መጀመሪያ፦ በቀን አንድ ጊዜ ለሁለት ደቂቃ ቆም ብለህ «አሁን ምን እያሰብኩ ነው? ማንን እየፈራሁ ነው? ምን እየተመኘሁ ነው?» ብለህ ሳትፈርድ መመልከት። ይህ የዝንጋቴ መመለሻ ነው፤ ማስታወስ ደግሞ ከዚያ ይነሳል።</p>
+
+          <h3>2. እውነተኛ ተውባ — <span class="arabic-term" lang="ar" dir="rtl">التوبة</span> (at-Tawba)</h3>
+          <p>ተውባ ማለት «አላህ ይቅርልኝ» የሚል ቃል ብቻ አይደለም፤ ከሁለት ወገን የሚመጣ መመለስ ነው፦ ከሃዋና ከዝንጋቴ መመለስ፣ እና ወደ ፈጣሪ መመለስ። እውነተኛ ተውባ አራት ምልክቶች አሉት፦ <strong>ስህተቱን ማወቅ</strong> (በማያውቅ መሰየም ሳይሆን)፣ <strong>ማቆም</strong> (ተመሳሳይ ልማድን መተው)፣ <strong>ማስተካከል</strong> (ለሰው የደረሰ ጉዳትን መመለስ፣ እዳን መክፈል፣ ይቅርት መጠየቅ)፣ እና <strong>ወደ እግዚአብሔር መዞር</strong> (በትሕትናና በተስፋ)።</p>
+          <p>በ<em>«ሒልየቱል አብዳል»</em> የሚገለጹት የአብዳል ሰዎች ታላቅነት «ፈጽሞ አልተሳሳቱም» ማለት ሳይሆን፣ ስህተታቸውን በፍጥነት ይዘው ወደ አድብና ወደ መመለስ ይመለሳሉ ማለት ነው። ተውባ ጥፋተኝነትን አያራዝምም፤ ይልቁንም ልብን ከሸክሙ ነጻ ያደርጋል። በ<em>«አል-ፉቱሃት»</em> ውስጥ ተውባ እንደ ቋሚ ጣቢያ (<span class="arabic-term" lang="ar" dir="rtl">مقام</span>) ትቆጠራለች፦ ሰው በየቀኑ፣ በየሰዓቱ ይመለሳል፤ ምክንያቱም ልብ በየቅጽበቱ ይለዋወጣል።</p>
+          <div class="callout contrast">
+            <div class="callout-title">የተውባና የራስ-ሰቃይት ልዩነት</div>
+            <p>ራስ-ሰቃይት «እኔ መጥፎ ነኝ፣ ስለዚህ ምንም አልፈይስም» ይላል፤ ተውባ ግን «እኔ ተመለስኩ፣ የፈጣሪ ምሕረት ከስህተቴ ይበልጣል» ትላለች። የመጀመሪያው ሃዋን ያጠናክራል፣ ሁለተኛው ደግሞ መጋረጃን ያስነሳል።</p>
+          </div>
+
+          <h3>3. የቁጥጥር ፍርሃትን መልቀቅ፦ ሰጪውና ተቀባዩ</h3>
+          <p>የጭንቀት ትልቁ ሸክም «ሁሉንም እኔ ማስተካከል አለብኝ» የሚለው እምነት ነው። ኢብን ዓረቢ በ<em>«ፉሱስ አል-ሒከም — ፋስ ሹዓይብ»</em> ውስጥ ግልጽ መስመር ይሳሉ፦ ፈጣሪ <strong>ሰጪ</strong> (<span class="arabic-term" lang="ar" dir="rtl">الفاعل</span>, <em>al-Fā'il</em>) ነው፤ ሰው <strong>ተቀባይ</strong> (<span class="arabic-term" lang="ar" dir="rtl">القابل</span>, <em>al-Qābil</em>) ነው። የሸክላ ዕቃ ውኃ ስለያዘ «እኔ ምንጭ ነኝ» አይልም፤ ውኃን ለመያዝ የተዘጋጀ ዕቃ ብቻ ነው። ሰውም የተሰጠውን ኃይል በኃላፊነት ይጠቀማል እንጂ ውጤቱን አይፈጥርም።</p>
+          <p>ይህ መልቀቅ አላስፈላጊነትን ወይም ሥራ አጥነትን አያስተምርም። ኢብን ዓረቢ ምክንያቶችን (<span class="arabic-term" lang="ar" dir="rtl">الأسباب</span>) መያዝን ያስተምራሉ፤ ሰው ይሠራል፣ ይጠነቀቃል፣ ይመክራል፣ ግን «ውጤቱ በእኔ ኃይል ላይ ብቻ ነው» ከሚለው ትዕቢት ይላቀቃል። በ<em>«ሪሳለቱል አንዋር»</em> የሚታየው የብርሃኖች ተዋረድ ይህንን ያረጋግጣል፦ እያንዳንዱ ደረጃ በላዩ ካለው ብርሃን ይመገባል፤ የራሱን ምንጭ ራሱ አይደለም። ይህን ሲያውቅ ሰው ለሚመጣውም ሆነ ለሚያመልጠው ነገር እኩል ሰላም ያገኛል፦ «የእኔ ድርሻ ማድረግ ነው፤ ቀሪው ወደ ተንዚህ የላቀው ፈጣሪ ነው»።</p>
+
+          <div class="five-directions">
+            <h3>የ5-አቅጣጫው ሕግ (ለክፍል 3 መነሻ)</h3>
+            <div class="direction-item">
+              <h4><span class="direction-num">1</span> መነሻና ሥር — እውቀት (<span class="arabic-term" lang="ar" dir="rtl">العلم</span>)</h4>
+              <p>ማን እውነተኛው መኖር እንደሆነ፣ እኔም ተቀባይ መሆኔን ማወቅ፤ ዝንጋቴን በዚህ እውቀት መመርመር።</p>
+            </div>
+            <div class="direction-item">
+              <h4><span class="direction-num">2</span> የልብ ውስጥ — ሁኔታ (<span class="arabic-term" lang="ar" dir="rtl">الحال</span>)</h4>
+              <p>ሃዋን ማስተካከል፣ የልብን መቀበያ አቅም ማስፋት፣ ጥላቻና ጥርጣሬን ማስወገድ።</p>
+            </div>
+            <div class="direction-item">
+              <h4><span class="direction-num">3</span> ቃልና ትንፋሽ — ዚክርና ዝምታ</h4>
+              <p>ምላስን በማስታወስ ማለምሰስ፣ ሐሳብን በዝምታ ማረጋጋት፤ ትንፋሽን ወደ መገኘት መመለስ።</p>
+            </div>
+            <div class="direction-item">
+              <h4><span class="direction-num">4</span> ጊዜና አካል — አድብ (<span class="arabic-term" lang="ar" dir="rtl">الأدب</span>)</h4>
+              <p>ብቸኝነት፣ ምግብና እንቅልፍ ልክ፣ የሌሊት መቆም፤ ሰውነትን ለልብ ተገዢ ማድረግ።</p>
+            </div>
+            <div class="direction-item">
+              <h4><span class="direction-num">5</span> መገለጥና መመለሻ — ራእይ (<span class="arabic-term" lang="ar" dir="rtl">الرؤيا</span>)</h4>
+              <p>የምናብ ድልድይን በትሕትና መሻገር፣ መጋረጃ እንዲከፈት መጠበቅ፤ ራእይን ለራስ ማወቅ ሳይሆን ለአድብ መጠቀም።</p>
+            </div>
+          </div>
+          <p>በክፍል 3 ውስጥ ሰባቱ መፍትሔዎች እያንዳንዳቸው እነዚህን አምስት አቅጣጫዎች ይነካሉ። ስለዚህ እያንዳንዱን «ምንድን ነው? ለምን ይፈውሳል? ዛሬ እንዴት ይሠራል? ስህተቱ ምንድን ነው? ፍሬውን እንዴት ታውቃለህ?» ብለን ከሥር እስከ ፍሬ እንመረምራለን፤ በስም ብቻ አንዘርዝርም።</p>
+        </article>
+
+        <!-- ====================== ክፍል 3 ====================== -->
+        <article id="b1-ch3" class="book-section" data-section-title="ክፍል 3፦ ሙሉ መፍትሔዎቹ (በ5-አቅጣጫው ሕግ)">
+          <header class="section-header">
+            <span class="section-kicker">ክፍል ሦስት · ሰባት ሙሉ መፍትሔዎች</span>
+            <h2>ሙሉ መፍትሔዎቹ (በ5-አቅጣጫው ሕግ)</h2>
+            <p class="section-lead">እያንዳንዱ መፍትሔ ራሱን የቻለ ምዕራፍ ነው። ለእያንዳንዱም ተመሳሳይ አምስት ጥያቄዎችን እንመልሳለን፦ (1) ምንድን ነው? (2) ለምንና እንዴት መፍትሔ ይሆናል? (3) በዛሬው ሕይወት እንዴት በተግባር ይተገበራል? (4) ሰዎች የሚሠሩት ስህተት ምንድን ነው? (5) መሥራቱን እንዴት ታውቃለህ? ከዚያም ከ5-አቅጣጫው ሕግ ጋር ያለውን መዛመድ እናሳያለን።</p>
+          </header>
+
+          <p>ሰባቱ መፍትሔዎች እርስ በርስ አይተኩም፤ እርስ በርስ ይደጋገፋሉ። ዚክር ዝንጋቴን ይፈውሳል፤ ዝምታ ለዚክር ቦታ ያዘጋጃል፤ ብቸኝነት ያንን ቦታ ይጠብቃል፤ ምግብና እንቅልፍ አካሉን ያቀልላል፤ ሌሊት ጸጥታውን ያጥልላል፤ የልብ መስፋት ሁሉንም ይቀበላል፤ ምናብና ራእይ ደግሞ የተጸዳው ልብ ምን እንደሚያንጸባርቅ ያሳያል። ጥልቀታቸውን ለማግኘት አንዱን ብቻ ሳይሆን ሁሉንም በቅደም ተከተል መለማመድ ይመከራል።</p>
+
+          <!-- 3.1 ዚክር -->
+          <section id="b1-r1" class="remedy-section" data-section-title="3.1 ዚክር (الذكر)">
+            <header class="section-header">
+              <span class="section-kicker">መፍትሔ 3.1</span>
+              <h2>ዚክር — <span class="arabic-term" lang="ar" dir="rtl">الذكر</span> (adh-Dhikr)</h2>
+              <p class="section-lead">«ዝንጋቴን የሚፈውሰው ማስታወስ ነው»። በ<em>«አል-ፉቱሃት አል-መኪያ»</em> (በተለይ ምዕራፍ 96ና 198)ና በ<em>«ሒልየቱል አብዳል»</em> የመለኮታዊ ስሞች በልብ ላይ ያለውን መገኘት የሚገልጸው ይህ ልምምድ የመጀመሪያውና የማያልቅ መድኃኒት ነው።</p>
+            </header>
+
+            <div class="qna-item">
+              <h4>1. ዚክር ምንድን ነው?</h4>
+              <p>ዚክር ማለት የፈጣሪን ስም በምላስ መናገር ብቻ ሳይሆን፣ <strong>ልብ መኖሩን በጥልቀት ማስታወስና መገኘት</strong> (<span class="arabic-term" lang="ar" dir="rtl">حضور</span>, <em>ḥuḍūr</em>) ነው። ሦስት ደረጃዎች አሉት፦ <em>የምላስ ዚክር</em> (ቃሉን ማንሳት)፣ <em>የልብ ዚክር</em> (ትርጉሙን ማሰብና ማስሜት)፣ እና <em>የሁኔታ ዚክር</em> (በሥራ፣ በንግግርና በሰላም ውስጥ ፈጣሪን ማስታወስ)። በ<em>«ሒልየቱል አብዳል»</em> የአብዳል ጌጥ «ልባቸው በአንድ ስም ላይ ተሰብስቦ ሌሎችንም ስሞች በውስጡ እንደሚይዝ» ይገልጻል፤ ማለትም ዚክር መከፋፈል ሳይሆን መሰብሰብ ነው።</p>
+            </div>
+            <div class="qna-item">
+              <h4>2. ለምንና እንዴት መፍትሔ ይሆናል?</h4>
+              <p>ዝንጋቴና ዚክር እርስ በርስ ይጣላሉ፤ አንዱ ሲጠናክር ሌላው ይዳከማል። ሰው ፈጣሪን ሲያስታውስ «እኔ ብቻዬን አለሁ» የሚለው ማግለል ይሰበራል፣ የቁጥጥር ሸክምም ይቀልላል። በ<em>«አል-ፉቱሃት»</em> ምዕራፍ 198 «የመሐሪው እስትንፋስ» (<span class="arabic-term" lang="ar" dir="rtl">نفس الرحمن</span>) ሲተነፍስ ፍጥረት በየቅጽበቱ እንደሚታደስ እንደሚታወቅ፣ ዚክርም ልብን ወደዚያ ታዳሽ መገኘት ያስተሳስረዋል። በተጨማሪም ዚክር ሃዋን ያቀዘቅዛል፦ ልብ በሌላ ነገር ሲሞላ ለፍርሃትና ለምኞት የሚሰጠው ቦታ ይቀንሳል፤ ኢስቲዕዳድም ይሰፋል።</p>
+            </div>
+            <div class="qna-item">
+              <h4>3. በዛሬው ሕይወት እንዴት በተግባር ይተገበራል?</h4>
+              <p>ብዛትን ሳይሆን <strong>መገኘትን</strong> ይምረጥ። ከንጋት እንቅልፍ ሲነሳ «አልሐምዱሊላህ» በማለት ሶስት ትንፋሽ ይውሰድ፤ ከቤት ከመውጣቱ በፊት «ቢስሚላህ» ይበል፤ በሥራ መካከል ለአንድ ደቂቃ ስልኩን አስቀምጦ «ሱብሃናላህ፣ አልሐምዱሊላህ፣ አላሁ አክበር» በጸጥታ ይድገም፤ መኪና ወይም አውቶቡስ ላይ ሳለ ጭንቀት ሲመጣ «ላ ሃውላ ወላ ጉዋታ ኢላ ቢላህ» ብሎ ትንፋሹን ያረጋጋ፤ ከመኝታ በፊት ለአምስት ደቂቃ የቀኑን ምስጋናና ተውባ አጣምሮ ይተኛል። ግቡ «በቀን ሁሉ ልብ ከመገኘት አይወጣም» የሚለው ልማድ ነው።</p>
+            </div>
+            <div class="qna-item">
+              <h4>4. ሰዎች የሚሠሩት ስህተት ምንድን ነው?</h4>
+              <p>አራት የተለመዱ ስህተቶች፦ <em>ቁጥር ማሳደድ</em> («300 ጊዜ አለሁ፣ ግን አእምሮዬ ሌላ ቦታ ነው»)፤ <em>ዚክርን እንደ መቆጣጠሪያ መሣሪያ መጠቀም</em> («እስኪ እሰጠኝ» ብሎ ፈጣሪን ለራስ ፈቃድ ማስገዛት፣ ይህም የተንዚህ ጥሰት ነው)፤ <em>አድብን መተው</em> (ምላስ ይዘክር፣ ግን ከሰው ጋር በኩራትና በቁጣ ይናገራል)፤ እና <em>ስሜታዊ ከፍታን መለኪያ ማድረግ</em> («ጣፋጭነት አልተሰማኝም፣ ስለዚህ አልሠራሁም» ማለት)። ዚክር የሚመዘኘው በጣፋጭነት ሳይሆን በአድብና በትሕትና ነው።</p>
+            </div>
+            <div class="qna-item">
+              <h4>5. መሥራቱን እንዴት ታውቃለህ?</h4>
+              <p>ፍሬው በሥነ-ምግባር ይታያል፦ ቁጣ ሲመጣ ወደ ንግግር ከመቸኮል በፊት አፍታ ይወስዳል፤ ጭንቀት ከገባ በኋላ ወደ ሰላም የመመለሻ ጊዜው ያጥራል፤ ምላስ ለውሸት፣ ለስድብና ለከንቱ ነገር ይከብደዋል፤ ለሌላው ርኅራኄ ይጨምራል፤ በብቸኝነት መቆየት አያሰቃይም። እነዚህ ምልክቶች ከዚክር ጋር አብረው ይመጣሉ፤ ያለእነሱ ዚክር ልምድ ብቻ ሆኖ ይቀራል።</p>
+            </div>
+            <div class="five-map">
+              <h4>ከ5-አቅጣጫው ሕግ ጋር መዛመድ</h4>
+              <ul>
+                <li><strong>ሥር፦</strong> የመኖር ምንጭን ማስታወስ → ዝንጋቴ ይፈወሳል።</li>
+                <li><strong>ልብ፦</strong> ሃዋ ይቀዘቅዛል፣ ኢስቲዕዳድ ይሰፋል።</li>
+                <li><strong>ቃልና ትንፋሽ፦</strong> የዚክር ቀጥተኛ ቦታ፤ ምላስና ልብ አንድ ይሆናሉ።</li>
+                <li><strong>አካልና ጊዜ፦</strong> በቀን የተወሰኑ ሰዓቶችን ከጫጫታ መለየት።</li>
+                <li><strong>መገለጥ፦</strong> መጋረጃ ይቀለላል፤ ልብ ለማስታወስ ዝግጁ ይሆናል።</li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- 3.2 ዝምታ -->
+          <section id="b1-r2" class="remedy-section" data-section-title="3.2 ዝምታ (الصمت)">
+            <header class="section-header">
+              <span class="section-kicker">መፍትሔ 3.2</span>
+              <h2>ዝምታ — <span class="arabic-term" lang="ar" dir="rtl">الصمت</span> (aṣ-Ṣamt)</h2>
+              <p class="section-lead">በ<em>«አል-ፉቱሃት አል-መኪያ»</em> <strong>ምዕራፍ 96</strong> ኢብን ዓረቢ የምላስና የሐሳብ ዝምታን በዝርዝር ይነተናሉ። ዝምታ የሌለበት ዚክር፣ ዚክር አይሆንም፤ ሐሳብ በየቅጽበቱ የሚበታተን ልብ መስታወት አይሆንም።</p>
+            </header>
+
+            <div class="qna-item">
+              <h4>1. ዝምታ ምንድን ነው?</h4>
+              <p>ዝምታ ማለት ምንም አለማለት ብቻ አይደለም፤ <strong>ሰላምን የሚረብሹን ቃላትና ሐሳቦችን በፈቃድ ማቆም</strong> ነው። ሦስት ደረጃዎች አሉት፦ <em>የምላስ ዝምታ</em> (ከንቱ፣ ወሬ፣ ስድብና መከራከርን መተው)፣ <em>የሐሳብ ዝምታ</em> («ምን እላለሁ? ምን ይሉኛል?» ከሚለው የውስጥ ጫጫታ መራቅ)፣ እና <em>የምኞት ዝምታ</em> (ልብ ለቅጽበታዊ ፍላጎት አለመሮጥ)። በ<em>«አል-ፉቱሃት»</em> ምዕራፍ 78ና 96 መካከል ያለው ቅደም ተከተልም ይህን ያሳያል፦ ብቸኝነት ቦታ ይሰጣል፣ ዝምታም ያንን ቦታ ንጹሕ ያደርገዋል።</p>
+            </div>
+            <div class="qna-item">
+              <h4>2. ለምንና እንዴት መፍትሔ ይሆናል?</h4>
+              <p>ጭንቀት ብዙ ጊዜ የሚነሳው ከተናገርነው ቃል ወይም ከሰማነው ቃል ነው፤ ምላስና ጆሮ ሲያርፉ ልብ መስማት ይጀምራል። ዝምታ የማኅበራዊውን የንጽጽር ጫጫታ ያቋርጣል፣ ሃዋን ምግብ አሳጥቶ ያዳክመዋል፣ ለዚክርም ክፍተት ይፈጥራል። «ውስጣዊው ዓይን የሚከፈተው ውጫዊው ድምፅ ሲዝም ነው» የሚለው የሱፊ ልምድ ይህንኑ ነው። ዝምታ ራሱ መፍትሔ ሳይሆን <strong>ለመፍትሔው የሚዘጋጅ ቦታ</strong> ነው፤ ስለዚህ ከዚክር ጋር አብሮ ይሠራል።</p>
+            </div>
+            <div class="qna-item">
+              <h4>3. በዛሬው ሕይወት እንዴት በተግባር ይተገበራል?</h4>
+              <p>ከቀን አንድ «ዝምታ ቀጠሮ» ይያዙ፦ 15–20 ደቂቃ ስልክ በሌላ ክፍል፣ ምንም ሙዚቃ፣ ምንም ቪዲዮ፣ ምንም ንግግር፤ ድምፅ ብቻ ሰማይ፣ ነፋስ ወይም የራስ ትንፋሽ። በሥራ ቦታ «አላስፈላጊ ማብራሪያ»ን መቀነስ፤ መልእክትን ሁለት ጊዜ ከማስተካከል በፊት አንድ ጊዜ ማንበብና መላክ፤ ሌላው ሲናገር ሳይቋረጥ ማዳመጥ፤ ከመኝታ 20 ደቂቃ በፊት ማያ ገጽን መዝጋት። ዝምታን «ለምን እዝም ነኝ?» ብለህ ሳታስረዳው መጀመር ይቻላል፤ ዓላማው ልብን ለማስታወስ ማዘጋጀት ነው።</p>
+            </div>
+            <div class="qna-item">
+              <h4>4. ሰዎች የሚሠሩት ስህተት ምንድን ነው?</h4>
+              <p>ዝምታን ከ<strong>ቁጣ ማስቀጠል</strong> (<em>ስልክ ማጥፋት፣ አለመመለስ፣ ራስን ማግለልን እንደ ቅጣት መጠቀም</em>) ጋር መገናኘት፤ ወይም አፍን ዘግቶ አእምሮን «እሱ ምን አለ? እኔንስ ምን ይላል?» ከሚል ጫጫታ ጋር መተው። ሌላው ስህተት <strong>አስፈላጊውን ቃል መተው</strong> ነው፦ ዝምታ ማለት ለተጎዳው ይቅርት አለመጠየቅ፣ ኃላፊነትን አለመወጣት ወይም በደልን ሳይመልስ መተው አይደለም። ኢብን ዓረቢ የሚያስተምሩት «በተገቢው ሰዓት መናገርና በተገቢው ሰዓት መዝም» የሚለው የአድብ ሚዛን ነው።</p>
+            </div>
+            <div class="qna-item">
+              <h4>5. መሥራቱን እንዴት ታውቃለህ?</h4>
+              <p>ቃላትህ ቁጥር ይቀንሳሉ፣ ግን ክብደታቸው ይጨምራል፤ ከንቱ ክርክር ውስጥ የመግባት ፍላጎት ይዳከማል፤ ጸጥታ ውስጥ ምቾት ይሰማሃል፣ ውጥረት ሳይሆን፤ ጆሮህ ለሌላው ሰቆቃና ለውስጣዊ ማስጠንቀቂያ ይበልጥ ክፍት ይሆናል፤ በኋላ «ዛሬ ያልተናገርኩት ቃል ሰላም አመጣልኝ» የሚል ግልጽ ምስክርነት ታገኛለህ።</p>
+            </div>
+            <div class="five-map">
+              <h4>ከ5-አቅጣጫው ሕግ ጋር መዛመድ</h4>
+              <ul>
+                <li><strong>ሥር፦</strong> የውጪ ድምፅ ሲቆም የመኖር ጸጥታ ይሰማል።</li>
+                <li><strong>ልብ፦</strong> ሃዋና ንጽጽር ይዳከማሉ፤ መጋረጃ ይቀለላል።</li>
+                <li><strong>ቃልና ትንፋሽ፦</strong> የዝምታ ቀጥተኛ መስክ፤ ምላስና ሐሳብ ይረጋጋሉ።</li>
+                <li><strong>አካልና ጊዜ፦</strong> ጫጫታ ከሌለበት ቦታና ሰዓት ጋር መተሳሰር።</li>
+                <li><strong>መገለጥ፦</strong> «የውስጡን ዓይን መክፈት»፤ ለዚክርና ለራእይ በር ይከፍታል።</li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- 3.3 ብቸኝነት -->
+          <section id="b1-r3" class="remedy-section" data-section-title="3.3 ብቸኝነት / ኸልዋ (العزلة / الخلوة)">
+            <header class="section-header">
+              <span class="section-kicker">መፍትሔ 3.3</span>
+              <h2>ብቸኝነትና ኸልዋ — <span class="arabic-term" lang="ar" dir="rtl">العزلة / الخلوة</span> (al-'Uzla / al-Khalwa)</h2>
+              <p class="section-lead">በ<em>«አል-ፉቱሃት አል-መኪያ»</em> <strong>ምዕራፍ 78</strong> (<em>Bāb fī al-Khalwa</em>) ኢብን ዓረቢ ስለ መንፈሳዊ ብቸኝነት ይናገራሉ፤ <em>«ሒልየቱል አብዳል»</em> ደግሞ ብቸኝነትን ከሰው መጥላት ሳይሆን ከአድብና ከልብ ጽናት ጋር ያያይዘዋል።</p>
+            </header>
+
+            <div class="qna-item">
+              <h4>1. ብቸኝነት / ኸልዋ ምንድን ነው?</h4>
+              <p>ኸልዋ ማለት <strong>የልብን ቤት ከአላስፈላጊ ጫጫታ ማጽዳት</strong> ነው፤ ከሰው መሸሽ አይደለም። ሁለት ደረጃዎች አሉት፦ <em>የሰውነት ኸልዋ</em> (ለተወሰነ ጊዜ ከሰውና ከማያ ገጽ መለየት) እና <em>የልብ ኸልዋ</em> (በሕዝብ መካከል ሳለህም ውስጣዊውን ሰላምና መገኘት አለማጣት)። የአብዳል መልክ እንደሚገልጸው፣ ታላቁ ሰው በሰው ውስጥ ሆኖም ልቡ ለፈጣሪ ብቻ የተሰበሰበ ነው፤ ስለዚህ ኸልዋ የመጨረሻው ጣቢያ ሳይሆን ልብን ለማሰልጠን የሚሰጥ ሕክምና ነው።</p>
+            </div>
+            <div class="qna-item">
+              <h4>2. ለምንና እንዴት መፍትሔ ይሆናል?</h4>
+              <p>ሰው ሁሌም በሌሎች ፊት ሲኖር «እንዴት እንደምታይ?» በሚል ጭንቀት ይኖራል፤ ይህም ሃዋንና መጋረጃን ያጠናክራል። ብቸኝነት የዚህን መስታወት ለጊዜው ያስወግዳል፤ ሰው ለሰው ሳይሆን ለፈጣሪ ብቻ ሲቆም ራሱን በእውነት ማየት ይጀምራል። ከዚህም በላይ ብቸኝነት የልብን ኢስቲዕዳድ ያሰፋል፦ ሌላውን ለመቀበል፣ ለመስማትና ለማስተካከል የሚያስፈልገው ውስጣዊ ክፍተት በጫጫታ ውስጥ አይፈጠርም። ስለዚህ ኸልዋ ከሰው ለመራቅ ሳይሆን <strong>ወደ ሰው በጸጥታ ለመመለስ</strong> ይሠራል።</p>
+            </div>
+            <div class="qna-item">
+              <h4>3. በዛሬው ሕይወት እንዴት በተግባር ይተገበራል?</h4>
+              <p>በሳምንት አንድ ወይም ሁለት ጊዜ 60–90 ደቂቃ «የኸልዋ ሰዓት» ይመድቡ፦ ስልክ ጠፍቷል፣ መልእክት አልተመለሰም፣ ጭብጨባ የለም። ሦስት ቀላል እንቅስቃሴዎች በቂ ናቸው፦ (ሀ) 10 ደቂቃ ዚክርና ትንፋሽ፣ (ለ) 20 ደቂቃ በእግር መሄድ ወይም ጸጥታ ማሰላሰል፣ (ሐ) 10 ደቂቃ የራስ-ፍተሻ ጽሑፍ «ዛሬ ልቤ ምን ይዟል? ምን አመሰግናለሁ? ምን እንዳስተካክል አለብኝ?»። በሥራ ቀንም ቢሆን 10 ደቂቃ የልብ ኸልዋ ይቻላል፦ በሩን ጠጋ ብሎ ሳይናገር መቀመጥ።</p>
+            </div>
+            <div class="qna-item">
+              <h4>4. ሰዎች የሚሠሩት ስህተት ምንድን ነው?</h4>
+              <p>ብቸኝነትን <strong>ከኩራት ጋር መቀላቀል</strong> («እኔ ከሰው የላቀ ነኝ፣ ስለዚህ አልቀላቀላቸውም»)፤ <strong>ኃላፊነትን መተው</strong> (ቤተሰብ፣ ሥራ፣ ጎረቤትን «የዓለም ጫጫታ» ብሎ መጣል)፤ <strong>ራእይና ስሜት ማሳደድ</strong> («ብቻቸውን ወደ ገነት ለመግባት» ብሎ ጽንፈኛ ልምምድ መጀመር)፤ እና <strong>ስልክን ይዞ «ኸልዋ» ማድረግ</strong> (ሰው የለም ግን ማሳወቂያ አለ)። ኢብን ዓረቢ የአድብ መለኪያ ያስቀምጣሉ፦ ኸልዋ ሰውን ለሰው የበለጠ ርኅሩኅና ተጠያቂ ያደርገው እንጂ ያነጥለው አይደለም።</p>
+            </div>
+            <div class="qna-item">
+              <h4>5. መሥራቱን እንዴት ታውቃለህ?</h4>
+              <p>ብቻ ስትሆን መሰላቸትና ፍርሃት ሳይሆን ጸጥታ ይሰማሃል፤ ወደ ሰው ስትመለስ ትኩረትህ ይበልጥ ይሰበሰባል፤ «ሌላው ይህን ቢያደርግም እኔ ሰላሜን አላጣም» የሚለው ውስጣዊ ጥንካሬ ይጨምራል፤ ትንሽ ስፍራ፣ ቀላል ምግብና ጥሩ ንግግር በቂ ሆነው ይሰማሃል፤ እና ከሰው ጋር ስትሆን የማዳመጥ ችሎታህ ይሻሻላል።</p>
+            </div>
+            <div class="five-map">
+              <h4>ከ5-አቅጣጫው ሕግ ጋር መዛመድ</h4>
+              <ul>
+                <li><strong>ሥር፦</strong> ለፈጣሪ ብቻ መቆም ማለት ምን እንደሆነ በተግባር መማር።</li>
+                <li><strong>ልብ፦</strong> የሌላው ፍርድ ሸክም ይነሳል፣ ኢስቲዕዳድ ይሰፋል።</li>
+                <li><strong>ቃልና ትንፋሽ፦</strong> ለዝምታና ለዚክር የተጠበቀ ቦታ።</li>
+                <li><strong>አካልና ጊዜ፦</strong> ከማያ ገጽና ከማኅበራዊ ግፊት ጊዜያዊ መለየት።</li>
+                <li><strong>መገለጥ፦</strong> መስታወት ይጸዳል፤ ራስን በእውነት ማየት ይጀምራል።</li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- 3.4 ምግብና እንቅልፍ -->
+          <section id="b1-r4" class="remedy-section" data-section-title="3.4 ምግብንና እንቅልፍን በልክ ማድረግ (الجوع والسهر)">
+            <header class="section-header">
+              <span class="section-kicker">መፍትሔ 3.4</span>
+              <h2>ምግብንና እንቅልፍን በልክ ማድረግ — <span class="arabic-term" lang="ar" dir="rtl">الجوع والسهر</span> (al-Jū' wa as-Sahar)</h2>
+              <p class="section-lead">በኢብን ዓረቢ የአድብ ትምህርት ውስጥ ሰውነት የልብ መስታወት መያዣ ነው፤ ሲወፍርና ሲደክም መስታወቱም ይደበዝዛል። <em>«ሒልየቱል አብዳል»</em> የአብዳልን ጽናት በምግብ፣ በንቃትና በልብ ንጽሕና ይገልጻል፤ <em>«አል-ፉቱሃት»</em> ደግሞ ለነፍስ ልክ መስጠትን ያስተምራል።</p>
+            </header>
+
+            <div class="qna-item">
+              <h4>1. ምንድን ነው?</h4>
+              <p><strong>አል-ጁዕ</strong> (<span class="arabic-term" lang="ar" dir="rtl">الجوع</span>) ማለት ረሃብን እስከ ማሰቃየት መድረስ ሳይሆን <strong>መጠነኛነትና ከመጠን በላይ የሆነ የምግብ ጭነት ማስወገድ</strong> ነው፤ <strong>አል-ሳሃር</strong> (<span class="arabic-term" lang="ar" dir="rtl">السهر</span>) ደግሞ እንቅልፍ አለማግኘት ሳይሆን <strong>ለአንድ የተወሰነ የአምልኮ ሰዓት በፈቃድ ንቃትን መምረጥ</strong> ነው። ሁለቱም «አካልን ለልብ ተገዢ ማድረግ» የሚለውን አድብ ያገለግላሉ፤ ጤናን የሚያጠፋ ከሆነ ግን መፍትሔ ሳይሆን ጥፋት ይሆናል።</p>
+            </div>
+            <div class="qna-item">
+              <h4>2. ለምንና እንዴት መፍትሔ ይሆናል?</h4>
+              <p>የተሞላ ሆድና የተረጋጋ እንቅልፍ እንስሳዊውን ነፍስ ያጠናክራሉ፤ ሃዋም በዚያ ጥንካሬ ይነሳል። ልክ ሲደረግ ግን አካሉ ከባድነቱን ያጣል፣ አእምሮ ይበልጥ ክፍት ይሆናል፣ ለዚክርና ለሌሊት መቆም ቀላል ይሆናል፤ ኢስቲዕዳድም ይሰፋል። በተጨማሪም የምግብና የእንቅልፍ መደበኛነት ለስሜት መረጋጋት ቀጥተኛ መሠረት ነው፦ ብዙ «መንፈሳዊ ችግር» በዛሬው ሕይወት በትክክል የሚመነጨው ከረሃብ፣ ከእንቅልፍ እጥረትና ከካፌይን ከመጠን በላይ ነው። ኢብን ዓረቢ አካልን አይንቁም፤ ይልቁንም ያስተካክሉት።</p>
+            </div>
+            <div class="qna-item">
+              <h4>3. በዛሬው ሕይወት እንዴት በተግባር ይተገበራል?</h4>
+              <p>በምግብ፦ ምግብን በሰላምና በማስታወስ ጀምር፣ ስልክን ከጠረጴዛ አስወግድ፣ «ለስድስት ሰዓት አትብላም» እስኪሰማህ ድረስ ትንሽ ቀስ ብለህ ብላ፣ ከምግብ በኋላ ለአምስት ደቂቃ በእግር ተመላለስ፤ በሌሊት ከባድ ምግብና ጣፋጭ አስቀር። በእንቅልፍ፦ ቋሚ የመኝታና የመነሻ ሰዓት ይያዙ፣ ከመኝታ 30 ደቂቃ በፊት ማያ ገጽ ይዝጉ፣ ክፍሉን ጨለማና ጸጥ ያድርጉ። ሳምንት አንድ ጊዜ፦ ከመኝታ በፊት ለ30 ደቂቃ በንቃት በዚክርና በቁርኣን ኖረህ ሙሉ እንቅልፍ ተኛ፤ ይህ «የተመረጠ ንቃት» ነው እንጂ እንቅልፍ ማጣት አይደለም።</p>
+            </div>
+            <div class="qna-item">
+              <h4>4. ሰዎች የሚሠሩት ስህተት ምንድን ነው?</h4>
+              <p><strong>ጽንፈኛነት</strong> (ምግብን ሙሉ በሙሉ መቁረጥ ወይም ሰዓታትን እንቅልፍ አልተኛ ማሳለፍ፣ ጤናንና የቤተሰብ ኃላፊነትን ማበላሸት)፤ <strong>ስሜትን ማስታገሻ አድርጎ መብላት</strong> (ጭንቀት ሲመጣ ምግብና ስክሪን መሞላት)፤ <strong>ምግብን ለፈጣሪ ሽልማት አድርጎ መጠቀም</strong> («ስለተከልኩልኝ አሁን ስጠኝ» የሚል የንግድ አስተሳሰብ)፤ እና <strong>ንቃትን ማሳያ ማድረግ</strong> («ምን ያህል ተከልኩ» ብሎ ለሰው መናገር)። ኢብን ዓረቢ ያስተምሩት መለስተኛና ዘላቂ አድብ ነው እንጂ ጀብዱ አይደለም።</p>
+            </div>
+            <div class="qna-item">
+              <h4>5. መሥራቱን እንዴት ታውቃለህ?</h4>
+              <p>ጥዋት በቀላሉ ከእንቅልፍ ትነሳለህ፤ ቀኑን ሙሉ የኃይል መዋዠቅ ይቀንሳል፤ ከምግብ በኋላ ምቾትና ጥሩ ትኩረት ይሰማሃል፤ የንጋት ሰላትና የሌሊት ዝክር ከባድ አይሆኑም፤ ቁጣና ጭንቀት «በረሃብ ምክንያት» አይመጡም፤ እና ለምግብና ለእንቅልፍ አመሰግናለህ፣ እንደ ግዴታ ሳይሆን እንደ ስጦታ።</p>
+            </div>
+            <div class="five-map">
+              <h4>ከ5-አቅጣጫው ሕግ ጋር መዛመድ</h4>
+              <ul>
+                <li><strong>ሥር፦</strong> አካልም የተበደረ መኖር መሆኑን ማስታወስ።</li>
+                <li><strong>ልብ፦</strong> የሃዋ ግፊት ይቀንሳል፣ ስሜት ይረጋጋል።</li>
+                <li><strong>ቃልና ትንፋሽ፦</strong> በምግብና በንቃት ወቅት ዚክር ይቀላላል።</li>
+                <li><strong>አካልና ጊዜ፦</strong> የዚህ መፍትሔ ዋና መስክ፤ ልክና መደበኛነት።</li>
+                <li><strong>መገለጥ፦</strong> አካል ሲቀልል መስታወቱ ለብርሃን ይዘጋጃል።</li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- 3.5 የሌሊት መቆምና የሰው ሌሊት -->
+          <section id="b1-r5" class="remedy-section" data-section-title="3.5 የሌሊት መቆምና የሰው ሌሊት (قيام الليل والليل الإنساني)">
+            <header class="section-header">
+              <span class="section-kicker">መፍትሔ 3.5</span>
+              <h2>የሌሊት መቆምና «የሰው ሌሊት» — <span class="arabic-term" lang="ar" dir="rtl">قيام الليل والليل الإنساني</span></h2>
+              <p class="section-lead">በ<em>«አል-ፉቱሃት አል-መኪያ»</em> <strong>ምዕራፍ 41</strong> ስለ «የሌሊት ሰዎች» (<em>Ahl al-Layl</em>)፣ በ<strong>ምዕራፍ 559</strong> ደግሞ ስለ «የሰው ሌሊት» (<span class="arabic-term" lang="ar" dir="rtl">الليل الإنساني</span>) ድንቅ ትርጉም ይሰጣሉ። የውጪው ሌሊት ለሰላትና ለዝክር፣ የውስጡ ሌሊት ደግሞ ለራስ-ማወቅና ለጸጋ መቀበል በር ነው።</p>
+            </header>
+
+            <div class="qna-item">
+              <h4>1. ምንድን ነው?</h4>
+              <p><strong>የውጪው ሌሊት መቆም</strong> (<span class="arabic-term" lang="ar" dir="rtl">قيام الليل</span>) ማለት ከእንቅልፍ ተነስቶ ወይም ከመኝታ በፊት በጸጥታ ሰላት፣ ቁርኣንና ዱዓ ማድረግ ነው። <strong>«የሰው ሌሊት»</strong> ደግሞ የኢብን ዓረቢ ልዩ ጽንሰ ሐሳብ ነው፦ ሰው ራሱ እንደ ሌሊት በሦስት ክፍሎች ይከፈላል፦ የመጀመሪያው ሲሶ <em>ምድራዊ አካሉ</em> (<span class="arabic-term" lang="ar" dir="rtl">الهيكل الترابي</span>)፣ ሁለተኛው ሲሶ <em>እንስሳዊ ነፍሱ</em> (<span class="arabic-term" lang="ar" dir="rtl">الروح الحيواني</span>)፣ የመጨረሻው ሲሶ ደግሞ <em>እግዚአብሔር የነፋበት መለኮታዊ እስትንፋስ</em> (<span class="arabic-term" lang="ar" dir="rtl">الروح المنفوخ</span>) ነው። ልክ በሌሊቱ የመጨረሻ ሲሶ መለኮታዊ ርኅራኄ እንደሚወርድ፣ ሰውም ወደ ውስጣዊው የመጨረሻ ሲሶ ሲወርድ የጸጋ ዝናብ ይቀበላል።</p>
+            </div>
+            <div class="qna-item">
+              <h4>2. ለምንና እንዴት መፍትሔ ይሆናል?</h4>
+              <p>ሌሊት የቀኑን ማኅበራዊ ጭንብሎች፣ ስልክን፣ ሥራንና «ሌሎች ምን ይላሉ?» የሚለውን ጫጫታ በራሱ ያጠፋል፤ የአካልና የነፍስ ጩኸት ዝም ሲል የልብ ዓይን ይከፈታል። በዚያ ሰዓት ተውባ ያለ ግብዝነት ይመጣል፣ ዱዓም ከቁጥጥር ፍርሃት ነጻ ይሆናል። «የሰው ሌሊት» ግን ሌሊትን ከሰዓቱ ጋር አይገድብም፦ ሰው በቀንም ቢሆን ወደ ውስጣዊው ሲሶው ሲወርድ፣ ከሃዋና ከመጋረጃ በታች ያለውን ንጹሕ መንፈስ ማስታወስ ይችላል። ስለዚህ ይህ መፍትሔ ሁለት ጎኖች አሉት፦ <strong>የጊዜ ሌሊት</strong>ና <strong>የልብ ሌሊት</strong>።</p>
+            </div>
+            <div class="qna-item">
+              <h4>3. በዛሬው ሕይወት እንዴት በተግባር ይተገበራል?</h4>
+              <p>ጀምሮ በትንሽ ይጀምሩ፦ ለሁለት ሳምንት በሳምንት ሦስት ሌሊቶች 15–20 ደቂቃ ከመኝታ በፊት (ወይም ከንጋት ሰላት በፊት) ተነስተህ ሁለት ረከዓ ሰላት፣ አጭር ቁርኣን፣ «አስተግፍርላህ»ና አንድ የዚክር ደቂቃ፤ ከዚያ ሰዓቱን ቀስ በቀስ ጨምር። ለ«የሰው ሌሊት» ደግሞ በቀን ሁለት ጊዜ ለሁለት ደቂቃ ጠይቅ፦ «አሁን የምኖረው በአካሌ ሲሶው፣ በነፍሴ ሲሶው ወይስ በመንፈሴ ሲሶው ነው?»፤ ከዚያ ልብን በምስጋናና በትሕትና ወደ የመጨረሻው ሲሶ አስገባ።</p>
+            </div>
+            <div class="qna-item">
+              <h4>4. ሰዎች የሚሠሩት ስህተት ምንድን ነው?</h4>
+              <p><strong>ጀብዱና ማቃጠል</strong> (ለሦስት ሌሊት ሙሉ ሌሊት ከቆሙ በኋላ ለወራት ሙሉ መተው)፤ <strong>በሌሊት ንቃት መኩራት</strong> («እኔ የሌሊት ሰው ነኝ» ብሎ ሌላውን ማነስ)፤ <strong>የንጋትን ግዴታ መጣል</strong> (ሌሊትን አክብሮ ጥዋትን መተኛት)፤ እና <strong>«የሰው ሌሊት»ን እንደ ስሜታዊ ራእይ መረዳት</strong> (ያለ አድብና ያለ ግንዛቤ ራስን «መለኮታዊ ነኝ» ብሎ መናገር)። ኢብን ዓረቢ የሚያስተምሩት በልክ፣ በትሕትናና በአድብ የተሞላ መቆም ነው፤ ጸጋ የሚወርደው ለትሕትና እንጂ ለኩራት አይደለም።</p>
+            </div>
+            <div class="qna-item">
+              <h4>5. መሥራቱን እንዴት ታውቃለህ?</h4>
+              <p>የንጋት ጊዜ «ሰላም የሚወርድበት ሰዓት» ይሆናል፤ የቀኑ ጭንቀት ከአስቸጋሪነቱ ይቀንሳል፤ ለመኝታ ስትሄድ ጥላቻና ቂም አትይዝም፤ የውስጣዊው «ሌሊት» በቀንም ጭንቀት ሲመጣ በፍጥነት ሊጠራ ይችላል፤ እና የሌሊት ጸጥታ እንደ ጭንቀት ሳይሆን እንደ መመለሻ ቤት ይሰማሃል።</p>
+            </div>
+            <div class="five-map">
+              <h4>ከ5-አቅጣጫው ሕግ ጋር መዛመድ</h4>
+              <ul>
+                <li><strong>ሥር፦</strong> የመጨረሻው ሲሶ ፈጣሪ የነፋበት መሆኑን ማስታወስ።</li>
+                <li><strong>ልብ፦</strong> ጭንቀትና ቂም በጸጥታ ይሟሟላሉ፤ መጋረጃ ይሳሳል።</li>
+                <li><strong>ቃልና ትንፋሽ፦</strong> በሌሊት ዝምታ ውስጥ ዚክርና ዱዓ ንጹሕ ይሆናሉ።</li>
+                <li><strong>አካልና ጊዜ፦</strong> የሌሊቱ የመጨረሻ ሲሶና የውስጥ «ሦስት ሲሶ»።</li>
+                <li><strong>መገለጥ፦</strong> መለኮታዊ ርኅራኄ «በሌሊት» እንደሚወርድ በትሕትና መጠበቅ።</li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- 3.6 ኢስቲዕዳድ -->
+          <section id="b1-r6" class="remedy-section" data-section-title="3.6 የልብን መቀበያ አቅም ማስፋት (الاستعداد وتوسيع القلب)">
+            <header class="section-header">
+              <span class="section-kicker">መፍትሔ 3.6</span>
+              <h2>የልብን መቀበያ አቅም ማስፋት — <span class="arabic-term" lang="ar" dir="rtl">الاستعداد وتوسيع القلب</span></h2>
+              <p class="section-lead">በ<em>«ፉሱስ አል-ሒከም — ፋስ ሹዓይብ»</em> የዝናብና የሸክላ ዕቃዎች ምሳሌ፣ በ<em>«ሪሳለቱል አንዋር»</em> ደግሞ የብርሃኖች ተዋረድ የሚያስተምሩት አንድ ነገር ነው፦ <strong>ስጦታው ያለ ስስት ነው፤ ገደቡ የተቀባዩ አቅም ነው</strong>።</p>
+            </header>
+
+            <div class="qna-item">
+              <h4>1. ምንድን ነው?</h4>
+              <p>ኢስቲዕዳድ (<span class="arabic-term" lang="ar" dir="rtl">استعداد</span>) ማለት ልብ የፈጣሪን መገለጥ፣ ምሕረትና ምክር ለመቀበል ያለው <strong>ውስጣዊ ዝግጁነት፣ ስፋትና ንጽሕና</strong> ነው። «የልብ ማስፋት» (<span class="arabic-term" lang="ar" dir="rtl">توسيع القلب</span>) ማለትም ጥላቻን፣ ትዕቢትን፣ ጥርጣሬንና ጠባብ እርግጠኝነትን አስወግዶ፣ ለእውነት፣ ለሌላው ሰውና ለማይታወቅ ጸጋ ቦታ መስጠት ነው። ኢብን ዓረቢ «ቀልብ»ን በተደጋጋሚ የሚገልጹት በ<em>ተለዋዋጭነቱ</em> (<span class="arabic-term" lang="ar" dir="rtl">تقلّب</span>) ነው፦ ልብ ዛሬ ሰፊ ነገ ሊጠብብ ይችላል፤ ስለዚህ ማስፋት ቋሚ ሁኔታ ሳይሆን የሚታደስ አድብ ነው።</p>
+            </div>
+            <div class="qna-item">
+              <h4>2. ለምንና እንዴት መፍትሔ ይሆናል?</h4>
+              <p>ችግሩ ብዙ ጊዜ «እግዚአብሔር አልሰጠኝም» ብሎ መጤን ሳይሆን «የእኔ ዕቃ በጥላቻ፣ በፍርሃትና በትዕቢት ተሞልቷል» ማለት ነው። ልብ ሲሰፋ ምሕረት የሚገባበት ቦታ ያገኛል፤ ጭንቀት የሚይዘው «እኔ ብቻ» የሚለው ጠባብ ክበብ ይሰበራል። በ<em>«ሪሳለቱል አንዋር»</em> እንደሚብራራው፣ ከፍተኛው ብርሃን ሁሉን ይሸፍናል፤ ግን እያንዳንዱ ደረጃ የሚያንጸባርቀው እንደ መስታወቱ ስፋት ነው። ስለዚህ ልብን ማስፋት ማለት «ብርሃን መፍጠር» ሳይሆን <strong>ለብርሃን ቦታ ማዘጋጀት</strong> ነው። ይህም ሁሉንም ሌሎች መፍትሔዎች ውጤታማ ያደርጋል።</p>
+            </div>
+            <div class="qna-item">
+              <h4>3. በዛሬው ሕይወት እንዴት በተግባር ይተገበራል?</h4>
+              <p>አምስት ቀላል ልምምዶች፦ (1) <strong>ይቅር ባለ መስጠት</strong>፦ በቀን አንድ ትንሽ ቂም ለመልቀቅ በጸጥታ መወሰን (ለራስ ሰላም፣ ለሌላውም)፤ (2) <strong>ስለ ሌላው መልካም መናገር</strong> (ምቀኝነትን የሚያጠባ ምግብ)፤ (3) <strong>ማዳመጥ</strong>፦ አንድ ሰው ሳይቋረጥ ለአምስት ደቂቃ መስማት፤ (4) <strong>ስለ ጥቅም ሳይሆን ለምሕረት መስጠት</strong> (ሳይታወቅ ትንሽ እርዳታ)፤ (5) <strong>የማመስገን ዝርዝር</strong>፦ በዕለቱ ሦስት የተሰጡ ነገሮችን መጻፍ። ሁሉም የልብን ጡንቻ ያስፋፋሉ፤ አንዳቸውም ትልቅ ጀብዱ አያስፈልጋቸውም።</p>
+            </div>
+            <div class="qna-item">
+              <h4>4. ሰዎች የሚሠሩት ስህተት ምንድን ነው?</h4>
+              <p><strong>እውቀትን ከስፋት ጋር መምታት</strong> (ብዙ መጽሐፍ ማንበብ፣ ግን ለሌላው አለመስማማትና መናቅ)፤ <strong>ስፋትን ከለስላሳነት ጋር መምታት</strong> (ሁሉንም «እሺ» ማለት፣ ሳይለይ ሳይመርምር) — ኢብን ዓረቢ የሚያስተምሩት <strong>ፍርድና ምሕረት አብረው</strong> ነው (<em>al-Furqān</em> ከ <em>al-Raḥma</em> ጋር)፤ <strong>መወዳደር</strong> («የእኔ ልብ ከሱ ይበልጥ ሰፊ ነው» ማለት፣ ይህም ስፋትን ወደ ትዕቢት መቀየር)፤ እና <strong>ስሜታዊ ጥረት</strong> («አሁን ተስፋፍቻለሁ» ብሎ እስከ ድካም መጣር)። ልብ በአድብና በትሕትና ይሰፋል እንጂ በጥረት አይገደድም።</p>
+            </div>
+            <div class="qna-item">
+              <h4>5. መሥራቱን እንዴት ታውቃለህ?</h4>
+              <p>ትችት ሲሰማህ ሳትፈርህ ማዳመጥ ትችላለህ፤ የሌላው ደስታ አያመራህም፤ «ስህተት ነኝ» ለማለት አይከብድህም፤ ለማይወድህም ሰው ጸሎት ማድረግ ትችላለህ፤ በአንድ አመለካከት ብቻ ሳትገደብ ሁለት ጎን ማየት ትጀምራለህ፤ እና ሰላምህ በሌሎች ድርጊት ላይ ያለማመን ይረጋጋል። ይህ «የሰፋ ልብ» ፍሬ ነው።</p>
+            </div>
+            <div class="five-map">
+              <h4>ከ5-አቅጣጫው ሕግ ጋር መዛመድ</h4>
+              <ul>
+                <li><strong>ሥር፦</strong> «ሰጪው እርሱ፣ እኔ ተቀባይ» የሚለውን ማረጋገጥ።</li>
+                <li><strong>ልብ፦</strong> ቂም፣ ምቀኝነትና ጠባብነት የሚፈወሱበት ዋና መስክ።</li>
+                <li><strong>ቃልና ትንፋሽ፦</strong> ምላስ ለምስጋናና ለርኅራኄ ይለምዳል።</li>
+                <li><strong>አካልና ጊዜ፦</strong> በዕለት ተዕለት ግንኙነት ውስጥ የሚለማመድ አድብ።</li>
+                <li><strong>መገለጥ፦</strong> ዕቃው ሲሰፋ የብርሃን መጠን ይጨምራል፤ መጋረጃው ይሳሳል።</li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- 3.7 ምናብና ራእይ -->
+          <section id="b1-r7" class="remedy-section" data-section-title="3.7 ምናብና እውነተኛ ራእይ (عالم الخيال والرؤيا)">
+            <header class="section-header">
+              <span class="section-kicker">መፍትሔ 3.7</span>
+              <h2>ምናብና እውነተኛ ራእይ — <span class="arabic-term" lang="ar" dir="rtl">عالم الخيال والرؤيا</span></h2>
+              <p class="section-lead">በ<em>«አል-ፉቱሃት አል-መኪያ»</em> <strong>ምዕራፍ 188</strong> (<em>Fī ma'rifat maqām ar-ru'yā</em>) እና በ<em>«ፉሱስ አል-ሒከም — ፋስ ዩሱፍ»</em> ኢብን ዓረቢ የምናብ ዓለምን (<span class="arabic-term" lang="ar" dir="rtl">عالم الخيال</span>) «በሁለት ዳርቻዎች መካከል ያለ ድልድይ» (<span class="arabic-term" lang="ar" dir="rtl">برزخ</span>, <em>Barzakh</em>) ይሉታል። ለእነሱ ምናብ ከንቱ ቅዠት ሳይሆን የማይታየው ትርጉም የሚታይ ቅርጽ የሚለብስበት መለኮታዊ ድልድይ ነው።</p>
+            </header>
+
+            <div class="qna-item">
+              <h4>1. ምንድን ነው?</h4>
+              <p><strong>የምናብ ዓለም</strong> (<span class="arabic-term" lang="ar" dir="rtl">'Ālam al-Khayāl</span>) ማለት ቅርጽ ከሌለው መንፈሳዊ ትርጉም ወደሚታይ ምስል የሚያልፍበት መካከለኛ ዓለም ነው፤ በነቢዩ ዩሱፍ ሕልም ውስጥ ቅርጽ የሌላቸው እውነታዎች ወደ ፀሐይ፣ ጨረቃና ከዋክብት ምስል ተቀየሩ። <strong>እውነተኛ ራእይ</strong> (<span class="arabic-term" lang="ar" dir="rtl">الرؤيا الصالحة</span>) ደግሞ ከዚህ ድልድይ በኩል የሚመጣ፣ ልብን ለማስታወስ፣ ለማስጠንቀቅ ወይም ለማበረታታት የሚያገለግል ጸጥ ያለ ምስል ነው። እሱ <strong>የፈጣሪ ቃል ወይም የልብ መስታወት</strong> ነው እንጂ ፈጣሪ ራሱ አይደለም፤ የተንዚህ ገደብ ሁሌም ይጠበቃል።</p>
+            </div>
+            <div class="qna-item">
+              <h4>2. ለምንና እንዴት መፍትሔ ይሆናል?</h4>
+              <p>ጭንቀት ልብን ምስሎችን አስቀድሞ እንዲፈጥር ያስገድዳል፦ «ከሆነ ምን ይሆን? ይከሳሉ? እወድቃለሁ?»። የምናብን ተፈጥሮ ማወቅ ሰውን ከእነዚህ ምስሎች ጋር እንዳይጣበቅ ያስተምራል፦ ምስል ምስል ነው፣ እውነታው ግን ከምስሉ በላይ ነው። በተመሳሳይ ጊዜ፣ የጸዳ ልብ በምናብ ድልድይ በኩል የሚያገኘው ጸጥ ያለ ትርጉም መንፈስን ያረጋጋል፤ መጋረጃው ሲሳሳ ምልክቶች ይበልጥ ግልጽ ይሆናሉ። ይህ መፍትሔ <strong>«ለራእይ መሮጥ» ሳይሆን «ለራእይ ልብን ማዘጋጀት»</strong> ነው፤ ፍሬውም በራእዩ ሳይሆን በራእዩ የሚመጣው የአድብና የማስታወስ ጭማሪ ነው።</p>
+            </div>
+            <div class="qna-item">
+              <h4>3. በዛሬው ሕይወት እንዴት በተግባር ይተገበራል?</h4>
+              <p>ከመኝታ በፊት ልብን ከቂምና ከጭንቀት ለማጽዳት ለአምስት ደቂቃ ተውባና ዚክር ያድርጉ፤ ስልክን ከመኝታ ቦታ ያስወግዱ፤ ሲነሱ ህልምን በቅንነት በማስታወሻ ደብተር ይጻፉ፣ ግን ወዲያውኑ አይተርጉሙት፤ በቀን ውስጥ «ይህ ምስል ስለ ራሴ ልብ ምን ይነግረኛል?» ብለህ በጸጥታ ጠይቅ፤ አስፈላጊ ከሆነ ጥበብና አድብ ካለው ሰው ጋር በትሕትና አማክር። ህልምን ለማስገደድ ሳይሆን፣ የሚመጣውን በአድብ ለመቀበል ልምምድ ያድርጉ።</p>
+            </div>
+            <div class="qna-item">
+              <h4>4. ሰዎች የሚሠሩት ስህተት ምንድን ነው?</h4>
+              <p><strong>ራእይን እንደ ማረጋገጫ ወይም እንደ ሥልጣን መፈለግ</strong> («ህልም አየሁ፣ ስለዚህ እኔ ልዩ ነኝ»)፤ <strong>እያንዳንዱን የሌሊት ምስል እንደ ትንቢት መውሰድ</strong> (ብዙ ህልሞች የቀኑ ጭንቀትና የምግብ መፈጨት ነጸብራቅ ናቸው)፤ <strong>ህልምን ከሥራ ኃላፊነት ማምለጫ ማድረግ</strong> («ምልክት መጣልኝ፣ እንጂ መሥራት አያስፈልገኝም»)፤ እና በጣም ከባዱ፦ <strong>የምናብ ዓለምን ከእውነተኛው ፈጣሪ ጋር መደባለቅ</strong>። ኢብን ዓረቢ ለዚህ ጥንቃቄ በ<em>ፉቱሃት</em> ምዕራፍ 188 ግልጽ ድንበር ያስቀምጣሉ፦ ምናብ ድልድይ ነው፤ ድልድይና መድረሻ አንድ አይደሉም።</p>
+            </div>
+            <div class="qna-item">
+              <h4>5. መሥራቱን እንዴት ታውቃለህ?</h4>
+              <p>የሌሊት ምስሎች ከጊዜ ወደ ጊዜ ያነሰ ግርግርና ፍርሃት ይኖራቸዋል፤ ህልምህን «እኔን የሚያስተዋውቅ መስታወት» አድርገህ ታያለህ እንጂ «የወደፊትን የሚያስጠነቅቅ ማስፈራሪያ» አይደለም፤ አንድ ጸጥ ያለ ምስል ለብዙ ቀናት የአድብ፣ የይቅርታ ወይም የምስጋና ትምህርት ይሰጥሃል፤ ለራእይ ያለህ ፍላጎት ከ«ልዩነት» ወደ «ትሕትና» ይቀየራል፤ እና ምስሉን ከረሳህም ሰላምህ አይረብሽም።</p>
+            </div>
+            <div class="five-map">
+              <h4>ከ5-አቅጣጫው ሕግ ጋር መዛመድ</h4>
+              <ul>
+                <li><strong>ሥር፦</strong> ምናብና ራእይ ፈጣሪ ሳይሆኑ የተፈጠሩ ድልድዮች መሆናቸውን ማወቅ (ተንዚህ)።</li>
+                <li><strong>ልብ፦</strong> የጭንቀት ምስሎች ይሳሳሉ፣ መጋረጃው ይቀለላል።</li>
+                <li><strong>ቃልና ትንፋሽ፦</strong> ከመኝታ በፊት ዚክርና ዝምታ ልብን ለራእይ ያዘጋጃሉ።</li>
+                <li><strong>አካልና ጊዜ፦</strong> የመኝታ ሰዓት፣ ንጽሕናና መደበኛነት።</li>
+                <li><strong>መገለጥ፦</strong> «በሁለት ዳርቻዎች መካከል ያለው ድልድይ» በትሕትና መሻገር።</li>
+              </ul>
+            </div>
+          </section>
+        </article>
+
+        <!-- ====================== ክፍል 4 ====================== -->
+        <article id="b1-ch4" class="book-section" data-section-title="ክፍል 4፦ 24 ሰዓት፣ 30 ቀንና የቃላት መፍቻ">
+          <header class="section-header">
+            <span class="section-kicker">ክፍል አራት · ተግባራዊ ካርታ</span>
+            <h2>የ24 ሰዓትና የ30 ቀን የሕይወት ካርታ + የቃላት መፍቻ</h2>
+            <p class="section-lead">እውቀት ወደ ልምምድ ሳይቀየር ጭንቀትን አይፈውስም። ይህ ካርታ ለሚሠራ ሰው የተዘጋጀ ነው፤ ጥቂት ደቂቃዎችን በቋሚነት መጠቀም ከትልቅ ግን የማይዘልቅ ጀብዱ ይሻላል።</p>
+          </header>
+
+          <h3>1. የ24 ሰዓት የሕይወት ካርታ (ለሥራ ቀን)</h3>
+          <p>ሰዓቶቹ ለማስተካከል የሚመከሩ እንጂ ግዴታ አይደሉም፤ አስፈላጊው «በእያንዳንዱ ጊዜ ልብ የት እንደሆነ» የሚለው መለኪያ ነው።</p>
+
+          <div class="table-wrap" tabindex="0" role="region" aria-label="የ24 ሰዓት ተግባራዊ ካርታ">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>ሰዓት</th>
+                  <th>ልምምድ</th>
+                  <th>የሚመለከተው መፍትሔ / አቅጣጫ</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>ከንጋት በፊት</strong> (ለ15–20 ደቂቃ፣ በሳምንት 3 ጊዜ)</td>
+                  <td>የሌሊት መቆም፦ ሁለት ረከዓ፣ አጭር ቁርኣን፣ «አስተግፍርላህ»፣ ትንሽ ዱዓ</td>
+                  <td>3.5 · አቅጣጫ 4ና 5</td>
+                </tr>
+                <tr>
+                  <td><strong>ንጋት</strong></td>
+                  <td>«አልሐምዱሊላህ» በሦስት ትንፋሽ፣ ሰላት፣ የቀኑን አንድ ዓላማና አንድ ምስጋና መጻፍ</td>
+                  <td>3.1 · አቅጣጫ 1ና 3</td>
+                </tr>
+                <tr>
+                  <td><strong>ቁርስ</strong></td>
+                  <td>በልክ መብላት፣ ስልክ ከጠረጴዛ ርቆ፣ በማስታወስ መጀመር</td>
+                  <td>3.4 · አቅጣጫ 4</td>
+                </tr>
+                <tr>
+                  <td><strong>ወደ ሥራ / የሥራ መጀመሪያ</strong></td>
+                  <td>«ቢስሚላህ»፣ ለአንድ ደቂቃ ትንፋሽና ዚክር፣ «የእኔ ድርሻ ማድረግ ብቻ ነው» ማስታወስ</td>
+                  <td>3.1 + ክፍል 2 · አቅጣጫ 1</td>
+                </tr>
+                <tr>
+                  <td><strong>ቀትር / ከሥራ መካከል</strong></td>
+                  <td>10 ደቂቃ የምላስና የሐሳብ ዝምታ፤ ማሳወቂያ ጠፍቶ፣ ያለ ማያ ገጽ መራመድ</td>
+                  <td>3.2 · አቅጣጫ 3ና 4</td>
+                </tr>
+                <tr>
+                  <td><strong>ምሳ</strong></td>
+                  <td>ቀላል ምግብ፣ የመኖር ስጦታን ማመስገን፣ ከምግብ በኋላ 5 ደቂቃ እግር</td>
+                  <td>3.4 · አቅጣጫ 4</td>
+                </tr>
+                <tr>
+                  <td><strong>ከሰዓት በኋላ</strong></td>
+                  <td>10 ደቂቃ «የልብ ኸልዋ»፦ ሳይናገር፣ ሳይጽፍ፣ ለራስ-ፍተሻ ሁለት ጥያቄዎች ብቻ</td>
+                  <td>3.3 · አቅጣጫ 2ና 3</td>
+                </tr>
+                <tr>
+                  <td><strong>ማታ / ከቤተሰብ ጋር</strong></td>
+                  <td>በሙሉ ትኩረት መስማት፣ አንድ ይቅርታ ወይም አንድ ምስጋና ቃል፣ 2 ደቂቃ ተውባ</td>
+                  <td>3.6 + ክፍል 2 · አቅጣጫ 2</td>
+                </tr>
+                <tr>
+                  <td><strong>እራትና ከመኝታ በፊት</strong></td>
+                  <td>ቀላል እራት፤ 20 ደቂቃ ዝምታና ዚክር፤ ማያ ገጽ 30 ደቂቃ ቀደም ብሎ መዝጋት</td>
+                  <td>3.2 + 3.4 + 3.7 · አቅጣጫ 3ና 4</td>
+                </tr>
+                <tr>
+                  <td><strong>መኝታ</strong></td>
+                  <td>«የሰው ሌሊት»ን ማስታወስ፦ ልብን በምስጋናና በሰላም አስረክቦ መተኛት፤ ህልም ከነቃ በኋላ ያለ ቸኮል መጻፍ</td>
+                  <td>3.5 + 3.7 · አቅጣጫ 5</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>2. የ30 ቀን ተግባራዊ ዕቅድ</h3>
+          <p>እያንዳንዱ ደረጃ ከቀደመው ይሠራል። መጀመሪያ <strong>ማየት</strong>፣ ከዚያ <strong>ልክ ማስተካከል</strong>፣ ከዚያ <strong>ማስፋት</strong>፣ በመጨረሻም <strong>ማዋሃድ</strong>። አንድ ቀን ካመለጥክ በሚቀጥለው ቀን ሳንጸጸት እንቀጥላለን፤ ተውባ ማለት ይህ ነው።</p>
+
+          <div class="day-grid">
+            <div class="day-card">
+              <h4>ቀናት 1–7፦ ማየትና መመለስ</h4>
+              <p>10ቱን የራስ-ፍተሻ ጥያቄዎች መልስ፤ በቀን 5 ደቂቃ ዚክር (3.1)ና 10 ደቂቃ ዝምታ (3.2)፤ እያንዳንዱን ምሽት አንድ ተውባና አንድ ማስተካከያ ይጻፍ። ግብ፦ ዝንጋቴን ማየት።</p>
+            </div>
+            <div class="day-card">
+              <h4>ቀናት 8–14፦ ልክን ማስተካከል</h4>
+              <p>የምግብና የእንቅልፍ ሰዓትን አስተካክል (3.4)፤ በሳምንት አንድ 60 ደቂቃ ኸልዋ (3.3)፤ ስልክን ከመኝታ ክፍል አስወግድ። ግብ፦ የአካል ጫጫታን ማረጋጋት።</p>
+            </div>
+            <div class="day-card">
+              <h4>ቀናት 15–21፦ ሌሊትና የልብ ስፋት</h4>
+              <p>በሳምንት 3 ጊዜ 15–20 ደቂቃ የሌሊት መቆም (3.5)፤ በቀን አንድ ይቅርታ፣ አንድ የማዳመጥ ልምምድ፣ አንድ የምስጋና መዝገብ (3.6)። ግብ፦ መጋረጃን ማቅለል።</p>
+            </div>
+            <div class="day-card">
+              <h4>ቀናት 22–30፦ ማዋሃድና ግምገማ</h4>
+              <p>ሰባቱንም በ24 ሰዓት ካርታው አንድ አድርጎ አስተካክል፤ የምናብና የራእይ ማስታወሻ ጀምር (3.7)፤ በ30ኛው ቀን 10ቱን ጥያቄዎች እንደገና መልሰህ ለውጡን በአድብ አስታውስ። ግብ፦ ልምምዱን ዘላቂ ልማድ ማድረግ።</p>
+            </div>
+          </div>
+
+          <div class="callout contrast">
+            <div class="callout-title">የ30 ቀኑ መለኪያ (ምን እንደሚመዘኝ)</div>
+            <p>«ስንት ሰዓት ቆምኩ? ስንት ዚክር ቆጠርኩ?» የሚለውን ቁጥር ሳይሆን፦ <strong>ቁጣዬ በምን ያህል ቀለለ? ፍርሃቴ በምን ያህል ተለወጠ? ለሌላው ርኅራኄዬ በምን ያህል ጨመረ? ሰላሜ ለምን ያህል ጊዜ ይዘልቃል?</strong> የሚለውን መመዘኝ። ፍሬው አድብ ነው፤ አድብም በሰው ዘንድ ይታያል።</p>
+          </div>
+
+          <h3>3. የቃላት መፍቻ (Glossary)</h3>
+          <p class="section-lead">በዚህ መጽሐፍ ውስጥ የተጠቀሱት የኢብን ዓረቢ ቁልፍ የዓረብኛ ጽንሰ ሐሳቦችና የልምምድ ቃላት በአማርኛ።</p>
+
+          <div class="glossary-filter-wrap no-print">
+            <input type="search" id="glossarySearch" class="glossary-search" placeholder="ቃል ፈልግ... (ለምሳሌ፦ Ghafalah, Isti'dad, ሌሊት, ዝምታ)" aria-label="የቃላት መፍቻ መፈለጊያ">
+            <div class="glossary-tabs" role="group" aria-label="የቃላት ምድብ">
+              <button type="button" class="tab-btn active" data-filter="all" aria-pressed="true">ሁሉም</button>
+              <button type="button" class="tab-btn" data-filter="arabi" aria-pressed="false">የዓረብኛ ጽንሰ ሐሳቦች</button>
+              <button type="button" class="tab-btn" data-filter="practice" aria-pressed="false">የልምምድ ቃላት</button>
+            </div>
+          </div>
+          <div id="glossaryStatus" class="visually-hidden" role="status" aria-live="polite"></div>
+
+          <div class="glossary-grid">
+            <div class="glossary-card" data-category="arabi">
+              <div class="term-head"><span class="term-name">አል-ውጁድ አል-ሐቅ (<span class="arabic-term" lang="ar" dir="rtl">الوجود الحق</span>)</span><span class="term-badge arabi">ጽንሰ ሐሳብ</span></div>
+              <p><strong>ትርጉም፦</strong> እውነተኛው፣ በራሱ የቆመውና መኖሩን ከማንም ያልተበደረው ብቸኛው ፈጣሪ፤ «አል-ሐቅ»።</p>
+            </div>
+            <div class="glossary-card" data-category="arabi">
+              <div class="term-head"><span class="term-name">አል-ውጁድ አል-ሙምኪን (<span class="arabic-term" lang="ar" dir="rtl">الوجود الممكن</span>)</span><span class="term-badge arabi">ጽንሰ ሐሳብ</span></div>
+              <p><strong>ትርጉም፦</strong> ጥገኛው መኖር፤ ራሱን ችሎ ቢቆም ባዶ (<span class="arabic-term" lang="ar" dir="rtl">عدم</span>) የሆነው፣ መኖሩን ከእውነተኛው መኖር የሚዋስ ነገር ሁሉ።</p>
+            </div>
+            <div class="glossary-card" data-category="arabi">
+              <div class="term-head"><span class="term-name">አል-ፋዒል / አል-ቃቢል (<span class="arabic-term" lang="ar" dir="rtl">الفاعل / القابل</span>)</span><span class="term-badge arabi">ጽንሰ ሐሳብ</span></div>
+              <p><strong>ትርጉም፦</strong> ሰጪውና ተቀባዩ። ፈጣሪ ሰጪ ነው፤ የሰው ልብ ደግሞ የሚቀበል ዕቃና መስታወት ነው (<em>ፉሱስ — ሹዓይብ</em>)።</p>
+            </div>
+            <div class="glossary-card" data-category="arabi">
+              <div class="term-head"><span class="term-name">ተንዚህ (<span class="arabic-term" lang="ar" dir="rtl">تنزيه</span>)</span><span class="term-badge arabi">ጽንሰ ሐሳብ</span></div>
+              <p><strong>ትርጉም፦</strong> ፈጣሪን ከፍጡር ቅርጽ፣ ቦታ፣ ጊዜና ተመሳሳይነት ፍጹም አስወግዶ ማወቅ፤ «ምንም የሚመስለው የለም» (<span class="arabic-term" lang="ar" dir="rtl">ليس كمثله شيء</span>)።</p>
+            </div>
+            <div class="glossary-card" data-category="arabi">
+              <div class="term-head"><span class="term-name">ተጀሊ (<span class="arabic-term" lang="ar" dir="rtl">تجلّي</span>)</span><span class="term-badge arabi">ጽንሰ ሐሳብ</span></div>
+              <p><strong>ትርጉም፦</strong> መለኮታዊ መገለጥ፤ ፍጥረት አንዴ የተጠናቀቀ ሥራ ሳይሆን በየቅጽበቱ የሚታደስ የፈጣሪ ስሞች መገለጫ መሆን።</p>
+            </div>
+            <div class="glossary-card" data-category="arabi">
+              <div class="term-head"><span class="term-name">ነፈስ አል-ረሕማን (<span class="arabic-term" lang="ar" dir="rtl">نفس الرحمن</span>)</span><span class="term-badge arabi">ጽንሰ ሐሳብ</span></div>
+              <p><strong>ትርጉም፦</strong> «የመሐሪው እስትንፋስ»፤ በ<em>ፉቱሃት</em> ምዕራፍ 198 የሚገለጽ፣ በዘላለማዊ እውቀት የነበሩት ዕቅዶች ወደ መኖር የሚወጡበት ምሳሌ።</p>
+            </div>
+            <div class="glossary-card" data-category="arabi">
+              <div class="term-head"><span class="term-name">ዝንጋቴ (<span class="arabic-term" lang="ar" dir="rtl">الغفلة</span>)</span><span class="term-badge arabi">ጽንሰ ሐሳብ</span></div>
+              <p><strong>ትርጉም፦</strong> የመኖርን ምንጭ ረስቶ ራስን «በራሱ የቆመ» አድርጎ ማየት፤ የጭንቀትና የቁጥጥር ፍርሃት ዋና ሥር።</p>
+            </div>
+            <div class="glossary-card" data-category="arabi">
+              <div class="term-head"><span class="term-name">የነፍስ ፍላጎት (<span class="arabic-term" lang="ar" dir="rtl">الهوى</span>)</span><span class="term-badge arabi">ጽንሰ ሐሳብ</span></div>
+              <p><strong>ትርጉም፦</strong> እንስሳዊው ነፍስ በፍርሃት፣ በስግብግብነትና በቅጽበታዊ ምኞት የሚመራበት የልብ ዝንባሌ፤ ልብን ከእውነት የሚጋርድ ነፋስ።</p>
+            </div>
+            <div class="glossary-card" data-category="arabi">
+              <div class="term-head"><span class="term-name">መጋረጃ (<span class="arabic-term" lang="ar" dir="rtl">الحجاب</span>)</span><span class="term-badge arabi">ጽንሰ ሐሳብ</span></div>
+              <p><strong>ትርጉም፦</strong> ፈጣሪን የሚሸፍን ርቀት ሳይሆን፣ የልብን ዓይን የሚሸፍን የራስ-ማዕከልነትና የልማድ ጥግግት፤ በ<em>ሪሳለቱል አንዋር</em> የብርሃን ተቀባይነትን ይገድባል።</p>
+            </div>
+            <div class="glossary-card" data-category="arabi">
+              <div class="term-head"><span class="term-name">ኢስቲዕዳድ (<span class="arabic-term" lang="ar" dir="rtl">الاستعداد</span>)</span><span class="term-badge arabi">ጽንሰ ሐሳብ</span></div>
+              <p><strong>ትርጉም፦</strong> የልብ መቀበያ ዝግጁነትና ስፋት። ዝናብ እኩል ቢዘንብም እያንዳንዱ ዕቃ እንደ ስፋቱ ይቀበላል (<em>ፉሱስ — ሹዓይብ</em>)።</p>
+            </div>
+            <div class="glossary-card" data-category="arabi">
+              <div class="term-head"><span class="term-name">የልብ መገለባበጥ (<span class="arabic-term" lang="ar" dir="rtl">تقلّب القلب</span>)</span><span class="term-badge arabi">ጽንሰ ሐሳብ</span></div>
+              <p><strong>ትርጉም፦</strong> ልብ በየቅጽበቱ ከአንድ ሁኔታ ወደ ሌላ ሁኔታ መለዋወጡ፤ ለዚህም ተውባና የአድብ ልምምድ ቋሚ መሆን አለባቸው።</p>
+            </div>
+            <div class="glossary-card" data-category="arabi">
+              <div class="term-head"><span class="term-name">የምናብ ዓለም / በርዘኽ (<span class="arabic-term" lang="ar" dir="rtl">عالم الخيال / برزخ</span>)</span><span class="term-badge arabi">ጽንሰ ሐሳብ</span></div>
+              <p><strong>ትርጉም፦</strong> ቅርጽ የሌለው መንፈሳዊ ትርጉም የሚታይ ምስል የሚለብስበት መካከለኛ ድልድይ (<em>ፉቱሃት</em> 188፣ <em>ፉሱስ — ዩሱፍ</em>)።</p>
+            </div>
+            <div class="glossary-card" data-category="arabi">
+              <div class="term-head"><span class="term-name">ብስራ / ፍርያን (<span class="arabic-term" lang="ar" dir="rtl">بصيرة / فرقان</span>)</span><span class="term-badge arabi">ጽንሰ ሐሳብ</span></div>
+              <p><strong>ትርጉም፦</strong> የልብ ማየትና እውነትን ከውሸት፣ ምስልን ከእውነታ የሚለይ ግንዛቤ፤ ራስ-ፍተሻንና ተውባን ይመራል።</p>
+            </div>
+            <div class="glossary-card" data-category="practice">
+              <div class="term-head"><span class="term-name">ተውባ (<span class="arabic-term" lang="ar" dir="rtl">التوبة</span>)</span><span class="term-badge practice">ልምምድ</span></div>
+              <p><strong>ትርጉም፦</strong> ከሃዋና ከዝንጋቴ መመለስ፦ ስህተትን ማወቅ፣ ማቆም፣ ማስተካከልና ወደ ፈጣሪ መዞር፤ በየቅጽበቱ የሚታደስ ጣቢያ።</p>
+            </div>
+            <div class="glossary-card" data-category="practice">
+              <div class="term-head"><span class="term-name">ዚክር (<span class="arabic-term" lang="ar" dir="rtl">الذكر</span>)</span><span class="term-badge practice">ልምምድ</span></div>
+              <p><strong>ትርጉም፦</strong> የፈጣሪን ስም በምላስ ማንሳትና ልብ በመገኘት ማስታወስ (<em>ፉቱሃት</em> 96, 198፣ <em>ሒልየቱል አብዳል</em>)፤ የዝንጋቴ መድኃኒት።</p>
+            </div>
+            <div class="glossary-card" data-category="practice">
+              <div class="term-head"><span class="term-name">ዝምታ (<span class="arabic-term" lang="ar" dir="rtl">الصمت</span>)</span><span class="term-badge practice">ልምምድ</span></div>
+              <p><strong>ትርጉም፦</strong> የምላስ፣ የሐሳብና የምኞት ጫጫታ በፈቃድ ማቆም (<em>ፉቱሃት</em> 96)፤ ለዚክርና ለውስጣዊ ማየት ቦታ ያዘጋጃል።</p>
+            </div>
+            <div class="glossary-card" data-category="practice">
+              <div class="term-head"><span class="term-name">ኸልዋ / ኡዝላ (<span class="arabic-term" lang="ar" dir="rtl">الخلوة / العزلة</span>)</span><span class="term-badge practice">ልምምድ</span></div>
+              <p><strong>ትርጉም፦</strong> የልብን ቤት ከአላስፈላጊ ጫጫታ ማጽዳት (<em>ፉቱሃት</em> 78)፤ ከሰው መጥላት ሳይሆን ለሰው በጸጥታ መመለስ።</p>
+            </div>
+            <div class="glossary-card" data-category="practice">
+              <div class="term-head"><span class="term-name">ረሃብና ንቃት በልክ (<span class="arabic-term" lang="ar" dir="rtl">الجوع والسهر</span>)</span><span class="term-badge practice">ልምምድ</span></div>
+              <p><strong>ትርጉም፦</strong> ምግብንና እንቅልፍን ለአካል ጤና ሳይጎዳ በልክ ማድረግ፤ ነፍስን ማቅለልና ልብን ለመገኘት ማዘጋጀት።</p>
+            </div>
+            <div class="glossary-card" data-category="practice">
+              <div class="term-head"><span class="term-name">የሌሊት መቆም (<span class="arabic-term" lang="ar" dir="rtl">قيام الليل</span>)</span><span class="term-badge practice">ልምምድ</span></div>
+              <p><strong>ትርጉም፦</strong> የሌሊት ጸጥታን ለሰላት፣ ለቁርኣንና ለዱዓ መጠቀም (<em>ፉቱሃት</em> 41፣ «የሌሊት ሰዎች»)።</p>
+            </div>
+            <div class="glossary-card" data-category="practice">
+              <div class="term-head"><span class="term-name">የሰው ሌሊት (<span class="arabic-term" lang="ar" dir="rtl">الليل الإنساني</span>)</span><span class="term-badge practice">ልምምድ</span></div>
+              <p><strong>ትርጉም፦</strong> ሰው ራሱ በአካል፣ በእንስሳዊ ነፍስና በመለኮታዊ እስትንፋስ ሦስት ሲሶች የተከፈለ እንደ ሌሊት መረዳት (<em>ፉቱሃት</em> 559)።</p>
+            </div>
+            <div class="glossary-card" data-category="practice">
+              <div class="term-head"><span class="term-name">እውነተኛ ራእይ (<span class="arabic-term" lang="ar" dir="rtl">الرؤيا الصالحة</span>)</span><span class="term-badge practice">ልምምድ</span></div>
+              <p><strong>ትርጉም፦</strong> በምናብ ድልድይ በኩል ልብን ለማስታወስና ለአድብ የሚመጣ ጸጥ ያለ ምስል (<em>ፉቱሃት</em> 188፣ <em>ፉሱስ — ዩሱፍ</em>)፤ ለፍርድና ለኩራት ሳይሆን ለትሕትና።</p>
+            </div>
+            <div class="glossary-card" data-category="practice">
+              <div class="term-head"><span class="term-name">አድብ (<span class="arabic-term" lang="ar" dir="rtl">الأدب</span>)</span><span class="term-badge practice">ልምምድ</span></div>
+              <p><strong>ትርጉም፦</strong> በቃል፣ በሥራና በልብ ውስጥ ከፈጣሪና ከሰው ጋር በሚደረግ ግንኙነት ልክን፣ ርኅራኄንና ትሕትናን መጠበቅ፤ የሁሉም መፍትሔ ፍሬ።</p>
+            </div>
+            <div class="glossary-card" data-category="arabi">
+              <div class="term-head"><span class="term-name">ሒልየቱል አብዳል (<em>Hilyat al-Abdal</em>)</span><span class="term-badge arabi">ምንጭ</span></div>
+              <p><strong>መጽሐፍ፦</strong> «የአብዳል ጌጥ»፤ የአብዳል ሰዎች የልብ ጽናት፣ አድብ፣ ከነፍስ ጋር የተደረገ ትግልና በመለኮታዊ ስሞች መዛመድን የሚገልጽ የኢብን ዓረቢ ጽሑፍ።</p>
+            </div>
+            <div class="glossary-card" data-category="arabi">
+              <div class="term-head"><span class="term-name">ሪሳለቱል አንዋር (<em>Risalat al-Anwar</em>)</span><span class="term-badge arabi">ምንጭ</span></div>
+              <p><strong>መጽሐፍ፦</strong> «የብርሃኖች ደብዳቤ»፤ ከብርሃነ ብርሃናት ወደ የፍጥረት ደረጃዎች የሚወርዱትን የብርሃኖች ተዋረድና እያንዳንዱ ደረጃ እንደ አቅሙ መቀበሉን የሚያብራራ ጽሑፍ።</p>
+            </div>
+          </div>
+
+          <div class="source-note">
+            <p><strong>የምንጭ ታማኝነት ማስታወሻ፦</strong> በዚህ መጽሐፍ ውስጥ ለ«አል-ፉቱሃት አል-መኪያ» የተመለከቱት የምዕራፍ ቁጥሮች (41፣ 78፣ 96፣ 188፣ 198፣ 559) በዋናው የዓረብኛ እትሞች ውስጥ ከሚታወቁት ጋር ይዛመዳሉ፤ «የሰው ሌሊት» በምዕራፍ 559፣ «ኸልዋ» በ78፣ «ዝምታ» በ96፣ «የሌሊት ሰዎች» በ41፣ «ራእይ» በ188፣ «ነፈስ አል-ረሕማን» በ198 ናቸው። ለ«ሒልየቱል አብዳል»ና ለ«ሪሳለቱል አንዋር» ደግሞ የተመሰረቱት በጽሑፎቹ መሠረታዊ ጭብጦች (የአብዳል አድብና የብርሃኖች ተዋረድ) ላይ እንጂ ለእነሱ የተፈለሰፉ የምዕራፍ ቁጥሮችን በመጥቀስ አይደለም። ይህ መጽሐፍ የኢብን ዓረቢን ብቻ ይከተላል፤ ሌላ ወግ ወይም አሳቢ አይደባለቅም።</p>
+          </div>
+
+          <div class="page-bridge">
+            <p>ወደ ሁለቱን አሳቢዎች የሚያነጻጽረው ዋናው መጽሐፍ ለመመለስ</p>
+            <a href="index.html#sec-intro">← ወደ ዋናው መጽሐፍ</a>
+          </div>
+        </article>
+
+      </div>
+    </main>
+  </div>
+
+  <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="ወደ ላይ ተመለስ">↑</button>
+</body>
+</html>

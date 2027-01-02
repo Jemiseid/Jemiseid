@@ -18,6 +18,8 @@
   const themeBtns = Array.from(document.querySelectorAll('.theme-btn'));
   const navLinks = Array.from(document.querySelectorAll('.nav-link'));
   const sections = Array.from(document.querySelectorAll('.book-section'));
+  // Book 1 also tracks its seven standalone remedy subsections in the TOC.
+  const trackedSections = Array.from(document.querySelectorAll('.book-section, .remedy-section'));
   const themeColorMeta = document.querySelector('meta[name="theme-color"]');
   const mobileQuery = window.matchMedia('(max-width: 980px)');
 
@@ -111,7 +113,7 @@
   });
 
   /* --- Anchor links: close drawer and move focus to section ------------- */
-  sections.forEach(sec => { sec.setAttribute('tabindex', '-1'); });
+  trackedSections.forEach(sec => { sec.setAttribute('tabindex', '-1'); });
 
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', () => {
@@ -155,13 +157,13 @@
     if (scrollTopBtn) scrollTopBtn.classList.toggle('visible', window.scrollY > 450);
 
     const probe = window.innerHeight * 0.28;
-    let activeId = sections.length ? sections[0].id : 'sec-cover';
-    for (const sec of sections) {
+    let activeId = trackedSections.length ? trackedSections[0].id : 'sec-cover';
+    for (const sec of trackedSections) {
       if (sec.getBoundingClientRect().top <= probe) activeId = sec.id;
     }
     // At the very bottom, highlight the final section.
-    if (docH > 0 && window.scrollY >= docH - 4 && sections.length) {
-      activeId = sections[sections.length - 1].id;
+    if (docH > 0 && window.scrollY >= docH - 4 && trackedSections.length) {
+      activeId = trackedSections[trackedSections.length - 1].id;
     }
 
     navLinks.forEach(link => {
@@ -239,4 +241,39 @@
     });
   });
   filterGlossary();
+
+  /* --- Book 1: 10-question self-check ----------------------------------- */
+  const selfCheck = document.querySelector('[data-selfcheck]');
+  const selfCheckStatus = document.getElementById('selfCheckStatus');
+  if (selfCheck && selfCheckStatus) {
+    const groups = Array.from(selfCheck.querySelectorAll('.check-options'));
+    const tally = { 'አዎ': 0, 'አንዳንዴ': 0, 'አይ': 0 };
+
+    function updateSelfCheck() {
+      const answered = Object.values(tally).reduce((a, b) => a + b, 0);
+      selfCheckStatus.textContent = answered === 0
+        ? 'ምልክት እስካደረጉ ድረስ ውጤት አይታይም።'
+        : 'የተመለሱ ጥያቄዎች፦ ' + answered + ' / ' + groups.length
+          + ' · አዎ፦ ' + tally['አዎ']
+          + ' · አንዳንዴ፦ ' + tally['አንዳንዴ']
+          + ' · አይ፦ ' + tally['አይ'];
+    }
+
+    groups.forEach(group => {
+      const buttons = Array.from(group.querySelectorAll('.check-btn'));
+      buttons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const wasPressed = btn.getAttribute('aria-pressed') === 'true';
+          const previous = buttons.find(b => b.getAttribute('aria-pressed') === 'true');
+          if (previous) tally[previous.dataset.choice] -= 1;
+          buttons.forEach(b => b.setAttribute('aria-pressed', 'false'));
+          if (!wasPressed) {
+            btn.setAttribute('aria-pressed', 'true');
+            tally[btn.dataset.choice] += 1;
+          }
+          updateSelfCheck();
+        });
+      });
+    });
+  }
 })();
